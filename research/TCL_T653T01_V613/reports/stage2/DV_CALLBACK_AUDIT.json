@@ -1,0 +1,486 @@
+{
+  "status": "STATIC_CALLBACK_LAYOUT_MATCH",
+  "module_identities": [
+    {
+      "label": "8054_1.0.0",
+      "file": "mtk_xcalg3pty.ko",
+      "sha256": "6155a2a8580f31e689239417a26d0cfdd3503b3fce52bedaed2157b7e5473d3d"
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "kdrv_xc.ko",
+      "sha256": "d9a541e0e6df04a184c8cdeed2a7e10457c70f881824b1ebdf149272e5c4ef02"
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "kdrv_alg.ko",
+      "sha256": "2c7368137749ec406de1e318c5cada32f32eeb547901ddd535e3dbe6d1c57997"
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "mtk_xcalg3pty.ko",
+      "sha256": "6155a2a8580f31e689239417a26d0cfdd3503b3fce52bedaed2157b7e5473d3d"
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "kdrv_xc.ko",
+      "sha256": "d9a541e0e6df04a184c8cdeed2a7e10457c70f881824b1ebdf149272e5c4ef02"
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "kdrv_alg.ko",
+      "sha256": "2c7368137749ec406de1e318c5cada32f32eeb547901ddd535e3dbe6d1c57997"
+    }
+  ],
+  "algorithm_init": [
+    {
+      "address": "0xba0",
+      "op": "bl",
+      "args": "#0xba0",
+      "relocation": {
+        "section": ".text",
+        "section_index": 4,
+        "address": 2976,
+        "type": 283,
+        "target": "DoVi_Init",
+        "target_section": 4,
+        "target_value": 24828,
+        "addend": 0
+      }
+    }
+  ],
+  "registration": [
+    {
+      "address": "0xc94",
+      "op": "bl",
+      "args": "#0xc94",
+      "relocation": {
+        "section": ".text",
+        "section_index": 4,
+        "address": 3220,
+        "type": 283,
+        "target": "KDrv_XC_RegisterDVInterface",
+        "target_section": 0,
+        "target_value": 0,
+        "addend": 0
+      }
+    }
+  ],
+  "table_bytes": 192,
+  "producer_table": [
+    {
+      "offset": 0,
+      "value": 0,
+      "at": "0xbc0"
+    },
+    {
+      "offset": 8,
+      "value": "MApi_DV_Dm.cfi_jt",
+      "at": "0xbc4"
+    },
+    {
+      "offset": 16,
+      "value": "MApi_DV_Composer.cfi_jt",
+      "at": "0xbc4"
+    },
+    {
+      "offset": 24,
+      "value": "MApi_DV_SetInputType.cfi_jt",
+      "at": "0xbd8"
+    },
+    {
+      "offset": 32,
+      "value": "MApi_DV_Set3dlut.cfi_jt",
+      "at": "0xbd8"
+    },
+    {
+      "offset": 40,
+      "value": "MApi_DV_SetUiVal.cfi_jt",
+      "at": "0xbec"
+    },
+    {
+      "offset": 48,
+      "value": "MApi_DV_GetGDInfo.cfi_jt",
+      "at": "0xbec"
+    },
+    {
+      "offset": 56,
+      "value": "SwDescrambleMetadata.cfi_jt",
+      "at": "0xc00"
+    },
+    {
+      "offset": 64,
+      "value": "MApi_DV_Get3dlut.cfi_jt",
+      "at": "0xc00"
+    },
+    {
+      "offset": 72,
+      "value": "MApi_DV_GetUiVal.cfi_jt",
+      "at": "0xc14"
+    },
+    {
+      "offset": 80,
+      "value": "MApi_DV_Composer_Dm.cfi_jt",
+      "at": "0xc14"
+    },
+    {
+      "offset": 88,
+      "value": "MApi_DV_ClearStatus.cfi_jt",
+      "at": "0xc28"
+    },
+    {
+      "offset": 96,
+      "value": "MApi_DV_UpdateGDRiseFallAdjust.cfi_jt",
+      "at": "0xc28"
+    },
+    {
+      "offset": 104,
+      "value": "MApi_DV_SetDarkDetailMode.cfi_jt",
+      "at": "0xc3c"
+    },
+    {
+      "offset": 112,
+      "value": "MApi_DV_UpdateAmbientInfo.cfi_jt",
+      "at": "0xc3c"
+    },
+    {
+      "offset": 120,
+      "value": "MApi_DV_GetCapabilityInfo.cfi_jt",
+      "at": "0xc50"
+    },
+    {
+      "offset": 128,
+      "value": "MApi_DV_Parser_ST2094.cfi_jt",
+      "at": "0xc50"
+    },
+    {
+      "offset": 136,
+      "value": "SwCrc32.cfi_jt",
+      "at": "0xc5c"
+    },
+    {
+      "offset": 144,
+      "value": "MApi_DV_SetDebugLevel.cfi_jt",
+      "at": "0xc5c"
+    },
+    {
+      "offset": 152,
+      "value": "MApi_DV_SetPrintHelper.cfi_jt",
+      "at": "0xc70"
+    },
+    {
+      "offset": 160,
+      "value": "MApi_DV_UpdateAPOInfo.cfi_jt",
+      "at": "0xc70"
+    },
+    {
+      "offset": 168,
+      "value": "MApi_DV_GetAmbientInfo.cfi_jt",
+      "at": "0xc84"
+    },
+    {
+      "offset": 176,
+      "value": "MApi_DV_GetLBInfo.cfi_jt",
+      "at": "0xc84"
+    },
+    {
+      "offset": 184,
+      "value": "MApi_DV_SetDebugMode.cfi_jt",
+      "at": "0xc90"
+    }
+  ],
+  "receiver_required": [
+    {
+      "offset": 8,
+      "test_address": "0x7e9e4"
+    },
+    {
+      "offset": 16,
+      "test_address": "0x7e9f4"
+    },
+    {
+      "offset": 24,
+      "test_address": "0x7ea04"
+    },
+    {
+      "offset": 32,
+      "test_address": "0x7ea14"
+    },
+    {
+      "offset": 40,
+      "test_address": "0x7ea24"
+    },
+    {
+      "offset": 48,
+      "test_address": "0x7ea34"
+    },
+    {
+      "offset": 64,
+      "test_address": "0x7ea44"
+    },
+    {
+      "offset": 72,
+      "test_address": "0x7ea54"
+    },
+    {
+      "offset": 80,
+      "test_address": "0x7ea64"
+    },
+    {
+      "offset": 88,
+      "test_address": "0x7ea74"
+    },
+    {
+      "offset": 96,
+      "test_address": "0x7ea84"
+    },
+    {
+      "offset": 104,
+      "test_address": "0x7ea94"
+    },
+    {
+      "offset": 112,
+      "test_address": "0x7eaa4"
+    },
+    {
+      "offset": 120,
+      "test_address": "0x7eab4"
+    },
+    {
+      "offset": 128,
+      "test_address": "0x7eac4"
+    },
+    {
+      "offset": 136,
+      "test_address": "0x7ead4"
+    },
+    {
+      "offset": 144,
+      "test_address": "0x7eae4"
+    },
+    {
+      "offset": 152,
+      "test_address": "0x7eaf4"
+    },
+    {
+      "offset": 160,
+      "test_address": "0x7eb04"
+    },
+    {
+      "offset": 168,
+      "test_address": "0x7eb14"
+    },
+    {
+      "offset": 176,
+      "test_address": "0x7eb24"
+    },
+    {
+      "offset": 184,
+      "test_address": "0x7eb34"
+    }
+  ],
+  "required_nonzero_slots": 22,
+  "matched_nonzero_slots": 22,
+  "header_first_u32": 0,
+  "register_result_propagated": false,
+  "runtime_registration_success": "NOT_MEASURED",
+  "support_functions": {
+    "KHal_XC_SupportDolbyHDR": {
+      "name": "KHal_XC_SupportDolbyHDR",
+      "section": ".text",
+      "address": "0x8f9ec",
+      "size": 48,
+      "decoded_bytes": 48,
+      "instructions": [
+        {
+          "address": "0x8f9ec",
+          "op": "adrp",
+          "args": "x8, #0x8f000",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588268,
+            "type": 275,
+            "target": "",
+            "target_section": 6,
+            "target_value": 0,
+            "addend": 70890,
+            "resolved_target": "_u16DolbySWBondStatus"
+          }
+        },
+        {
+          "address": "0x8f9f0",
+          "op": "ldrb",
+          "args": "w9, [x8]",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588272,
+            "type": 278,
+            "target": "",
+            "target_section": 6,
+            "target_value": 0,
+            "addend": 70890,
+            "resolved_target": "_u16DolbySWBondStatus"
+          }
+        },
+        {
+          "address": "0x8f9f4",
+          "op": "tbnz",
+          "args": "w9, #0, #0x8fa00"
+        },
+        {
+          "address": "0x8f9f8",
+          "op": "mov",
+          "args": "w9, #1"
+        },
+        {
+          "address": "0x8f9fc",
+          "op": "strb",
+          "args": "w9, [x8]",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588284,
+            "type": 278,
+            "target": "",
+            "target_section": 6,
+            "target_value": 0,
+            "addend": 70890,
+            "resolved_target": "_u16DolbySWBondStatus"
+          }
+        },
+        {
+          "address": "0x8fa00",
+          "op": "adrp",
+          "args": "x8, #0x8f000",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588288,
+            "type": 275,
+            "target": "_u16DolbyHWBondStatus.llvm.5846867137831259081",
+            "target_section": 6,
+            "target_value": 70892,
+            "addend": 0
+          }
+        },
+        {
+          "address": "0x8fa04",
+          "op": "ldrb",
+          "args": "w9, [x8]",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588292,
+            "type": 278,
+            "target": "_u16DolbyHWBondStatus.llvm.5846867137831259081",
+            "target_section": 6,
+            "target_value": 70892,
+            "addend": 0
+          }
+        },
+        {
+          "address": "0x8fa08",
+          "op": "tbnz",
+          "args": "w9, #0, #0x8fa14"
+        },
+        {
+          "address": "0x8fa0c",
+          "op": "mov",
+          "args": "w9, #1"
+        },
+        {
+          "address": "0x8fa10",
+          "op": "strb",
+          "args": "w9, [x8]",
+          "relocation": {
+            "section": ".text",
+            "section_index": 9,
+            "address": 588304,
+            "type": 278,
+            "target": "_u16DolbyHWBondStatus.llvm.5846867137831259081",
+            "target_section": 6,
+            "target_value": 70892,
+            "addend": 0
+          }
+        },
+        {
+          "address": "0x8fa14",
+          "op": "mov",
+          "args": "w0, #1"
+        },
+        {
+          "address": "0x8fa18",
+          "op": "ret",
+          "args": ""
+        }
+      ]
+    },
+    "KHal_XC_SupportHDR10PLus": {
+      "name": "KHal_XC_SupportHDR10PLus",
+      "section": ".text",
+      "address": "0x8f96c",
+      "size": 8,
+      "decoded_bytes": 8,
+      "instructions": [
+        {
+          "address": "0x8f96c",
+          "op": "mov",
+          "args": "w0, #1"
+        },
+        {
+          "address": "0x8f970",
+          "op": "ret",
+          "args": ""
+        }
+      ]
+    }
+  },
+  "hdr10plus_object": {
+    "name": "_stHDR10PLUSInterface",
+    "bytes": 24,
+    "section": ".bss",
+    "references": [
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_Handler",
+        "address": "0xad244",
+        "object_offset": 8,
+        "relocation_type": 275
+      },
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_Handler",
+        "address": "0xad248",
+        "object_offset": 8,
+        "relocation_type": 286
+      },
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_SetDegammaPQPara",
+        "address": "0xad308",
+        "object_offset": 16,
+        "relocation_type": 275
+      },
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_SetDegammaPQPara",
+        "address": "0xad30c",
+        "object_offset": 16,
+        "relocation_type": 286
+      },
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_RegisterInterface",
+        "address": "0xad384",
+        "object_offset": 0,
+        "relocation_type": 275
+      },
+      {
+        "source_function": "KDrv_ALG_HDR10PLUS_Wrapper_RegisterInterface",
+        "address": "0xad388",
+        "object_offset": 0,
+        "relocation_type": 277
+      }
+    ],
+    "limitation": "Direct relocation references only; generic memset, aliases and indirect late initialization are not excluded."
+  },
+  "hdr10plus_named_kernel_importers": [],
+  "hdr10plus_named_importer_scope": "177 original vendor modules; not proof that all indirect registration routes are absent"
+}

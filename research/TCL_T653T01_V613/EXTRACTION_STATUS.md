@@ -1,5 +1,9 @@
 # Статус подготовки
 
+Обновление этапа 2: Capstone 5.0.6 настроен, выбранные функции обеих 8054
+дизассемблированы. Актуальный отчёт — STAGE2_DV_INITIALIZATION_AND_DECODER.md.
+Упоминание недоступного дизассемблера ниже относится к первому проходу.
+
 Проверяемые данные: reports/EXTRACTION.json, reports/TCLCONFIG_SALVAGE.json,
 reports/OTA_INVENTORY.json, SHA256SUMS.txt и reports/boot/*.json.
 

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checked": [
+    {
+      "label": "8054_1.0.0",
+      "components": 8,
+      "functions": 49
+    },
+    {
+      "label": "8054_1.0.2",
+      "components": 8,
+      "functions": 49
+    }
+  ],
+  "callback_required": 22,
+  "callback_matched": 22,
+  "archive_bytes": 125012,
+  "archive_sha256": "146fb102e17af052b2e6d58cea96079f110a60422a287d9a9ee7a154e6834893",
+  "limitation": "Static evidence consistency. No device behavior was tested."
+}

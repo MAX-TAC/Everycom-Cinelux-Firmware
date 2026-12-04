@@ -1,5 +1,9 @@
 # TCL V613: исследование HDR10+ и Dolby Vision для 8054
 
+Продолжение: [этап 2 — DV callback, decoder cache и HDR10+](STAGE2_DV_INITIALIZATION_AND_DECODER.md).
+Восстановлены все 23 поля DV callback, подтверждено совпадение 22 проверяемых указателей,
+найден механизм кэширования нулевых decoder levels. Причина конкретного runtime-отказа ещё открыта.
+
 Дата: 2026-12-04. Статус: **STATIC_TRIAGE_COMPLETE / ROOT_CAUSE_OPEN**.
 Ветка: `research/tcl-t653t01-v560-hdr`; материалы относятся к V613.
 

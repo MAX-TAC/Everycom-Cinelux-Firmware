@@ -1,0 +1,1569 @@
+{
+  "initial_dv_level_cache": {
+    "symbol": "_gVdecDolbyVisionMappingTable",
+    "bytes": 52,
+    "values": [
+      14,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "mi_query_fourcc_map": [
+    {
+      "codec_id": 18,
+      "fourcc_hex": "45485644",
+      "fourcc": "DVHE"
+    },
+    {
+      "codec_id": 19,
+      "fourcc_hex": "56415644",
+      "fourcc": "DVAV"
+    },
+    {
+      "codec_id": 20,
+      "fourcc_hex": "32535641",
+      "fourcc": "AVS2"
+    },
+    {
+      "codec_id": 21,
+      "fourcc_hex": "00000000",
+      "fourcc": "\u0000\u0000\u0000\u0000"
+    },
+    {
+      "codec_id": 22,
+      "fourcc_hex": "30315641",
+      "fourcc": "AV10"
+    }
+  ],
+  "mtk-vcodec-dec.ko": {
+    "sha256": "a08dc6a08df98f08a516d174f48ce84cad6de1c1c24390276df4fc3617f682ad",
+    "functions": [
+      {
+        "name": "vidioc_vdec_querycap",
+        "size": 116,
+        "address": "0x4130"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_cap",
+        "size": 164,
+        "address": "0x41a4"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_out",
+        "size": 156,
+        "address": "0x4248"
+      },
+      {
+        "name": "vidioc_enum_frameintervals",
+        "size": 396,
+        "address": "0x56e0"
+      },
+      {
+        "name": "vdec_get_param",
+        "size": 1536,
+        "address": "0xa090"
+      },
+      {
+        "name": "handle_query_cap_ack_msg",
+        "size": 248,
+        "address": "0xb55c"
+      },
+      {
+        "name": "vdec_if_get_param",
+        "size": 264,
+        "address": "0x1868"
+      },
+      {
+        "name": "vidioc_vdec_querycap.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+        "size": 116,
+        "address": "0x4130"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_cap.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+        "size": 164,
+        "address": "0x41a4"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_out.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+        "size": 156,
+        "address": "0x4248"
+      },
+      {
+        "name": "vidioc_enum_frameintervals.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+        "size": 396,
+        "address": "0x56e0"
+      },
+      {
+        "name": "vdec_get_param.7e43656307d54fa1336d41e587fb791c",
+        "size": 1536,
+        "address": "0xa090"
+      },
+      {
+        "name": "vcu_dec_query_cap",
+        "size": 384,
+        "address": "0xbd68"
+      },
+      {
+        "name": "vidioc_vdec_querycap.6e2a6ac9946cb4b589adcf07a3c8a0f3.cfi_jt",
+        "size": 4,
+        "address": "0x800"
+      },
+      {
+        "name": "vidioc_enum_frameintervals.6e2a6ac9946cb4b589adcf07a3c8a0f3.cfi_jt",
+        "size": 4,
+        "address": "0x80c"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_out.6e2a6ac9946cb4b589adcf07a3c8a0f3.cfi_jt",
+        "size": 8,
+        "address": "0x860"
+      },
+      {
+        "name": "vidioc_vdec_enum_fmt_vid_cap.6e2a6ac9946cb4b589adcf07a3c8a0f3.cfi_jt",
+        "size": 8,
+        "address": "0x864"
+      },
+      {
+        "name": "__typeid__ZTSFim19vdec_get_param_typePvE_global_addr",
+        "size": 1,
+        "address": "0x890"
+      },
+      {
+        "name": "vdec_get_param.7e43656307d54fa1336d41e587fb791c.cfi_jt",
+        "size": 4,
+        "address": "0x890"
+      }
+    ],
+    "format_lookup": {
+      "relocation": {
+        "section": ".text",
+        "section_index": 9,
+        "address": 22332,
+        "type": 275,
+        "target": "",
+        "target_section": 6,
+        "target_value": 0,
+        "addend": 0
+      },
+      "section": ".bss",
+      "objects": [
+        {
+          "name": "mtk_video_formats",
+          "value": 0,
+          "size": 1536,
+          "defined": true,
+          "type": 1,
+          "binding": 0,
+          "visibility": 0,
+          "table": ".symtab",
+          "section": 6
+        }
+      ],
+      "initial_entries": [
+        {
+          "index": 0,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 1,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 2,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 3,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 4,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 5,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 6,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 7,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 8,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 9,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 10,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 11,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 12,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 13,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 14,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 15,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 16,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 17,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 18,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 19,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 20,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 21,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 22,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 23,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 24,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 25,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 26,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 27,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 28,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 29,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 30,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 31,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 32,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 33,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 34,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 35,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 36,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 37,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 38,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 39,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 40,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 41,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 42,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 43,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 44,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 45,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 46,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 47,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 48,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 49,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 50,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 51,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 52,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 53,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 54,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 55,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 56,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 57,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 58,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 59,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 60,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 61,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 62,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 63,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 64,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 65,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 66,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 67,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 68,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 69,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 70,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 71,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 72,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 73,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 74,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 75,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 76,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 77,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 78,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 79,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 80,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 81,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 82,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 83,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 84,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 85,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 86,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 87,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 88,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 89,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 90,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 91,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 92,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 93,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 94,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 95,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 96,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 97,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 98,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 99,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 100,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 101,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 102,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 103,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 104,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 105,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 106,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 107,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 108,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 109,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 110,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 111,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 112,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 113,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 114,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 115,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 116,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 117,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 118,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 119,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 120,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 121,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 122,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 123,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 124,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 125,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 126,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "index": 127,
+          "words": [
+            0,
+            0,
+            0
+          ],
+          "fourcc": "\u0000\u0000\u0000\u0000"
+        }
+      ],
+      "references": [
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x9c8",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x9dc",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0xa0c",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0xa18",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0xa58",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_probe.38b542f68eb6a760b50840b33d679c42",
+          "address": "0xa64",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x1070",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x1078",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x10d0",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x10dc",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x10e8",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x10f4",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x1100",
+          "object_offset": 0
+        },
+        {
+          "function": "fops_vcodec_open.38b542f68eb6a760b50840b33d679c42",
+          "address": "0x110c",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2bd0",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2be4",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2c1c",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2c20",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2cac",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2cb4",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2cc4",
+          "object_offset": 8
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2cd8",
+          "object_offset": 8
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2d28",
+          "object_offset": 4
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2d30",
+          "object_offset": 4
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2d5c",
+          "object_offset": 4
+        },
+        {
+          "function": "mtk_vcodec_dec_set_default_params",
+          "address": "0x2d64",
+          "object_offset": 4
+        },
+        {
+          "function": "vidioc_vdec_enum_fmt_vid_cap.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x41b0",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_vdec_enum_fmt_vid_cap.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x41bc",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_vdec_enum_fmt_vid_out.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x4254",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_vdec_enum_fmt_vid_out.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x4260",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_vdec_s_fmt.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x4664",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_vdec_s_fmt.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x466c",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_try_fmt_vid_cap_mplane.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x49dc",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_try_fmt_vid_cap_mplane.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x49e4",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_try_fmt_vid_out_mplane.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x4b30",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_try_fmt_vid_out_mplane.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x4b38",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_enum_frameintervals.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x573c",
+          "object_offset": 0
+        },
+        {
+          "function": "vidioc_enum_frameintervals.6e2a6ac9946cb4b589adcf07a3c8a0f3",
+          "address": "0x5744",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_find_fmt_by_pixel",
+          "address": "0x88c0",
+          "object_offset": 0
+        },
+        {
+          "function": "mtk_find_fmt_by_pixel",
+          "address": "0x88cc",
+          "object_offset": 0
+        }
+      ]
+    }
+  },
+  "mtk-vcodec-common.ko": {
+    "sha256": "2ff1e4374dff45c6972fcce2bfaed3ca6cee212f17d8360a5b45b73d05231853",
+    "functions": []
+  },
+  "mtk-vcu-vdec.ko": {
+    "sha256": "13f393e572f68e51750a294e4b060edf5850f86472bfd15a272c8e7e7e8d33d7",
+    "functions": [
+      {
+        "name": "codec_capability_show",
+        "size": 952,
+        "address": "0x30a0"
+      },
+      {
+        "name": "v4l2_fourcc_to_ipi_id",
+        "size": 732,
+        "address": "0x398"
+      },
+      {
+        "name": "codec_capability_show.375484a7469bb518451198d582837306",
+        "size": 952,
+        "address": "0x30a0"
+      },
+      {
+        "name": "init_vdec_capability",
+        "size": 1096,
+        "address": "0x29328"
+      },
+      {
+        "name": "vdec_wrap_get_param",
+        "size": 488,
+        "address": "0x1424c"
+      },
+      {
+        "name": "codec_capability_show.375484a7469bb518451198d582837306.cfi_jt",
+        "size": 64,
+        "address": "0x380"
+      }
+    ]
+  }
+}

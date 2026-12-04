@@ -3,6 +3,7 @@ research/TCL_T653T01_V613/extracted/
 research/TCL_T653T01_V613/local-images/
 research/TCL_T653T01_V613/case-files/
 research/TCL_T653T01_V613/baselines/
+research/TCL_T653T01_V613/local-tools/
 research/TCL_T653T01_V613/public/
 research/TCL_T653T01_V613/**/local-inventory-checkpoint.json
 **/__pycache__/
