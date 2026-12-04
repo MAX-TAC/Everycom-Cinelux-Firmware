@@ -1,0 +1,76 @@
+[
+  {
+    "partition": "vendor",
+    "filesystem": "erofs",
+    "entries": 1686,
+    "regular_files": 1304,
+    "symlinks": 186,
+    "extractor_exit_code": 0,
+    "case_collision_files": 0,
+    "metadata": "reports/filesystems/vendor.metadata.json",
+    "metadata_note": "Original paths/uid/gid/mode/SELinux retained in metadata; Windows link materialization is not authoritative.",
+    "label": "8054_1.0.0",
+    "source_name": "super.img",
+    "source_bytes": 2225078272,
+    "source_sha256": "ac16996dddaa7c8f5e5429a0736f73d18a12df7dc6b58a4e89a475f5af0c5a02",
+    "lp_partitions": [
+      {
+        "name": "system_a",
+        "offset": 1048576,
+        "length": 855773184
+      },
+      {
+        "name": "vendor_a",
+        "offset": 857735168,
+        "length": 262664192
+      },
+      {
+        "name": "product_a",
+        "offset": 1120927744,
+        "length": 77156352
+      },
+      {
+        "name": "system_ext_a",
+        "offset": 1198522368,
+        "length": 87293952
+      }
+    ]
+  },
+  {
+    "partition": "vendor",
+    "filesystem": "erofs",
+    "entries": 1686,
+    "regular_files": 1304,
+    "symlinks": 186,
+    "extractor_exit_code": 0,
+    "case_collision_files": 0,
+    "metadata": "reports/filesystems/vendor.metadata.json",
+    "metadata_note": "Original paths/uid/gid/mode/SELinux retained in metadata; Windows link materialization is not authoritative.",
+    "label": "8054_1.0.2",
+    "source_name": "super.img",
+    "source_bytes": 2225078272,
+    "source_sha256": "6ce1dd963b1c242e0948a6353d14c595dda882e1f054d7abd70aef5ce199237d",
+    "lp_partitions": [
+      {
+        "name": "system_a",
+        "offset": 1048576,
+        "length": 867770368
+      },
+      {
+        "name": "vendor_a",
+        "offset": 869269504,
+        "length": 262610944
+      },
+      {
+        "name": "product_a",
+        "offset": 1132462080,
+        "length": 77152256
+      },
+      {
+        "name": "system_ext_a",
+        "offset": 1210056704,
+        "length": 87285760
+      }
+    ]
+  }
+]

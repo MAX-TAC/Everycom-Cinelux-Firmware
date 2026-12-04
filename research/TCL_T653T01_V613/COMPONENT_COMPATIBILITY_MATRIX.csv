@@ -1,0 +1,311 @@
+component,tcl_path,v100_path,v102_path,status,reason
+8250_mtk_tv.ko,/vendor_boot/0/lib/modules/8250_mtk_tv.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+aic8800_fdrv.ko,,/vendor/lib/modules/aic8800_fdrv.ko,/vendor/lib/modules/aic8800_fdrv.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+aic_btusb.ko,,/vendor/lib/modules/aic_btusb.ko,/vendor/lib/modules/aic_btusb.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+aic_load_fw.ko,,/vendor/lib/modules/aic_load_fw.ko,/vendor/lib/modules/aic_load_fw.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+apu_comm.ko,/vendor_dlkm/lib/modules/apu_comm.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+apu_power.ko,/vendor_dlkm/lib/modules/apu_power.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+apusys.ko,/vendor_dlkm/lib/modules/apusys.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+aqc111.ko,/vendor_dlkm/lib/modules/aqc111.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+at24.ko,/vendor_boot/0/lib/modules/at24.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+audio-ipauth.ko,/vendor_dlkm/lib/modules/audio-ipauth.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+audio-public-if.ko,/vendor_dlkm/lib/modules/audio-public-if.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+ax88179_178a.ko,/vendor_dlkm/lib/modules/ax88179_178a.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+bluetooth.ko,/vendor_dlkm/lib/modules/bluetooth.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+btmtk_pmu.ko,/vendor_dlkm/lib/modules/btmtk_pmu.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+btmtk_usb.ko,,/vendor/lib/modules/btmtk_usb.ko,/vendor/lib/modules/btmtk_usb.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+btmtk_usb_7663.ko,/vendor_dlkm/lib/modules/btmtk_usb_7663.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+btmtk_usb_mt79x1.ko,/vendor_dlkm/lib/modules/btmtk_usb_mt79x1.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+btmtk_usb_unify.ko,,/vendor/lib/modules/btmtk_usb_unify.ko,/vendor/lib/modules/btmtk_usb_unify.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+cb2.ko,,/vendor/lib/modules/cb2.ko,/vendor/lib/modules/cb2.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+cdc_eem.ko,/vendor_dlkm/lib/modules/cdc_eem.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+cdc_ether.ko,/vendor_dlkm/lib/modules/cdc_ether.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+cfg80211.ko,/vendor_dlkm/lib/modules/cfg80211.ko,/vendor/lib/modules/cfg80211.ko,/vendor/lib/modules/cfg80211.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+cfi_nonGPL_patch.ko,/vendor_boot/0/lib/modules/cfi_nonGPL_patch.ko,/vendor/lib/modules/cfi_nonGPL_patch.ko,/vendor/lib/modules/cfi_nonGPL_patch.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+clk_common.ko,/vendor_boot/0/lib/modules/clk_common.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+clk_dbg.ko,/vendor_dlkm/lib/modules/clk_dbg.ko,/vendor/lib/modules/clk_dbg.ko,/vendor/lib/modules/clk_dbg.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+clk_dtv_util.ko,/vendor_boot/0/lib/modules/clk_dtv_util.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+clk_mt5896.ko,/vendor_boot/0/lib/modules/clk_mt5896.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+cpu-freq-adapter.ko,/vendor_dlkm/lib/modules/cpu-freq-adapter.ko,/vendor/lib/modules/cpu-freq-adapter.ko,/vendor/lib/modules/cpu-freq-adapter.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+cpu_perf_monitor.ko,/vendor_dlkm/lib/modules/cpu_perf_monitor.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+cpufreq_ondemand.ko,/vendor_dlkm/lib/modules/cpufreq_ondemand.ko,/vendor/lib/modules/cpufreq_ondemand.ko,/vendor/lib/modules/cpufreq_ondemand.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+cxd2857.ko,/vendor_dlkm/lib/modules/cxd2857.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+cxd2878.ko,/vendor_dlkm/lib/modules/cxd2878.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+devnode.ko,,/vendor/lib/modules/devnode.ko,/vendor/lib/modules/devnode.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+dish_a8304.ko,/vendor_dlkm/lib/modules/dish_a8304.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_arg81300.ko,/vendor_dlkm/lib/modules/dish_arg81300.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_h29.ko,/vendor_dlkm/lib/modules/dish_h29.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_h30.ko,/vendor_dlkm/lib/modules/dish_h30.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_rt5047.ko,/vendor_dlkm/lib/modules/dish_rt5047.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_rt5047_bf.ko,/vendor_dlkm/lib/modules/dish_rt5047_bf.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_sgm41286.ko,/vendor_dlkm/lib/modules/dish_sgm41286.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_tps65233.ko,/vendor_dlkm/lib/modules/dish_tps65233.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dish_tps65235.ko,/vendor_dlkm/lib/modules/dish_tps65235.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+dtv_driver.ko,,/vendor/lib/modules/dtv_driver.ko,/vendor/lib/modules/dtv_driver.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+dvb-core.ko,/vendor_dlkm/lib/modules/dvb-core.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+edma.ko,/vendor_dlkm/lib/modules/edma.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+emi-cen-tv.ko,,/vendor/lib/modules/emi-cen-tv.ko,/vendor/lib/modules/emi-cen-tv.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+extcon-mtk-headset.ko,/vendor_dlkm/lib/modules/extcon-mtk-headset.ko,/vendor/lib/modules/extcon-mtk-headset.ko,/vendor/lib/modules/extcon-mtk-headset.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+fancontrol.ko,,/vendor/lib/modules/fancontrol.ko,/vendor/lib/modules/fancontrol.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+fusion_mtk.ko,,/vendor/lib/modules/fusion_mtk.ko,/vendor/lib/modules/fusion_mtk.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+gpio-mt5896.ko,/vendor_boot/0/lib/modules/gpio-mt5896.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+gpio-mtk-pmu.ko,/vendor_dlkm/lib/modules/gpio-mtk-pmu.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+gyro_lsm6ds3tr.ko,,/vendor/lib/modules/gyro_lsm6ds3tr.ko,/vendor/lib/modules/gyro_lsm6ds3tr.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+hdcp1x.ko,,/vendor/lib/modules/hdcp1x.ko,/vendor/lib/modules/hdcp1x.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+hdcp1x_mt.ko,,/vendor/lib/modules/hdcp1x_mt.ko,/vendor/lib/modules/hdcp1x_mt.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+hdcp2x.ko,,/vendor/lib/modules/hdcp2x.ko,/vendor/lib/modules/hdcp2x.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+hdcp2x_mt.ko,,/vendor/lib/modules/hdcp2x_mt.ko,/vendor/lib/modules/hdcp2x_mt.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+i2c-dev.ko,/vendor_dlkm/lib/modules/i2c-dev.ko,/vendor/lib/modules/i2c-dev.ko,/vendor/lib/modules/i2c-dev.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+i2c-gpio.ko,/vendor_dlkm/lib/modules/i2c-gpio.ko,/vendor/lib/modules/i2c-gpio.ko,/vendor/lib/modules/i2c-gpio.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+i2c-mt5896-rproc.ko,/vendor_dlkm/lib/modules/i2c-mt5896-rproc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+i2c-mt5896.ko,/vendor_dlkm/lib/modules/i2c-mt5896.ko,/vendor/lib/modules/i2c-mt5896.ko,/vendor/lib/modules/i2c-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+iniparser.ko,,/vendor/lib/modules/iniparser.ko,/vendor/lib/modules/iniparser.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+input_panic.ko,/vendor_dlkm/lib/modules/input_panic.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+irq-mt58xx.ko,/vendor_boot/0/lib/modules/irq-mt58xx.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+kdrv_alg.ko,,/vendor/lib/modules/kdrv_alg.ko,/vendor/lib/modules/kdrv_alg.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_hdrvivid.ko,,/vendor/lib/modules/kdrv_hdrvivid.ko,/vendor/lib/modules/kdrv_hdrvivid.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_ldm_sys.ko,,/vendor/lib/modules/kdrv_ldm_sys.ko,/vendor/lib/modules/kdrv_ldm_sys.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_mfc_sys.ko,,/vendor/lib/modules/kdrv_mfc_sys.ko,/vendor/lib/modules/kdrv_mfc_sys.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_platform.ko,,/vendor/lib/modules/kdrv_platform.ko,/vendor/lib/modules/kdrv_platform.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_tch_vision.ko,,/vendor/lib/modules/kdrv_tch_vision.ko,/vendor/lib/modules/kdrv_tch_vision.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+kdrv_xc.ko,,/vendor/lib/modules/kdrv_xc.ko,/vendor/lib/modules/kdrv_xc.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+keypad-mt5896.ko,/vendor_boot/0/lib/modules/keypad-mt5896.ko,/vendor/lib/modules/keypad-mt5896.ko,/vendor/lib/modules/keypad-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+ko_comp.ko,,/vendor/lib/modules/ko_comp.ko,/vendor/lib/modules/ko_comp.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+leds-breath.ko,/vendor_boot/0/lib/modules/leds-breath.ko,/vendor/lib/modules/leds-breath.ko,/vendor/lib/modules/leds-breath.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+leds-gpio.ko,/vendor_dlkm/lib/modules/leds-gpio.ko,/vendor/lib/modules/leds-gpio.ko,/vendor/lib/modules/leds-gpio.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+leds-mtk-irtx.ko,/vendor_dlkm/lib/modules/leds-mtk-irtx.ko,/vendor/lib/modules/leds-mtk-irtx.ko,/vendor/lib/modules/leds-mtk-irtx.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+libdmdbraslia.ko,,/vendor/lib/modules/libdmdbraslia.ko,/vendor/lib/modules/libdmdbraslia.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+libdmdmsb3200.ko,,/vendor/lib/modules/libdmdmsb3200.ko,/vendor/lib/modules/libdmdmsb3200.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mac80211.ko,/vendor_dlkm/lib/modules/mac80211.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mali_kbase_mt5873.ko,,/vendor/lib/modules/mali_kbase_mt5873.ko,/vendor/lib/modules/mali_kbase_mt5873.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mali_kbase_mt5876.ko,,/vendor/lib/modules/mali_kbase_mt5876.ko,/vendor/lib/modules/mali_kbase_mt5876.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mali_kbase_mt5879.ko,/vendor_dlkm/lib/modules/mali_kbase_mt5879.ko,/vendor/lib/modules/mali_kbase_mt5879.ko,/vendor/lib/modules/mali_kbase_mt5879.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mali_kbase_mt5896.ko,,/vendor/lib/modules/mali_kbase_mt5896.ko,/vendor/lib/modules/mali_kbase_mt5896.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mali_kbase_mt5897.ko,,/vendor/lib/modules/mali_kbase_mt5897.ko,/vendor/lib/modules/mali_kbase_mt5897.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdla.ko,/vendor_dlkm/lib/modules/mdla.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mdrv-alsa_driver.ko,,/vendor/lib/modules/mdrv-alsa_driver.ko,/vendor/lib/modules/mdrv-alsa_driver.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-gflip.ko,,/vendor/lib/modules/mdrv-gflip.ko,/vendor/lib/modules/mdrv-gflip.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-graphic.ko,,/vendor/lib/modules/mdrv-graphic.ko,/vendor/lib/modules/mdrv-graphic.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-mpool.ko,,/vendor/lib/modules/mdrv-mpool.ko,/vendor/lib/modules/mdrv-mpool.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-pm.ko,,/vendor/lib/modules/mdrv-pm.ko,/vendor/lib/modules/mdrv-pm.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-sc.ko,,/vendor/lib/modules/mdrv-sc.ko,/vendor/lib/modules/mdrv-sc.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-semutex.ko,,/vendor/lib/modules/mdrv-semutex.ko,/vendor/lib/modules/mdrv-semutex.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv-system.ko,,/vendor/lib/modules/mdrv-system.ko,/vendor/lib/modules/mdrv-system.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mdrv_ldm.ko,,/vendor/lib/modules/mdrv_ldm.ko,/vendor/lib/modules/mdrv_ldm.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mediatek-drm-tv.ko,/vendor_dlkm/lib/modules/mediatek-drm-tv.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mhal-alsa_driver.ko,,/vendor/lib/modules/mhal-alsa_driver.ko,/vendor/lib/modules/mhal-alsa_driver.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mii.ko,/vendor_dlkm/lib/modules/mii.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mik.ko,,/vendor/lib/modules/mik.ko,/vendor/lib/modules/mik.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+misck.ko,,/vendor/lib/modules/misck.ko,/vendor/lib/modules/misck.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mstar_fbdev_mi.ko,,/vendor/lib/modules/mstar_fbdev_mi.ko,/vendor/lib/modules/mstar_fbdev_mi.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mt5896-mailbox-mexico.ko,,/vendor/lib/modules/mt5896-mailbox-mexico.ko,/vendor/lib/modules/mt5896-mailbox-mexico.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mt5896-mailbox.ko,/vendor_dlkm/lib/modules/mt5896-mailbox.ko,/vendor/lib/modules/mt5896-mailbox.ko,/vendor/lib/modules/mt5896-mailbox.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mt5896_hwspinlock.ko,/vendor_boot/0/lib/modules/mt5896_hwspinlock.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mt5896_saradc.ko,/vendor_dlkm/lib/modules/mt5896_saradc.ko,/vendor/lib/modules/mt5896_saradc.ko,/vendor/lib/modules/mt5896_saradc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mt58xx-thermal.ko,/vendor_dlkm/lib/modules/mt58xx-thermal.ko,/vendor/lib/modules/mt58xx-thermal.ko,/vendor/lib/modules/mt58xx-thermal.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtd.ko,/vendor_dlkm/lib/modules/mtd.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-ab-boot.ko,/vendor_dlkm/lib/modules/mtk-ab-boot.ko,/vendor/lib/modules/mtk-ab-boot.ko,/vendor/lib/modules/mtk-ab-boot.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-aloop.ko,/vendor_dlkm/lib/modules/mtk-aloop.ko,/vendor/lib/modules/mtk-aloop.ko,/vendor/lib/modules/mtk-aloop.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-audio-mcu-communication.ko,/vendor_dlkm/lib/modules/mtk-audio-mcu-communication.ko,/vendor/lib/modules/mtk-audio-mcu-communication.ko,/vendor/lib/modules/mtk-audio-mcu-communication.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-audio-mcu.ko,/vendor_dlkm/lib/modules/mtk-audio-mcu.ko,/vendor/lib/modules/mtk-audio-mcu.ko,/vendor/lib/modules/mtk-audio-mcu.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-austin-demod.ko,/vendor_dlkm/lib/modules/mtk-austin-demod.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-bdma.ko,/vendor_boot/0/lib/modules/mtk-bdma.ko,/vendor/lib/modules/mtk-bdma.ko,/vendor/lib/modules/mtk-bdma.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-boottime.ko,/vendor_dlkm/lib/modules/mtk-boottime.ko,/vendor/lib/modules/mtk-boottime.ko,/vendor/lib/modules/mtk-boottime.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-bw.ko,/vendor_dlkm/lib/modules/mtk-bw.ko,/vendor/lib/modules/mtk-bw.ko,/vendor/lib/modules/mtk-bw.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-caps.ko,/vendor_dlkm/lib/modules/mtk-caps.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-cec.ko,/vendor_dlkm/lib/modules/mtk-cec.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-cfm.ko,/vendor_dlkm/lib/modules/mtk-cfm.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-db-tool.ko,/vendor_dlkm/lib/modules/mtk-db-tool.ko,/vendor/lib/modules/mtk-db-tool.ko,/vendor/lib/modules/mtk-db-tool.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-dramc-ca.ko,,/vendor/lib/modules/mtk-dramc-ca.ko,/vendor/lib/modules/mtk-dramc-ca.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-dramc.ko,/vendor_dlkm/lib/modules/mtk-dramc.ko,/vendor/lib/modules/mtk-dramc.ko,/vendor/lib/modules/mtk-dramc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-dvb-adapter.ko,/vendor_dlkm/lib/modules/mtk-dvb-adapter.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-earc.ko,/vendor_dlkm/lib/modules/mtk-earc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-efuse.ko,/vendor_boot/0/lib/modules/mtk-efuse.ko,/vendor/lib/modules/mtk-efuse.ko,/vendor/lib/modules/mtk-efuse.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-es-buf-mgr.ko,/vendor_dlkm/lib/modules/mtk-es-buf-mgr.ko,/vendor/lib/modules/mtk-es-buf-mgr.ko,/vendor/lib/modules/mtk-es-buf-mgr.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-hang-debug.ko,,/vendor/lib/modules/mtk-hang-debug.ko,/vendor/lib/modules/mtk-hang-debug.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-hwwp.ko,,/vendor/lib/modules/mtk-hwwp.ko,/vendor/lib/modules/mtk-hwwp.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-ir-tx.ko,,/vendor/lib/modules/mtk-ir-tx.ko,/vendor/lib/modules/mtk-ir-tx.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-ir.ko,/vendor_boot/0/lib/modules/mtk-ir.ko,/vendor/lib/modules/mtk-ir.ko,/vendor/lib/modules/mtk-ir.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-kmiup.ko,/vendor_boot/0/lib/modules/mtk-kmiup.ko,/vendor/lib/modules/mtk-kmiup.ko,/vendor/lib/modules/mtk-kmiup.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-mediator.ko,/vendor_dlkm/lib/modules/mtk-mediator.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-memory.ko,/vendor_boot/0/lib/modules/mtk-memory.ko,/vendor/lib/modules/mtk-memory.ko,/vendor/lib/modules/mtk-memory.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-merak20-demod.ko,/vendor_dlkm/lib/modules/mtk-merak20-demod.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-metautil.ko,/vendor_boot/0/lib/modules/mtk-metautil.ko,/vendor/lib/modules/mtk-metautil.ko,/vendor/lib/modules/mtk-metautil.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-mic-capture.ko,/vendor_dlkm/lib/modules/mtk-mic-capture.ko,/vendor/lib/modules/mtk-mic-capture.ko,/vendor/lib/modules/mtk-mic-capture.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-mic-communication.ko,/vendor_dlkm/lib/modules/mtk-mic-communication.ko,/vendor/lib/modules/mtk-mic-communication.ko,/vendor/lib/modules/mtk-mic-communication.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-miup.ko,/vendor_boot/0/lib/modules/mtk-miup.ko,/vendor/lib/modules/mtk-miup.ko,/vendor/lib/modules/mtk-miup.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-miup_debug.ko,/vendor_dlkm/lib/modules/mtk-miup_debug.ko,/vendor/lib/modules/mtk-miup_debug.ko,/vendor/lib/modules/mtk-miup_debug.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-mmc-fcie.ko,/vendor_boot/0/lib/modules/mtk-mmc-fcie.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-mmdebug.ko,,/vendor/lib/modules/mtk-mmdebug.ko,/vendor/lib/modules/mtk-mmdebug.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-module_thermal.ko,,/vendor/lib/modules/mtk-module_thermal.ko,/vendor/lib/modules/mtk-module_thermal.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-perf-probe.ko,,/vendor/lib/modules/mtk-perf-probe.ko,/vendor/lib/modules/mtk-perf-probe.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-pixelmnt.ko,/vendor_boot/0/lib/modules/mtk-pixelmnt.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-pm.ko,/vendor_boot/0/lib/modules/mtk-pm.ko,/vendor/lib/modules/mtk-pm.ko,/vendor/lib/modules/mtk-pm.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-pmu-cec.ko,/vendor_dlkm/lib/modules/mtk-pmu-cec.ko,/vendor/lib/modules/mtk-pmu-cec.ko,/vendor/lib/modules/mtk-pmu-cec.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-pmu-ir.ko,/vendor_boot/0/lib/modules/mtk-pmu-ir.ko,/vendor/lib/modules/mtk-pmu-ir.ko,/vendor/lib/modules/mtk-pmu-ir.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-pmu-keypad.ko,/vendor_boot/0/lib/modules/mtk-pmu-keypad.ko,/vendor/lib/modules/mtk-pmu-keypad.ko,/vendor/lib/modules/mtk-pmu-keypad.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-pq.ko,/vendor_dlkm/lib/modules/mtk-pq.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-pqmaputil.ko,/vendor_boot/0/lib/modules/mtk-pqmaputil.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-smi-tv.ko,/vendor_boot/0/lib/modules/mtk-smi-tv.ko,/vendor/lib/modules/mtk-smi-tv.ko,/vendor/lib/modules/mtk-smi-tv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-soc.ko,/vendor_dlkm/lib/modules/mtk-soc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-srccap.ko,/vendor_dlkm/lib/modules/mtk-srccap.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-stctrl.ko,/vendor_dlkm/lib/modules/mtk-stctrl.ko,/vendor/lib/modules/mtk-stctrl.ko,/vendor/lib/modules/mtk-stctrl.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-sti_wrapper.ko,,/vendor/lib/modules/mtk-sti_wrapper.ko,/vendor/lib/modules/mtk-sti_wrapper.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk-tv-atrace.ko,/vendor_boot/0/lib/modules/mtk-tv-atrace.ko,/vendor/lib/modules/mtk-tv-atrace.ko,/vendor/lib/modules/mtk-tv-atrace.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-tvcpuif.ko,/vendor_dlkm/lib/modules/mtk-tvcpuif.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvpqu.ko,/vendor_dlkm/lib/modules/mtk-tvpqu.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvscriptmgt.ko,/vendor_boot/0/lib/modules/mtk-tvscriptmgt.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvsnd-dsp-loader.ko,/vendor_dlkm/lib/modules/mtk-tvsnd-dsp-loader.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvsnd-machine.ko,/vendor_dlkm/lib/modules/mtk-tvsnd-machine.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvsnd-platform.ko,/vendor_dlkm/lib/modules/mtk-tvsnd-platform.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-tvsnd-soc.ko,/vendor_dlkm/lib/modules/mtk-tvsnd-soc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-v4l2-g2d.ko,/vendor_dlkm/lib/modules/mtk-v4l2-g2d.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk-v4l2-jpd.ko,/vendor_dlkm/lib/modules/mtk-v4l2-jpd.ko,/vendor/lib/modules/mtk-v4l2-jpd.ko,/vendor/lib/modules/mtk-v4l2-jpd.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcodec-common.ko,/vendor_dlkm/lib/modules/mtk-vcodec-common.ko,/vendor/lib/modules/mtk-vcodec-common.ko,/vendor/lib/modules/mtk-vcodec-common.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcodec-dec.ko,/vendor_dlkm/lib/modules/mtk-vcodec-dec.ko,/vendor/lib/modules/mtk-vcodec-dec.ko,/vendor/lib/modules/mtk-vcodec-dec.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcodec-enc.ko,/vendor_dlkm/lib/modules/mtk-vcodec-enc.ko,/vendor/lib/modules/mtk-vcodec-enc.ko,/vendor/lib/modules/mtk-vcodec-enc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcu-vdec.ko,/vendor_dlkm/lib/modules/mtk-vcu-vdec.ko,/vendor/lib/modules/mtk-vcu-vdec.ko,/vendor/lib/modules/mtk-vcu-vdec.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcu-venc.ko,/vendor_dlkm/lib/modules/mtk-vcu-venc.ko,/vendor/lib/modules/mtk-vcu-venc.ko,/vendor/lib/modules/mtk-vcu-venc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-vcu.ko,/vendor_dlkm/lib/modules/mtk-vcu.ko,/vendor/lib/modules/mtk-vcu.ko,/vendor/lib/modules/mtk-vcu.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk-xiu-timeout.ko,,/vendor/lib/modules/mtk-xiu-timeout.ko,/vendor/lib/modules/mtk-xiu-timeout.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk_als.ko,/vendor_dlkm/lib/modules/mtk_als.ko,/vendor/lib/modules/mtk_als.ko,/vendor/lib/modules/mtk_als.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_and.ko,/vendor_dlkm/lib/modules/mtk_and.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_cus.ko,/vendor_boot/0/lib/modules/mtk_cus.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_dmx.ko,/vendor_dlkm/lib/modules/mtk_dmx.ko,/vendor/lib/modules/mtk_dmx.ko,/vendor/lib/modules/mtk_dmx.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_frc_mcu_rproc.ko,/vendor_dlkm/lib/modules/mtk_frc_mcu_rproc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_gmac_mt5896.ko,/vendor_boot/0/lib/modules/mtk_gmac_mt5896.ko,/vendor/lib/modules/mtk_gmac_mt5896.ko,/vendor/lib/modules/mtk_gmac_mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_hwreg.ko,/vendor_boot/0/lib/modules/mtk_hwreg.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_iommu.ko,/vendor_boot/0/lib/modules/mtk_iommu.ko,/vendor/lib/modules/mtk_iommu.ko,/vendor/lib/modules/mtk_iommu.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_irs.ko,,/vendor/lib/modules/mtk_irs.ko,/vendor/lib/modules/mtk_irs.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk_light.ko,/vendor_dlkm/lib/modules/mtk_light.ko,/vendor/lib/modules/mtk_light.ko,/vendor/lib/modules/mtk_light.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_lmkd.ko,/vendor_dlkm/lib/modules/mtk_lmkd.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_mic_mute_drv.ko,/vendor_dlkm/lib/modules/mtk_mic_mute_drv.ko,/vendor/lib/modules/mtk_mic_mute_drv.ko,/vendor/lib/modules/mtk_mic_mute_drv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_msb9121.ko,/vendor_dlkm/lib/modules/mtk_msb9121.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_pcmcia.ko,/vendor_dlkm/lib/modules/mtk_pcmcia.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_pmu_rproc.ko,/vendor_boot/0/lib/modules/mtk_pmu_rproc.ko,/vendor/lib/modules/mtk_pmu_rproc.ko,/vendor/lib/modules/mtk_pmu_rproc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_realtime_example.ko,/vendor_dlkm/lib/modules/mtk_realtime_example.ko,/vendor/lib/modules/mtk_realtime_example.ko,/vendor/lib/modules/mtk_realtime_example.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_realtime_producer.ko,/vendor_dlkm/lib/modules/mtk_realtime_producer.ko,/vendor/lib/modules/mtk_realtime_producer.ko,/vendor/lib/modules/mtk_realtime_producer.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_sc.ko,/vendor_dlkm/lib/modules/mtk_sc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_tee.ko,/vendor_boot/0/lib/modules/mtk_tee.ko,/vendor/lib/modules/mtk_tee.ko,/vendor/lib/modules/mtk_tee.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_test_cdev.ko,/vendor_dlkm/lib/modules/mtk_test_cdev.ko,/vendor/lib/modules/mtk_test_cdev.ko,/vendor/lib/modules/mtk_test_cdev.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_tty_uart.ko,/vendor_dlkm/lib/modules/mtk_tty_uart.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_tty_vuart.ko,/vendor_dlkm/lib/modules/mtk_tty_vuart.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_v4l2loopback.ko,,/vendor/lib/modules/mtk_v4l2loopback.ko,/vendor/lib/modules/mtk_v4l2loopback.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtk_xcalg.ko,/vendor_boot/0/lib/modules/mtk_xcalg.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_xcalg3pty.ko,/vendor_dlkm/lib/modules/mtk_xcalg3pty.ko,/vendor/lib/modules/mtk_xcalg3pty.ko,/vendor/lib/modules/mtk_xcalg3pty.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_xcalg3pty_TCH.ko,/vendor_dlkm/lib/modules/mtk_xcalg3pty_TCH.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_xcalg3pty_hdrvivid.ko,/vendor_dlkm/lib/modules/mtk_xcalg3pty_hdrvivid.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtk_zdec_drv.ko,/vendor_dlkm/lib/modules/mtk_zdec_drv.ko,/vendor/lib/modules/mtk_zdec_drv.ko,/vendor/lib/modules/mtk_zdec_drv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_zram.ko,/vendor_dlkm/lib/modules/mtk_zram.ko,/vendor/lib/modules/mtk_zram.ko,/vendor/lib/modules/mtk_zram.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_zram_genpool.ko,/vendor_dlkm/lib/modules/mtk_zram_genpool.ko,/vendor/lib/modules/mtk_zram_genpool.ko,/vendor/lib/modules/mtk_zram_genpool.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtk_zsmalloc.ko,/vendor_dlkm/lib/modules/mtk_zsmalloc.ko,/vendor/lib/modules/mtk_zsmalloc.ko,/vendor/lib/modules/mtk_zsmalloc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-cpufreq-ca.ko,/vendor_dlkm/lib/modules/mtktv-cpufreq-ca.ko,/vendor/lib/modules/mtktv-cpufreq-ca.ko,/vendor/lib/modules/mtktv-cpufreq-ca.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-cpufreq-dbg.ko,/vendor_dlkm/lib/modules/mtktv-cpufreq-dbg.ko,/vendor/lib/modules/mtktv-cpufreq-dbg.ko,/vendor/lib/modules/mtktv-cpufreq-dbg.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-cpufreq.ko,/vendor_dlkm/lib/modules/mtktv-cpufreq.ko,/vendor/lib/modules/mtktv-cpufreq.ko,/vendor/lib/modules/mtktv-cpufreq.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-disp-rm.ko,/vendor_dlkm/lib/modules/mtktv-disp-rm.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtktv-gpu-thermal.ko,/vendor_dlkm/lib/modules/mtktv-gpu-thermal.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtktv-public-if.ko,/vendor_boot/0/lib/modules/mtktv-public-if.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtktv-regulator-mt5876-core-power.ko,/vendor_dlkm/lib/modules/mtktv-regulator-mt5876-core-power.ko,/vendor/lib/modules/mtktv-regulator-mt5876-core-power.ko,/vendor/lib/modules/mtktv-regulator-mt5876-core-power.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-regulator-mt5876.ko,/vendor_dlkm/lib/modules/mtktv-regulator-mt5876.ko,/vendor/lib/modules/mtktv-regulator-mt5876.ko,/vendor/lib/modules/mtktv-regulator-mt5876.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-regulator-mt5896.ko,/vendor_dlkm/lib/modules/mtktv-regulator-mt5896.ko,/vendor/lib/modules/mtktv-regulator-mt5896.ko,/vendor/lib/modules/mtktv-regulator-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv-thermal.ko,/vendor_dlkm/lib/modules/mtktv-thermal.ko,/vendor/lib/modules/mtktv-thermal.ko,/vendor/lib/modules/mtktv-thermal.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtktv_apusys.ko,/vendor_dlkm/lib/modules/mtktv_apusys.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtprealloc_mt7663.ko,,/vendor/lib/modules/mtprealloc_mt7663.ko,/vendor/lib/modules/mtprealloc_mt7663.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtprealloc_mt7902.ko,,/vendor/lib/modules/mtprealloc_mt7902.ko,/vendor/lib/modules/mtprealloc_mt7902.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtprealloc_mt7961.ko,,/vendor/lib/modules/mtprealloc_mt7961.ko,/vendor/lib/modules/mtprealloc_mt7961.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtreset.ko,,/vendor/lib/modules/mtreset.ko,/vendor/lib/modules/mtreset.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mtreset_mt7663.ko,/vendor_dlkm/lib/modules/mtreset_mt7663.ko,/vendor/lib/modules/mtreset_mt7663.ko,/vendor/lib/modules/mtreset_mt7663.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtreset_mt79x1.ko,/vendor_dlkm/lib/modules/mtreset_mt79x1.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+mtu3.ko,/vendor_dlkm/lib/modules/mtu3.ko,/vendor/lib/modules/mtu3.ko,/vendor/lib/modules/mtu3.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mtxx-serflash.ko,,/vendor/lib/modules/mtxx-serflash.ko,/vendor/lib/modules/mtxx-serflash.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+mzc-mtk.ko,/vendor_dlkm/lib/modules/mzc-mtk.ko,/vendor/lib/modules/mzc-mtk.ko,/vendor/lib/modules/mzc-mtk.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mzc.ko,/vendor_dlkm/lib/modules/mzc.ko,/vendor/lib/modules/mzc.ko,/vendor/lib/modules/mzc.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+mzc_hybrid.ko,/vendor_dlkm/lib/modules/mzc_hybrid.ko,/vendor/lib/modules/mzc_hybrid.ko,/vendor/lib/modules/mzc_hybrid.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+nds03.ko,,/vendor/lib/modules/nds03.ko,/vendor/lib/modules/nds03.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+ntfs.ko,/vendor_dlkm/lib/modules/ntfs.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+ntfs3.ko,,/vendor/lib/modules/ntfs3.ko,/vendor/lib/modules/ntfs3.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+ofpart.ko,/vendor_dlkm/lib/modules/ofpart.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+optee.ko,/vendor_boot/0/lib/modules/optee.ko,/vendor/lib/modules/optee.ko,/vendor/lib/modules/optee.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+phy-mtk-tphy-tv.ko,/vendor_dlkm/lib/modules/phy-mtk-tphy-tv.ko,/vendor/lib/modules/phy-mtk-tphy-tv.ko,/vendor/lib/modules/phy-mtk-tphy-tv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+pinctrl-mt5896-narcos.ko,,/vendor/lib/modules/pinctrl-mt5896-narcos.ko,/vendor/lib/modules/pinctrl-mt5896-narcos.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+pinctrl-mt5896.ko,/vendor_boot/0/lib/modules/pinctrl-mt5896.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+pj593.ko,/vendor_dlkm/lib/modules/pj593.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+pnl_cust.ko,/vendor_boot/0/lib/modules/pnl_cust.ko,/vendor/lib/modules/pnl_cust.ko,/vendor/lib/modules/pnl_cust.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+process_reclaim.ko,/vendor_dlkm/lib/modules/process_reclaim.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+pwm-ext-mt5896.ko,/vendor_dlkm/lib/modules/pwm-ext-mt5896.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+pwm-mt5896.ko,/vendor_boot/0/lib/modules/pwm-mt5896.ko,/vendor/lib/modules/pwm-mt5896.ko,/vendor/lib/modules/pwm-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+pwm_bl.ko,,/vendor/lib/modules/pwm_bl.ko,/vendor/lib/modules/pwm_bl.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+pwmadc-mt5896.ko,/vendor_dlkm/lib/modules/pwmadc-mt5896.ko,/vendor/lib/modules/pwmadc-mt5896.ko,/vendor/lib/modules/pwmadc-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+pwmscan-mt5896.ko,/vendor_boot/0/lib/modules/pwmscan-mt5896.ko,/vendor/lib/modules/pwmscan-mt5896.ko,/vendor/lib/modules/pwmscan-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+pwmseg-mtktv.ko,/vendor_dlkm/lib/modules/pwmseg-mtktv.ko,/vendor/lib/modules/pwmseg-mtktv.ko,/vendor/lib/modules/pwmseg-mtktv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+r8152.ko,/vendor_dlkm/lib/modules/r8152.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+resourcemonitor.ko,/vendor_dlkm/lib/modules/resourcemonitor.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+rfkill.ko,/vendor_dlkm/lib/modules/rfkill.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+rndis_host.ko,/vendor_dlkm/lib/modules/rndis_host.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+rpmsg_ns.ko,/vendor_boot/0/lib/modules/rpmsg_ns.ko,/vendor/lib/modules/rpmsg_ns.ko,/vendor/lib/modules/rpmsg_ns.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+rpmsg_st.ko,/vendor_dlkm/lib/modules/rpmsg_st.ko,/vendor/lib/modules/rpmsg_st.ko,/vendor/lib/modules/rpmsg_st.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+rpmsg_ut.ko,/vendor_dlkm/lib/modules/rpmsg_ut.ko,/vendor/lib/modules/rpmsg_ut.ko,/vendor/lib/modules/rpmsg_ut.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+rtc-mt5896.ko,/vendor_dlkm/lib/modules/rtc-mt5896.ko,/vendor/lib/modules/rtc-mt5896.ko,/vendor/lib/modules/rtc-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+rtl8150.ko,/vendor_dlkm/lib/modules/rtl8150.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+ruimotor.ko,,/vendor/lib/modules/ruimotor.ko,/vendor/lib/modules/ruimotor.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+snd-aloop.ko,/vendor_dlkm/lib/modules/snd-aloop.ko,/vendor/lib/modules/snd-aloop.ko,/vendor/lib/modules/snd-aloop.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+snd-amp-ad82089.ko,/vendor_dlkm/lib/modules/snd-amp-ad82089.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-amp-ntp8928.ko,/vendor_dlkm/lib/modules/snd-amp-ntp8928.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-amp-rt9114.ko,/vendor_dlkm/lib/modules/snd-amp-rt9114.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-amp-rt9119.ko,/vendor_dlkm/lib/modules/snd-amp-rt9119.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-amp-rt9120.ko,/vendor_dlkm/lib/modules/snd-amp-rt9120.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-amp-tas5805.ko,/vendor_dlkm/lib/modules/snd-amp-tas5805.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-coprocessor.ko,/vendor_dlkm/lib/modules/snd-coprocessor.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-machine.ko,/vendor_dlkm/lib/modules/snd-machine.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd-pcm-platform.ko,/vendor_dlkm/lib/modules/snd-pcm-platform.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+snd_soc_ntp8825.ko,,/vendor/lib/modules/snd_soc_ntp8825.ko,/vendor/lib/modules/snd_soc_ntp8825.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+spi-mt5896.ko,/vendor_boot/0/lib/modules/spi-mt5896.ko,/vendor/lib/modules/spi-mt5896.ko,/vendor/lib/modules/spi-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+spi-mtkdtv-ci.ko,/vendor_dlkm/lib/modules/spi-mtkdtv-ci.ko,/vendor/lib/modules/spi-mtkdtv-ci.ko,/vendor/lib/modules/spi-mtkdtv-ci.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+spi-nor-tcl.ko,/vendor_dlkm/lib/modules/spi-nor-tcl.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+spidev.ko,/vendor_dlkm/lib/modules/spidev.ko,/vendor/lib/modules/spidev.ko,/vendor/lib/modules/spidev.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+stmvl53l1.ko,,/vendor/lib/modules/stmvl53l1.ko,/vendor/lib/modules/stmvl53l1.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+sw_sync.ko,,/vendor/lib/modules/sw_sync.ko,/vendor/lib/modules/sw_sync.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+system_heap.ko,/vendor_boot/0/lib/modules/system_heap.ko,/vendor/lib/modules/system_heap.ko,/vendor/lib/modules/system_heap.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+tcl_action_monitor.ko,/vendor_dlkm/lib/modules/tcl_action_monitor.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_common_data.ko,/vendor_boot/0/lib/modules/tcl_common_data.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_dybridge.ko,/vendor_dlkm/lib/modules/tcl_dybridge.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_kfault.ko,/vendor_dlkm/lib/modules/tcl_kfault.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_kto_monitor.ko,/vendor_boot/0/lib/modules/tcl_kto_monitor.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_qhb_reset.ko,/vendor_dlkm/lib/modules/tcl_qhb_reset.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_speech.ko,/vendor_dlkm/lib/modules/tcl_speech.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_stability_test.ko,/vendor_dlkm/lib/modules/tcl_stability_test.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_state.ko,/vendor_dlkm/lib/modules/tcl_state.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_uxthread.ko,/vendor_boot/0/lib/modules/tcl_uxthread.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tcl_vdf.ko,/vendor_dlkm/lib/modules/tcl_vdf.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tdlc.ko,/vendor_dlkm/lib/modules/tdlc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tee.ko,/vendor_boot/0/lib/modules/tee.ko,/vendor/lib/modules/tee.ko,/vendor/lib/modules/tee.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+texfat.ko,/vendor_dlkm/lib/modules/texfat.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+time_stamp.ko,,/vendor/lib/modules/time_stamp.ko,/vendor/lib/modules/time_stamp.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+tkperf.ko,/vendor_boot/0/lib/modules/tkperf.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tof_nds03.ko,,/vendor/lib/modules/tof_nds03.ko,/vendor/lib/modules/tof_nds03.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+trd_drv.ko,,/vendor/lib/modules/trd_drv.ko,/vendor/lib/modules/trd_drv.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+tuner_av2017.ko,/vendor_dlkm/lib/modules/tuner_av2017.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_av2018.ko,/vendor_dlkm/lib/modules/tuner_av2018.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_cxd686.ko,/vendor_dlkm/lib/modules/tuner_cxd686.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_mxl661.ko,/vendor_dlkm/lib/modules/tuner_mxl661.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_r842.ko,/vendor_dlkm/lib/modules/tuner_r842.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_rda5815.ko,/vendor_dlkm/lib/modules/tuner_rda5815.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_rt710.ko,/vendor_dlkm/lib/modules/tuner_rt710.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+tuner_si2151.ko,/vendor_dlkm/lib/modules/tuner_si2151.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+usbcam.ko,,/vendor/lib/modules/usbcam.ko,/vendor/lib/modules/usbcam.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+usbnet.ko,/vendor_dlkm/lib/modules/usbnet.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+utpa2k.ko,,/vendor/lib/modules/utpa2k.ko,/vendor/lib/modules/utpa2k.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+vim2m.ko,/vendor_dlkm/lib/modules/vim2m.ko,/vendor/lib/modules/vim2m.ko,/vendor/lib/modules/vim2m.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+virtio_rpmsg_bus.ko,/vendor_boot/0/lib/modules/virtio_rpmsg_bus.ko,/vendor/lib/modules/virtio_rpmsg_bus.ko,/vendor/lib/modules/virtio_rpmsg_bus.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+wdt-mt5896.ko,/vendor_dlkm/lib/modules/wdt-mt5896.ko,/vendor/lib/modules/wdt-mt5896.ko,/vendor/lib/modules/wdt-mt5896.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json
+wifi_ctl.ko,/vendor_dlkm/lib/modules/wifi_ctl.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+wlan_mt7663.ko,,/vendor/lib/modules/wlan_mt7663.ko,/vendor/lib/modules/wlan_mt7663.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+wlan_mt76x3_usb.ko,/vendor_dlkm/lib/modules/wlan_mt76x3_usb.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+wlan_mt76x3_usb_prealloc.ko,/vendor_dlkm/lib/modules/wlan_mt76x3_usb_prealloc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+wlan_mt7902.ko,,/vendor/lib/modules/wlan_mt7902.ko,/vendor/lib/modules/wlan_mt7902.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+wlan_mt7961.ko,,/vendor/lib/modules/wlan_mt7961.ko,/vendor/lib/modules/wlan_mt7961.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+wlan_mt79x1_usb.ko,/vendor_dlkm/lib/modules/wlan_mt79x1_usb.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+wlan_mt79x1_usb_prealloc.ko,/vendor_dlkm/lib/modules/wlan_mt79x1_usb_prealloc.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+ws_tsf.ko,/vendor_dlkm/lib/modules/ws_tsf.ko,,,MISSING_IN_8054,Absent from both fully inventoried vendor module trees; other partition coverage documented separately
+xcker.ko,,/vendor/lib/modules/xcker.ko,/vendor/lib/modules/xcker.ko,MISSING_IN_TCL,Absent from extracted donor vendor/vendor_dlkm trees
+xhci-mtk-hcd-tv.ko,/vendor_dlkm/lib/modules/xhci-mtk-hcd-tv.ko,/vendor/lib/modules/xhci-mtk-hcd-tv.ko,/vendor/lib/modules/xhci-mtk-hcd-tv.ko,ABI_INCOMPATIBLE,ELF architecture or compared MODVERSIONS CRC mismatch; see DONOR_ABI.json

@@ -1,0 +1,37 @@
+name: TCL V613 static research reports
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/tcl-t653t01-v560-hdr
+    paths:
+      - research/TCL_T653T01_V613/**
+      - .github/workflows/tcl-v613-hdr-analysis.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate-offline-reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate generated technical evidence
+        run: >-
+          python3 research/TCL_T653T01_V613/scripts/verify_reports.py
+          --root research/TCL_T653T01_V613
+      - name: Retain research report artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: tcl-v613-static-research-reports
+          path: |
+            research/TCL_T653T01_V613/*.md
+            research/TCL_T653T01_V613/reports/*
+            research/TCL_T653T01_V613/comparison/*
+          retention-days: 30
+
+# Original OTA files are local and redistribution is not authorized by default.
+# Hosted runners validate the committed reports; they do not claim to reconstruct
+# firmware they cannot access. Local extraction commands are in scripts/README.

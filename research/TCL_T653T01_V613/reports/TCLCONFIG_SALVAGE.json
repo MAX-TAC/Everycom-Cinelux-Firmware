@@ -1,0 +1,9 @@
+{
+  "status": "FORENSIC_SEQUENTIAL_CANDIDATE_NOT_TRANSFER_VERIFIED",
+  "bytes": 536870912,
+  "filesystem_bytes": 536870912,
+  "sha256": "c680883d5f6ee6d7260c5276fc90bc6ef58d056d3e09fdb1d7cc8a948ad14d86",
+  "compressed_sha256": "27bbb63e1e8a16d267df085946fc1e64f88c07ad34a82dec32b47c6ac76ac05c",
+  "transfer_sha256": "9c011095cea196719cd26c21e08f161c252c464e8876776d9ec37e8986b9fd49",
+  "limitation": "No valid original transfer mapping available. Sequential new-data stream yields readable EXT4; OTA block placement and installed equivalence are not proven."
+}

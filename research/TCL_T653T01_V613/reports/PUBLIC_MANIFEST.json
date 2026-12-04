@@ -1,0 +1,162 @@
+[
+  {
+    "path": "ACTION_LOG.md",
+    "bytes": 3443,
+    "sha256": "c96857c4091d4845e553aa2eefb51c317f8974b81dccc9afaa48841eeafbd8af"
+  },
+  {
+    "path": "comparison/8054_MODULE_CHANGES.json",
+    "bytes": 30899,
+    "sha256": "29a79a8a333eed7ef0dd05f85fa12af64a6c008e7efb66fa4181936a5a9b4096"
+  },
+  {
+    "path": "comparison/BASELINE_EXTRACTION.json",
+    "bytes": 2089,
+    "sha256": "f98d22d5a2554f9a91070afa8b99aadde084ed3e98d19a7b148de6b3697b39d2"
+  },
+  {
+    "path": "comparison/DONOR_ABI.json",
+    "bytes": 151729,
+    "sha256": "ee65cdc4d7a60d841fef030d13d9fceadff25728cc95d2367be3922548463a90"
+  },
+  {
+    "path": "COMPONENT_COMPATIBILITY_MATRIX.csv",
+    "bytes": 57692,
+    "sha256": "04a01bd1520e62d8d621171cb1f6677cfd8d121dcaa91b5539114efbc8753ba0"
+  },
+  {
+    "path": "DOLBY_VISION_COMPONENT_GAP_AUDIT.md",
+    "bytes": 3956,
+    "sha256": "2322b563183dd93dec290a14214fe42229270292d6491a8014d84f009da1be76"
+  },
+  {
+    "path": "DONOR_KERNEL_ABI_COMPATIBILITY.md",
+    "bytes": 1974,
+    "sha256": "0eba08288ec5129a9194fb4805fec73840d8b53ec328ca589355da9d9d0e3ab2"
+  },
+  {
+    "path": "EXTRACTION_STATUS.md",
+    "bytes": 1793,
+    "sha256": "e65d08a88a9b936541244aa6791ff94b932fdaa522e298dbf0a41fc804bc805e"
+  },
+  {
+    "path": "HDR10PLUS_COMPONENT_GAP_AUDIT.md",
+    "bytes": 2276,
+    "sha256": "b5f228c709b8b3650088c6018546045ac116ff12a85f052c4da7dcde145b7423"
+  },
+  {
+    "path": "HDR_HARDWARE_CAPABILITY_AUDIT.md",
+    "bytes": 1819,
+    "sha256": "85af3ee8eea4df166a1ea05fdf94ca813e72d30f4f5e0a230fc97bbb78ec7594"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1914,
+    "sha256": "ed3399df3a3568b0a3c85d6b38cf2a3775564b465891dc094caca4c873236dcf"
+  },
+  {
+    "path": "reports/DOLBY_FIRMWARE_COMPARISON.json",
+    "bytes": 1051,
+    "sha256": "8a7a8c967edaa33cfca1f3290086e5b1a8b82f19e896332330b430fc6654a803"
+  },
+  {
+    "path": "reports/DV_REGISTRATION_EVIDENCE.json",
+    "bytes": 2844,
+    "sha256": "25b1856200c35dd65cce8649a9c8f7919e642351cf98fd23937c66bc0a1435c0"
+  },
+  {
+    "path": "reports/MODULE_PATH_DUPLICATES.json",
+    "bytes": 2327,
+    "sha256": "f924b7cc96ccbb51311ec08b5a9b1c4a78c764b94eedf47e5fd8d6ff2c5c49c1"
+  },
+  {
+    "path": "reports/OTA_INVENTORY.json",
+    "bytes": 5653,
+    "sha256": "397ef89019f540b77b2988ee7ed7585e9b1241d5f845a1becf7068594ead79d9"
+  },
+  {
+    "path": "reports/SUMMARY.json",
+    "bytes": 355,
+    "sha256": "0f7136467b10d3a43942791584de8d630d6f776197260db4b18c23cc6727c888"
+  },
+  {
+    "path": "reports/TCLCONFIG_SALVAGE.json",
+    "bytes": 570,
+    "sha256": "341a364044d2d82e9f23d2df725f90521768581e1bc951dfd0b2ef0b0ad5f00e"
+  },
+  {
+    "path": "reports/TECHNICAL_INDEXES.zip",
+    "bytes": 2361324,
+    "sha256": "e91da8d535b2ddd9d2d3802c77e29c9f03af99c7769aea609919a0e0cab81865"
+  },
+  {
+    "path": "reports/TOOLS.json",
+    "bytes": 1054,
+    "sha256": "215c5d7f67e0bbc0e5302eebf6c1fda15e59779f8e18d0e7cb2efa88cea88c85"
+  },
+  {
+    "path": "RESEARCH_HANDOFF.md",
+    "bytes": 3719,
+    "sha256": "eec70d3ec0eeae0eb724cc8ba47a3872b0ac8e5802e4e102199fc69fe12fb598"
+  },
+  {
+    "path": "scripts/analyze_components.py",
+    "bytes": 14995,
+    "sha256": "8d897841655a397d7b76b7cbbb11d2070f33457c488a922096f22ef3b70eeebd"
+  },
+  {
+    "path": "scripts/elf_static.py",
+    "bytes": 7698,
+    "sha256": "663462c6758bbfcd42cf76bac7883d89a75dbbcfe93acbfcfa832f3c7856a42c"
+  },
+  {
+    "path": "scripts/inspect_boot.py",
+    "bytes": 8922,
+    "sha256": "0df5a851d826b5106521cb9d88d8a976e568d2166295cea12bdc6a85b54c4105"
+  },
+  {
+    "path": "scripts/prepare_baselines.py",
+    "bytes": 3148,
+    "sha256": "befa4ff9a23c9e6641c27aa93db9b55f5d3c03cd07893cd35b04f4a45622e24f"
+  },
+  {
+    "path": "scripts/prepare_ota.py",
+    "bytes": 15772,
+    "sha256": "1419c3b2baadd32d270dc93a8d4011f0a0bc805605c76f8aeb99dee8d722576b"
+  },
+  {
+    "path": "scripts/README.md",
+    "bytes": 3664,
+    "sha256": "ae0ecc5cf9e726d54851437ce325f785e4ed10be0497fe0dbc8437e71e3adbc1"
+  },
+  {
+    "path": "scripts/refresh_exports.py",
+    "bytes": 2025,
+    "sha256": "8690406ce50d574059e892f5aed5396f1a8fa9d2786f11f1c0b1fba2a71924f2"
+  },
+  {
+    "path": "scripts/salvage_tclconfig.py",
+    "bytes": 2266,
+    "sha256": "0c3c91fd98ce3485fceb4d00f9d090559fdd1e8ebb736e1cc64ed3c7391de2f5"
+  },
+  {
+    "path": "scripts/verify_reports.py",
+    "bytes": 3888,
+    "sha256": "c2cba9a9aedac352b383c02fb1b6681b4e44913d570d14ee4951826537b0b06c"
+  },
+  {
+    "path": "scripts/write_findings.py",
+    "bytes": 27311,
+    "sha256": "fbe7eabc188e7896b963edf9c4e719ace7c3bdcee9f7ac426b76b1e8498fae70"
+  },
+  {
+    "path": "SHA256SUMS.txt",
+    "bytes": 3133,
+    "sha256": "1f4868c9493299f186d6f22dd2ee9fb4772f646057b4281bbaf3b01c818f4ee8"
+  },
+  {
+    "path": "TCL_V613_FIRMWARE_ANALYSIS.md",
+    "bytes": 4391,
+    "sha256": "e87fff09951cf99a887a823b6bc4caf7d241a65aa65ebf04b03e13e16c190a41"
+  }
+]

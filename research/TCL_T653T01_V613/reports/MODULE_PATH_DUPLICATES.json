@@ -1,0 +1,78 @@
+{
+  "aqc111.ko": [
+    "/vendor_boot/0/lib/modules/aqc111.ko",
+    "/vendor_dlkm/lib/modules/aqc111.ko"
+  ],
+  "ax88179_178a.ko": [
+    "/vendor_boot/0/lib/modules/ax88179_178a.ko",
+    "/vendor_dlkm/lib/modules/ax88179_178a.ko"
+  ],
+  "cdc_eem.ko": [
+    "/vendor_boot/0/lib/modules/cdc_eem.ko",
+    "/vendor_dlkm/lib/modules/cdc_eem.ko"
+  ],
+  "cdc_ether.ko": [
+    "/vendor_boot/0/lib/modules/cdc_ether.ko",
+    "/vendor_dlkm/lib/modules/cdc_ether.ko"
+  ],
+  "mediatek-drm-tv.ko": [
+    "/vendor_boot/0/lib/modules/mediatek-drm-tv.ko",
+    "/vendor_dlkm/lib/modules/mediatek-drm-tv.ko"
+  ],
+  "mii.ko": [
+    "/vendor_boot/0/lib/modules/mii.ko",
+    "/vendor_dlkm/lib/modules/mii.ko"
+  ],
+  "mtk-ab-boot.ko": [
+    "/vendor_boot/0/lib/modules/mtk-ab-boot.ko",
+    "/vendor_dlkm/lib/modules/mtk-ab-boot.ko"
+  ],
+  "mtk-boottime.ko": [
+    "/vendor_boot/0/lib/modules/mtk-boottime.ko",
+    "/vendor_dlkm/lib/modules/mtk-boottime.ko"
+  ],
+  "mtk-tvcpuif.ko": [
+    "/vendor_boot/0/lib/modules/mtk-tvcpuif.ko",
+    "/vendor_dlkm/lib/modules/mtk-tvcpuif.ko"
+  ],
+  "mtk-tvpqu.ko": [
+    "/vendor_boot/0/lib/modules/mtk-tvpqu.ko",
+    "/vendor_dlkm/lib/modules/mtk-tvpqu.ko"
+  ],
+  "mtk_realtime_producer.ko": [
+    "/vendor_boot/0/lib/modules/mtk_realtime_producer.ko",
+    "/vendor_dlkm/lib/modules/mtk_realtime_producer.ko"
+  ],
+  "mtu3.ko": [
+    "/vendor_boot/0/lib/modules/mtu3.ko",
+    "/vendor_dlkm/lib/modules/mtu3.ko"
+  ],
+  "ntfs.ko": [
+    "/vendor_boot/0/lib/modules/ntfs.ko",
+    "/vendor_dlkm/lib/modules/ntfs.ko"
+  ],
+  "phy-mtk-tphy-tv.ko": [
+    "/vendor_boot/0/lib/modules/phy-mtk-tphy-tv.ko",
+    "/vendor_dlkm/lib/modules/phy-mtk-tphy-tv.ko"
+  ],
+  "r8152.ko": [
+    "/vendor_boot/0/lib/modules/r8152.ko",
+    "/vendor_dlkm/lib/modules/r8152.ko"
+  ],
+  "rtl8150.ko": [
+    "/vendor_boot/0/lib/modules/rtl8150.ko",
+    "/vendor_dlkm/lib/modules/rtl8150.ko"
+  ],
+  "tcl_qhb_reset.ko": [
+    "/vendor_boot/0/lib/modules/tcl_qhb_reset.ko",
+    "/vendor_dlkm/lib/modules/tcl_qhb_reset.ko"
+  ],
+  "usbnet.ko": [
+    "/vendor_boot/0/lib/modules/usbnet.ko",
+    "/vendor_dlkm/lib/modules/usbnet.ko"
+  ],
+  "xhci-mtk-hcd-tv.ko": [
+    "/vendor_boot/0/lib/modules/xhci-mtk-hcd-tv.ko",
+    "/vendor_dlkm/lib/modules/xhci-mtk-hcd-tv.ko"
+  ]
+}

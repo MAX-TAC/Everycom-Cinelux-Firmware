@@ -1,0 +1,23 @@
+{
+  "python": "3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:00:26) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "brotli": "1.2.0",
+  "sevenzip": "C:\\Program Files\\7-Zip\\7z.exe",
+  "sevenzip_version": [
+    "7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06",
+    "",
+    ""
+  ],
+  "erofs_tools": [
+    {
+      "name": "dump.erofs.exe",
+      "sha256": "31abc61ed997bfd84563abe7eb59f4b1f2e991d0177212c6a40dca54a4bb06b2",
+      "version": "dump.erofs (erofs-utils) v1.9.4-gf36cadb5\n"
+    },
+    {
+      "name": "extract.erofs.exe",
+      "sha256": "18b88825e869d9cdc38c19299e9eb25a5b854c600f11a0d761440915a11bc76d",
+      "version": "  \u001b[0;33merofs-utils:\u001b[m            \u001b[1;91mv1.9.4-gf36cadb5\u001b[m\n  \u001b[0;33mextract.erofs:\u001b[m          \u001b[1;91mv2.0.0-2611122023\u001b[m\n  \u001b[0;33mavailable compressors:\u001b[m  \u001b[1;91mlz4, lz4hc, lzma, deflate, zstd\u001b[m\n  \u001b[0;33mextract author:\u001b[m         \u001b[1;91mskkk\u001b[m\n"
+    }
+  ]
+}

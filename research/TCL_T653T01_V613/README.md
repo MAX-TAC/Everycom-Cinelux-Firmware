@@ -1,0 +1,23 @@
+# TCL V613: исследование HDR10+ и Dolby Vision для 8054
+
+Дата: 2026-12-04. Статус: **STATIC_TRIAGE_COMPLETE / ROOT_CAUSE_OPEN**.
+Ветка: `research/tcl-t653t01-v560-hdr`; материалы относятся к V613.
+
+Главные результаты:
+
+- `DOLBY.bin` одинаков у TCL и обеих 8054; он не является сплошной 01-заглушкой.
+- В оригинальном `mtk_xcalg3pty.ko` **init_module вызывает KDrv_XC_RegisterDVInterface**.
+- `MApi_DV_Init` — определённая внутри ELF функция; в 8054 она **не EXPORT_SYMBOL**.
+- Донор использует другой display/PQ API и несовместимые CRC MODVERSIONS.
+- Из 177 модулей 8054 в каждом vendor у 142 различается SHA256 между версиями.
+
+Отчёты: [сводный](TCL_V613_FIRMWARE_ANALYSIS.md), [DV](DOLBY_VISION_COMPONENT_GAP_AUDIT.md),
+[HDR10+](HDR10PLUS_COMPONENT_GAP_AUDIT.md), [ABI](DONOR_KERNEL_ABI_COMPATIBILITY.md),
+[аппаратные ограничения](HDR_HARDWARE_CAPABILITY_AUDIT.md), [продолжение](RESEARCH_HANDOFF.md).
+
+Полные таблицы путей, хешей, импортов/экспортов и зависимостей: `reports/TECHNICAL_INDEXES.zip`.
+Архив содержит только созданные технические отчёты, без прошивок/драйверов/ключей.
+Локальные `extracted/`, `case-files/`, `local-images/`, `baselines/` не публикуются.
+
+Полная задача исходного ТЗ ещё не закрыта: требуется глубокий разбор вызовов/PQU/HWC,
+а исходная карта блоков tclconfig не подтверждена. Работающий HDR10+/DV не получен.

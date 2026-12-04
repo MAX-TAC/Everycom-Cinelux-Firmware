@@ -1,0 +1,38 @@
+{
+  "TCL": [
+    {
+      "path": "/vendor/firmware/DOLBY.bin",
+      "bytes": 18944,
+      "sha256": "906234f43b55adbf430323b314fa6a375bb12b6d4482dcf98440bdc5f4521717",
+      "distinct_bytes": 256,
+      "non_01_bytes": 16082,
+      "initial_01_run": 703,
+      "all_01": false,
+      "content_validity": "NOT_ESTABLISHED"
+    }
+  ],
+  "8054_1.0.0": [
+    {
+      "path": "/vendor/firmware/DOLBY.bin",
+      "bytes": 18944,
+      "sha256": "906234f43b55adbf430323b314fa6a375bb12b6d4482dcf98440bdc5f4521717",
+      "distinct_bytes": 256,
+      "non_01_bytes": 16082,
+      "initial_01_run": 703,
+      "all_01": false,
+      "content_validity": "NOT_ESTABLISHED"
+    }
+  ],
+  "8054_1.0.2": [
+    {
+      "path": "/vendor/firmware/DOLBY.bin",
+      "bytes": 18944,
+      "sha256": "906234f43b55adbf430323b314fa6a375bb12b6d4482dcf98440bdc5f4521717",
+      "distinct_bytes": 256,
+      "non_01_bytes": 16082,
+      "initial_01_run": 703,
+      "all_01": false,
+      "content_validity": "NOT_ESTABLISHED"
+    }
+  ]
+}

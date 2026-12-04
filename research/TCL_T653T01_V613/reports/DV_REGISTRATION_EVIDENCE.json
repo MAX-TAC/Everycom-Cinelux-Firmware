@@ -1,0 +1,115 @@
+[
+  {
+    "label": "TCL V613",
+    "sha256": "e4efdceca191a5c1715e34cad64bb3649236ef1168d11abac04f31133740d1d5",
+    "elf_machine": 183,
+    "actual_kernel_exports": [
+      "KDrv_XC_ALG_3PTY_DOVI_SetCbFunc"
+    ],
+    "mapi_dv_init": [
+      {
+        "name": "MApi_DV_Init",
+        "value": 126672,
+        "size": 32,
+        "defined": true,
+        "type": 2,
+        "binding": 1,
+        "visibility": 0,
+        "table": ".symtab",
+        "section": 9
+      }
+    ],
+    "relocations": [
+      {
+        "section": ".text",
+        "address": "0xf8",
+        "type": 283,
+        "target": "KDrv_XC_ALG_3PTY_CBRegister",
+        "source_function": "KDrv_XC_ALG_3PTY_SetCbFunc",
+        "is_call": true
+      },
+      {
+        "section": ".text",
+        "address": "0x15c",
+        "type": 283,
+        "target": "KDrv_XC_ALG_3PTY_CBRegister",
+        "source_function": "init_module",
+        "is_call": true
+      },
+      {
+        "section": ".text",
+        "address": "0x1c0",
+        "type": 283,
+        "target": "KDrv_XC_ALG_3PTY_DOVI_CBRegister",
+        "source_function": "init_module",
+        "is_call": true
+      },
+      {
+        "section": ".text",
+        "address": "0x278",
+        "type": 283,
+        "target": "KDrv_XC_ALG_3PTY_DOVI_CBRegister",
+        "source_function": "KDrv_XC_ALG_3PTY_DOVI_SetCbFunc",
+        "is_call": true
+      }
+    ]
+  },
+  {
+    "label": "8054_1.0.0",
+    "sha256": "6155a2a8580f31e689239417a26d0cfdd3503b3fce52bedaed2157b7e5473d3d",
+    "elf_machine": 183,
+    "actual_kernel_exports": [],
+    "mapi_dv_init": [
+      {
+        "name": "MApi_DV_Init",
+        "value": 1156,
+        "size": 32,
+        "defined": true,
+        "type": 2,
+        "binding": 1,
+        "visibility": 0,
+        "table": ".symtab",
+        "section": 4
+      }
+    ],
+    "relocations": [
+      {
+        "section": ".text",
+        "address": "0xc94",
+        "type": 283,
+        "target": "KDrv_XC_RegisterDVInterface",
+        "source_function": "init_module",
+        "is_call": true
+      }
+    ]
+  },
+  {
+    "label": "8054_1.0.2",
+    "sha256": "6155a2a8580f31e689239417a26d0cfdd3503b3fce52bedaed2157b7e5473d3d",
+    "elf_machine": 183,
+    "actual_kernel_exports": [],
+    "mapi_dv_init": [
+      {
+        "name": "MApi_DV_Init",
+        "value": 1156,
+        "size": 32,
+        "defined": true,
+        "type": 2,
+        "binding": 1,
+        "visibility": 0,
+        "table": ".symtab",
+        "section": 4
+      }
+    ],
+    "relocations": [
+      {
+        "section": ".text",
+        "address": "0xc94",
+        "type": 283,
+        "target": "KDrv_XC_RegisterDVInterface",
+        "source_function": "init_module",
+        "is_call": true
+      }
+    ]
+  }
+]

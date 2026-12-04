@@ -1,0 +1,712 @@
+[
+  {
+    "name": "btmtk_usb.ko",
+    "v100_sha256": "eb72240e9e7e5e428fdd434bec4adaab497063b85e8d3d62523a1490e179606b",
+    "v102_sha256": "faf7de6134260fe924c112de5042759c0d0da3eb065dc03cbf79684dad37b53c"
+  },
+  {
+    "name": "btmtk_usb_unify.ko",
+    "v100_sha256": "7f79f2c477d32b07cbe34c8a159626b348aea248ce61f44e5faafab963e3c64c",
+    "v102_sha256": "b5fcedec452e651bbca6aacc96ba489f19b1ab6c5a07e9e12680c9b6fdb1bcf2"
+  },
+  {
+    "name": "cb2.ko",
+    "v100_sha256": "724f3f6cff15fe2b62f779c33d5bf0020d2c7bb0e8a2fa1c3bd2b6de0615816f",
+    "v102_sha256": "8b1ce4a807026738e965a68a52227279d84f58463c689efa07336e392a832e65"
+  },
+  {
+    "name": "cfg80211.ko",
+    "v100_sha256": "2bb21d24af38ba7e91efd12855053cf43464811f4c0c40373864af056d0d05fa",
+    "v102_sha256": "110a7c271278c253f6309acf429e9d32a5a4b8fed465c9b3c536304a4a98c72c"
+  },
+  {
+    "name": "cfi_nonGPL_patch.ko",
+    "v100_sha256": "2570626de262ae26a94ede3263675699873128ef2275bdee883aadf1cb5a7ba3",
+    "v102_sha256": "01fc8e41edb796caaab98d8a6142a374f9ee08893bd9c4481f6f76959b51a2c0"
+  },
+  {
+    "name": "clk_dbg.ko",
+    "v100_sha256": "73349a6a70ab35090912e1eb3ce92ff3300d49046b06499a0cf81e7c1d5f73bf",
+    "v102_sha256": "99cde2f238f280f42903979103132a3e2a94803ef0db003f5a60effede74d3e7"
+  },
+  {
+    "name": "cpufreq_ondemand.ko",
+    "v100_sha256": "807306b0229ed8b64e8499011dbbc41916bc36244451431df514c97440a611ec",
+    "v102_sha256": "59781a8c5cc86b8f902b3a48e2e136bb4e923dbb33e9798268a13f52d6879171"
+  },
+  {
+    "name": "devnode.ko",
+    "v100_sha256": "b3050a4f051e2dd8574c1af6c7d0911edaa08871e4bc60d6ac1a480b33b69530",
+    "v102_sha256": "8a5f5315ca2f328d1034dcc2ce0aed204ee93670b8f009eaba377b3ba1ab545e"
+  },
+  {
+    "name": "dtv_driver.ko",
+    "v100_sha256": "406406bdb6f8791676d2c0dff6c0139b1c4788d09590a3e1b00e919a909d954a",
+    "v102_sha256": "e5e5aba254c1f0518c791cede0ba7342393ed54d3494515632776dd3ea0dd5fc"
+  },
+  {
+    "name": "emi-cen-tv.ko",
+    "v100_sha256": "99cde33539807a83fa3387cdc1e66182adfee37379c629058d2db15e9c943fd6",
+    "v102_sha256": "6544ca5c234e8ebab1317de9c074283b728df4a2fbd5962d8396b8c7f190c15e"
+  },
+  {
+    "name": "extcon-mtk-headset.ko",
+    "v100_sha256": "0aa1b85e33ae90043ef21b143495c2f62f69aad3ab0769e0cace9e5e292c2083",
+    "v102_sha256": "f686c17aea47c7e8afe60f3944acee8711bd2180bb9267eebd9adaddcb809174"
+  },
+  {
+    "name": "fusion_mtk.ko",
+    "v100_sha256": "ba08c9a261e4fdbb3718dcfa671a8bac78cf9e7b7755427e6148ac68e309ee4a",
+    "v102_sha256": "4eab03949518109982d5de8543599754279e76a9f938872395d5b3a272664599"
+  },
+  {
+    "name": "hdcp1x.ko",
+    "v100_sha256": "e0919d00a39b47386f230e6388969732f319fcdf04fd7e11c81834a66050826d",
+    "v102_sha256": "d20f1259279e16ed65b6600043db3af201f2c35f4d3575eea0173d60bea794b4"
+  },
+  {
+    "name": "hdcp1x_mt.ko",
+    "v100_sha256": "41848caad89fd16db5f57f1270ccb03097a7e67bc2e128fc0a0a2d28bbe6fcfb",
+    "v102_sha256": "d2c987d85808f03c5a00b662af48ad618244dc99992e3cfbdcee0176a3f54533"
+  },
+  {
+    "name": "hdcp2x.ko",
+    "v100_sha256": "5b9dc703d263e855358589fdb349d61fce419095928bea0856afff8b3ced3e1a",
+    "v102_sha256": "fbae69b62ee29c9781e51173cd66bf7b7ff5e10b3a6f2086c318aedd9e559522"
+  },
+  {
+    "name": "hdcp2x_mt.ko",
+    "v100_sha256": "ee761fb76425f51a39f5684ef7c4db184b5525a6a7f7d8fbf36dba30cd0383b7",
+    "v102_sha256": "1c80fdc20e130f7f26bec89f8e6ee9cf4bf1ddbaf79737a0ac4159550a398c04"
+  },
+  {
+    "name": "i2c-dev.ko",
+    "v100_sha256": "9f086d9146f47964ac043db15a2724e410c369c951cfc8cf5f0e07d261f935c3",
+    "v102_sha256": "22481369b29e6538909a4ba17f9fcca43c2ef5b551e2272f77adf80cc57e93ba"
+  },
+  {
+    "name": "i2c-gpio.ko",
+    "v100_sha256": "6558576378dcacda28d55d19c986dea1a8a2f326312fbcaa83979d10e6e55da5",
+    "v102_sha256": "c65dfa60a6bf20f1e952473a698a223e8656792f6e1f78d8e72c4c9af6897c14"
+  },
+  {
+    "name": "i2c-mt5896.ko",
+    "v100_sha256": "f97fdf012762524b6cb5e032b690747b69d608486a105ca8359260c80238094f",
+    "v102_sha256": "a8b5134a6775fbef27276f26caf95348253ac73af41cf45553496cd6c056b2a3"
+  },
+  {
+    "name": "iniparser.ko",
+    "v100_sha256": "df0534ef84c0ce91bad17eef8b4fe4455d294f04e397938723a8c82247316794",
+    "v102_sha256": "1658f0f8db6176543814d208e6eb8593e6595d49554262ad6952fe7d740ba33e"
+  },
+  {
+    "name": "kdrv_ldm_sys.ko",
+    "v100_sha256": "88135106ee810159d3f833568baa7e532c3d1620b4ec0b37c5b44bebf9e17026",
+    "v102_sha256": "225918a09dbd2109ef9dc2bc5f1cc3cd028c81b7d7c248a5821732684b2db8b2"
+  },
+  {
+    "name": "keypad-mt5896.ko",
+    "v100_sha256": "0d1b14358178471ad2ba29be32503db154ee5b9a2a52afdd95516c42d29b108a",
+    "v102_sha256": "ae3b5d415e14099021ebc5e39a28a0ddcf9db3d25fe5cb3e1281a63ced021d63"
+  },
+  {
+    "name": "leds-breath.ko",
+    "v100_sha256": "88c3a7fdc9f6ecc0df3f0b393f3ac117c8c6eababf209e79efb07b8e30813612",
+    "v102_sha256": "51aa985e7d1452ac0e8008a7ef447394e8078ee191d01fef2ac1d3f6be717abf"
+  },
+  {
+    "name": "leds-gpio.ko",
+    "v100_sha256": "f262c4038fb6b64cf257fc82cf0f4cec2e893ebdf913f3648c52cbb03f9712e7",
+    "v102_sha256": "8570a681a53bfc602fbf81dbd6a4b3adc1f884f548387b191c926cf61e897cba"
+  },
+  {
+    "name": "leds-mtk-irtx.ko",
+    "v100_sha256": "603452caa23244cbb001fd81cb53a523f40811a230bcf5e727e8b147337c23fe",
+    "v102_sha256": "e5a1edb8ef6ab6e6d014e619fb08fe4146eac55e7a837f86ab317b4d76cede26"
+  },
+  {
+    "name": "mali_kbase_mt5873.ko",
+    "v100_sha256": "9918dfaed72164578c4683d6864c7a44266d65a282450839fa9c619f323d0747",
+    "v102_sha256": "7d70f6feb76fec880dd5d4bdc4e0de01b4963879ed25b8abc62b6f9ca3deb426"
+  },
+  {
+    "name": "mali_kbase_mt5876.ko",
+    "v100_sha256": "fd7c42ddba8b5a67aa710a65837893882bd514d937ea9d8cf7c32d79c1ce1ecb",
+    "v102_sha256": "7fef1587de94ac4b1d5cea7e7e07111c711ba0cf5d268657e8727bffef6c3d9a"
+  },
+  {
+    "name": "mali_kbase_mt5879.ko",
+    "v100_sha256": "6f9dc96ed51599bffa81f52b368babea0903bb37f5e73f98f200aaec704e84b3",
+    "v102_sha256": "2fbce2246d306a9320665ae341e915455f4d08acab8156a6920c1c06db19c1c0"
+  },
+  {
+    "name": "mali_kbase_mt5896.ko",
+    "v100_sha256": "205829facb76a34fe106e907c335953dd8de49e8606ff7d8b1ee668d05145c12",
+    "v102_sha256": "f5d5c2a8547350b3b1a14dc12f5dc273c27ff4941c50c0c406d30834343e76bb"
+  },
+  {
+    "name": "mali_kbase_mt5897.ko",
+    "v100_sha256": "efa73dbce5b8ab4f947322355ef35040fd371dc0085013b6e1703e58c262f0d9",
+    "v102_sha256": "5b3de165eb6d5e7c2ba3534d97ed9cf01479e156cd3f4734d545e61941c5e80a"
+  },
+  {
+    "name": "mdrv-alsa_driver.ko",
+    "v100_sha256": "709c52e4c78d8e908acd69a2cc75e49ffe0c3ca06687be0274085b7f82689e15",
+    "v102_sha256": "93f81df240aea5e80c489b2bd483c84faeb60e6e729bfab4dfaa091d09f51ce6"
+  },
+  {
+    "name": "mdrv-gflip.ko",
+    "v100_sha256": "72c5cdab945a55d83ef98c76a317d7ddc47a63791c79682e0129d3ddf0fee97a",
+    "v102_sha256": "aaffb90a98f92c257ede8488cee7f4b63b9a0cd836282ad5d7a095d0d5177df8"
+  },
+  {
+    "name": "mdrv-graphic.ko",
+    "v100_sha256": "20fe7dad53893ab91fa1980dd4d8c192142fd13b5b57fdaa91bdc87a5f6a7dcf",
+    "v102_sha256": "3beb60b828830e167718466b8dc91da657f179a4780d0bb5075859dc08f564dc"
+  },
+  {
+    "name": "mdrv-mpool.ko",
+    "v100_sha256": "a7e29e43e81ba5a2917a901f37a2786d76e68efe4cccbbe64a7c9b8d88f5f5cb",
+    "v102_sha256": "c28c08ad374c19412c109f7a3836268be0f82ffe2e3d3b47304c851611d77f77"
+  },
+  {
+    "name": "mdrv-pm.ko",
+    "v100_sha256": "0054150346ff103ab29318c0e1c98abf3f91ad5ff7aa2020ee1b729f388b7a88",
+    "v102_sha256": "747c8a8d5b3adb624b0a22e49166b4473818d0ed3087c8f96c52c924824be83b"
+  },
+  {
+    "name": "mdrv-sc.ko",
+    "v100_sha256": "de8d467927ec5b65a81929c5935de787772db8ae919349274e4d94b283a221e4",
+    "v102_sha256": "50d546f30866124daee28ed2fbc94f5b9e2ed88c1d0540994b59d0a385a7d890"
+  },
+  {
+    "name": "mdrv-semutex.ko",
+    "v100_sha256": "81fd34bc8e25ed47052580318043284c87993aaad7b95753d95b272367682233",
+    "v102_sha256": "04c76220b9c48ca446e4bd7e5e7e2671310dd37ce105cbfe15d0606a99d881dd"
+  },
+  {
+    "name": "mdrv-system.ko",
+    "v100_sha256": "1701963902ddcdd0879c6ff510a1e57a540323fb4e32f90a94a059a4ce33dd49",
+    "v102_sha256": "2e2b56eb8aad77d1ed514b261f5d0d1f244284c6cc695559d1e5a49cff4ec36f"
+  },
+  {
+    "name": "mhal-alsa_driver.ko",
+    "v100_sha256": "4c53c354cec80b1629744526937eb872220d4cfa5f24fd77cb744657ce49fd2c",
+    "v102_sha256": "31ee6bcb7f1b3a54245a6f19c190b54b4932153be3794e08ad69f9b739710013"
+  },
+  {
+    "name": "mik.ko",
+    "v100_sha256": "2d647518829c5f0706d995793c22d1a88043323ef64f3a775ef7256e32a9fd00",
+    "v102_sha256": "b409427f7934846fe054c02b26ad6711ec2456338beeeea86bc061a358f316e3"
+  },
+  {
+    "name": "misck.ko",
+    "v100_sha256": "ed5693e3afeaa80fb109fae97cfe84eaaee1ab3abf435862a4a845d2dfb909e6",
+    "v102_sha256": "888d8854c213ef131623f167e1bdf8f3dc336cb7f0037323c6a47e87e751731e"
+  },
+  {
+    "name": "mt5896-mailbox-mexico.ko",
+    "v100_sha256": "765d32238c186e9ef4efd079a384303bac176b1e58c779bfeded57154817d86a",
+    "v102_sha256": "844448a3f86c7c3289632c92d56ff6a0d62e69b2b06c10a26b2dd7581b36c0c1"
+  },
+  {
+    "name": "mt5896-mailbox.ko",
+    "v100_sha256": "e067aab01b3f833836e16a927486d333b57a863b4a70cbe0402d25bdb7b1cdd9",
+    "v102_sha256": "4f478d1eb582f3a07c3ca0d7e0744c7caa9f1bbfe58c90c9e820c89ddb336808"
+  },
+  {
+    "name": "mt5896_saradc.ko",
+    "v100_sha256": "55691d9fb861747dc9592d1fe1c56e71b6bc1c15e387157217c2a6b9f54f7cc9",
+    "v102_sha256": "280c91a19519d89c085ca8cefa54afac9f4a0a1741405d9e2742a02d45ee51af"
+  },
+  {
+    "name": "mt58xx-thermal.ko",
+    "v100_sha256": "bb4e532eb4689d7fe290729559c0c074d680acdb3a893253c042658fea16a92c",
+    "v102_sha256": "2e04c2a9cc027f92761173dde413e154aabe88b3cdb9fd06ac867ea46b3cfb75"
+  },
+  {
+    "name": "mtk-ab-boot.ko",
+    "v100_sha256": "33a92d8e175a4313f540872b497d508f1b59f548b5f87fa83d904fc784b6cd42",
+    "v102_sha256": "90cfc27fa9097c2ad17d407c2cd49ee39fc8f9b304a28a7e5fa15e839310c5c7"
+  },
+  {
+    "name": "mtk-aloop.ko",
+    "v100_sha256": "8180ee68e34985716c4b7e7ade0b3383350283579f0106e56c4f74dc7fa74953",
+    "v102_sha256": "6a910598a19c3fb4ba03ed8941011191b64e3819d755bd47d09f68434fb727a4"
+  },
+  {
+    "name": "mtk-audio-mcu-communication.ko",
+    "v100_sha256": "19409fb64bf2886e86068f3449d34a9f283e5086d92294e56a8bb3af8621d381",
+    "v102_sha256": "8453c29f5c5f59ef90b083a8331e7e74d5b20da9dadeb19227de420b63f21d92"
+  },
+  {
+    "name": "mtk-audio-mcu.ko",
+    "v100_sha256": "339707e56531a72b3d9a5bdbc63d84279084edfce375298c8eb4172535b78b8b",
+    "v102_sha256": "4bdc2e06832cf91253f2ef54b974e7d83a03e4a6feadb2f014ffa72a2c1e6186"
+  },
+  {
+    "name": "mtk-bdma.ko",
+    "v100_sha256": "2a06b1f353a19271bfcfffbb9e94a2747fd2cdd62de2ce9ea16308d325c56bab",
+    "v102_sha256": "b964adfed64d03b05fbd9e08aa90b7a509015655d19136bd2770f095ad3deb21"
+  },
+  {
+    "name": "mtk-boottime.ko",
+    "v100_sha256": "f0cfc15f8a00658cc3e0a2b6412d70797b7d588699c471f74b9fbd4dafc0ab31",
+    "v102_sha256": "a1c64c71569b961018478ef7c8216bb1c06b87a176746799d43fd7734abbb2fe"
+  },
+  {
+    "name": "mtk-bw.ko",
+    "v100_sha256": "a83f1df7fd723372255e29e376de031eda5f3a603c8bada89b8697ba357e40c4",
+    "v102_sha256": "1b7a75133775d1905480673c0f68a666494d3e3118fc8690b4f3f442a3ca4d90"
+  },
+  {
+    "name": "mtk-db-tool.ko",
+    "v100_sha256": "d3a287d9d37a1a6c890f55a388ace1ce5d88d4d0148cb1464b2328ece4cd6f21",
+    "v102_sha256": "ff9d1c049fcce32ef26467d8c207d8ce6e04b6c096012433678459948f58e052"
+  },
+  {
+    "name": "mtk-dramc-ca.ko",
+    "v100_sha256": "5e177d06a6b55fc3d6e8be759de161e207f43c8b5ad8e912d1c823d4a3a6d9d4",
+    "v102_sha256": "9f1517c43ef7e2aaab1099ba1c2e5c3c90ab8ef640c104aa8efc3b25e1680292"
+  },
+  {
+    "name": "mtk-dramc.ko",
+    "v100_sha256": "ea734c4332f84345f114eee61bf2f01b4cae7cf265d07404234e6274462c8864",
+    "v102_sha256": "8e28b0b1b2f9c2e466832ad8b7b6affbdefa80222db933538e8b8cbc1958d4a2"
+  },
+  {
+    "name": "mtk-es-buf-mgr.ko",
+    "v100_sha256": "de218352f262e1bfdaf7a97ac9157fb65e54fe6ac786d87a824fd4cab32e3e23",
+    "v102_sha256": "21ae279adfe0ece3fc1d46e17c9e3e60f5490838781930b38b204962bbc3fec9"
+  },
+  {
+    "name": "mtk-ir-tx.ko",
+    "v100_sha256": "9d9e7ecf7dbcb68267d8870a10c438f707539875c5cd9f37d8a41df21422bdea",
+    "v102_sha256": "dddb9a7231bf6c083bdc3d20a5f91f4a992510ac078893a4697773b98e2bb13e"
+  },
+  {
+    "name": "mtk-ir.ko",
+    "v100_sha256": "60d87332756e5860a84def38ac0178d73906ac3ee1e9fd1e5ab83e5dc9bc9e2a",
+    "v102_sha256": "284b8764201e8c8d1e44b03816444072e6a751484ddb88949df94b68c5c977d8"
+  },
+  {
+    "name": "mtk-kmiup.ko",
+    "v100_sha256": "6a5adb7a0ccc11a323f86e2d50839d1750ccca8518f09d15ff5c09df58e10306",
+    "v102_sha256": "1ac3323fdc8426a7217a7ebffa9d12a72b96cc3da8e8f6d9e6fd4319c3dedf87"
+  },
+  {
+    "name": "mtk-memory.ko",
+    "v100_sha256": "7f85ea14a9d7b0480d5d267cbbef40cfb9124c48fa69552026b3ba432f799d53",
+    "v102_sha256": "a691581b8ac5cf1643d93e7ed6d92fe617d249436fa6b7f34c89a2497f3208f2"
+  },
+  {
+    "name": "mtk-mic-capture.ko",
+    "v100_sha256": "41039d2b249cd9aff7aad106cc865f9ecac4ff69e9dc54997448a713ab6b7c49",
+    "v102_sha256": "e584515b0fdff1301dd060a3de1b1d69e222e69187a3fda19918e2c763b6a82e"
+  },
+  {
+    "name": "mtk-mic-communication.ko",
+    "v100_sha256": "f8f71b92973ea5cb371b74e8941fff83075023bd0daaf4384ecd03069acea86f",
+    "v102_sha256": "9453a3f174a3c61ce150178172c15ed246897755583bf50765e9615ef4eb2b95"
+  },
+  {
+    "name": "mtk-miup.ko",
+    "v100_sha256": "289101227d24e41e5e7443230c255c220c1965fd68009aea6588d71f22a998cd",
+    "v102_sha256": "4b22f7b5aa824aacfef75ee5732cc0bdbbe066e5edf64c2c96178fe38e97b05c"
+  },
+  {
+    "name": "mtk-miup_debug.ko",
+    "v100_sha256": "deb5ba34f582c4eb9cb29d2daa07a020691daa1f0142eea996d7d392caad2390",
+    "v102_sha256": "d27ac209b74ff35240fa8be7c5ff9d1240fd7cf588e367e3a6973f266a1eacfe"
+  },
+  {
+    "name": "mtk-module_thermal.ko",
+    "v100_sha256": "9a89a43cc8c700bdd229d6b062181c55c56814aaea4b35876f03eb21885745bb",
+    "v102_sha256": "e5ac0b9bc104df51077d593eeab3bf4eee3f5b19b4e1c24cb17532ac3460b3c5"
+  },
+  {
+    "name": "mtk-pm.ko",
+    "v100_sha256": "a3a186861d1d85422ca60eb8cf29456a3a20d44b6fb52f046c6ad1481bc5e247",
+    "v102_sha256": "d66e965042b8d77a3b0744804aac558cd6b6c3bf8aa95e2bace5900ec578454a"
+  },
+  {
+    "name": "mtk-pmu-cec.ko",
+    "v100_sha256": "fe350d025cd136a51a966a9fa231837b0c2cbfdb506f400d47222d50ca65211a",
+    "v102_sha256": "c0266363488c8a7bfec054c57457f43d904c5b3077ed972eb59586ff683243fd"
+  },
+  {
+    "name": "mtk-pmu-ir.ko",
+    "v100_sha256": "f00a9ee4d9681448040cb6406bfa857e8eee9a4e5b5d47bd0c459c8f7b25bbe1",
+    "v102_sha256": "ae8716d26768e5a727a0816c776ea99dbc161cf3303a0d86e843b0b1a2db09cf"
+  },
+  {
+    "name": "mtk-pmu-keypad.ko",
+    "v100_sha256": "33dd3e36441a8592f5b2edb701af10fcf2178813aa787b29fad5b02482a49806",
+    "v102_sha256": "4391bcebb6cca6d65d6e450d1b267cfea402276a40667035ef982bcb1441629d"
+  },
+  {
+    "name": "mtk-smi-tv.ko",
+    "v100_sha256": "8376d2f87f967c599b960ae0e10cc59cc439907d2c55603fbdbba92edecce64f",
+    "v102_sha256": "3226dbe3e1199c8fbf375ab574ed77d3ae674b3257d2fd5f298bd368931a2a7a"
+  },
+  {
+    "name": "mtk-stctrl.ko",
+    "v100_sha256": "ef0fd2a5ae916bfba0dce9cc17b6997d3191398bf37396e8b2c96a33cc511cb3",
+    "v102_sha256": "a33ef06cd9ee2691aade4f75fc063f3791f0c97bb6b9c5bbc620e6534aaaa703"
+  },
+  {
+    "name": "mtk-tv-atrace.ko",
+    "v100_sha256": "cb8d794c4717af403b59ddf2db08ec2558d2062adf82adbbe395ad0b63ae510d",
+    "v102_sha256": "341d231fc6f66947a8a891d16dbf2a2aded4814e2e3c98fdeb7b0c7fd329c149"
+  },
+  {
+    "name": "mtk-v4l2-jpd.ko",
+    "v100_sha256": "534fff798ad64e0ef22e2341d74167cf6a8c1c1aa3b32927d0cf8570c6aaea20",
+    "v102_sha256": "d5a8e53ebb80d619534daefdaab9b58d7125b952e9533ad233002cce8e28e859"
+  },
+  {
+    "name": "mtk-vcodec-common.ko",
+    "v100_sha256": "2ff1e4374dff45c6972fcce2bfaed3ca6cee212f17d8360a5b45b73d05231853",
+    "v102_sha256": "62a57fdfa6d8741ffba83d3c0fd3bcaa46740fc5ccef318247f225d15955e851"
+  },
+  {
+    "name": "mtk-vcodec-dec.ko",
+    "v100_sha256": "a08dc6a08df98f08a516d174f48ce84cad6de1c1c24390276df4fc3617f682ad",
+    "v102_sha256": "358359158428e17a0f671642edb8ab496ee95e7b1963b80d923976aa06b354fc"
+  },
+  {
+    "name": "mtk-vcodec-enc.ko",
+    "v100_sha256": "945ec0d9b639aab4595e7bf3f7b3b2ee64f5be63c6ea5290f40a5bcfffbc4be5",
+    "v102_sha256": "44d43898a214c39f10a626661923b03ec9b1539b722329ac7e75cc6a45457ff2"
+  },
+  {
+    "name": "mtk-vcu.ko",
+    "v100_sha256": "290c40f39315f65161a333e6ffe49ff8038b8808fee53e7c5fbe13bc70dc1b3b",
+    "v102_sha256": "89f04fbd72b7999e87a8e5521d2a95023c8acb0c48f1591ea576b8e08f41b643"
+  },
+  {
+    "name": "mtk_als.ko",
+    "v100_sha256": "b3a05f7d9144d2558a5efd9f99c210a9c0cd789452d464193ca82bb9bbd826ea",
+    "v102_sha256": "a104ec95c9703c22f109ce943121770b98e486489fe94b5c93b3e4de6ed3e172"
+  },
+  {
+    "name": "mtk_dmx.ko",
+    "v100_sha256": "d4b91cce1f40ceb250b5a1dce8112dcb69d885d29e6c985d0d65d5ed0f76da5c",
+    "v102_sha256": "8ffd102752341b12085777ddf7bd167bd9d38d2c1f2d32be65381d8f692820c8"
+  },
+  {
+    "name": "mtk_gmac_mt5896.ko",
+    "v100_sha256": "d7792a2ef10e8dbf35e0215ce81f67a414b7479eef36f2394acfbb62fb8f3da3",
+    "v102_sha256": "f5697ab8407b82cfc0824a304b7e8890ddb886b6bd139356f412abbf48c1d6be"
+  },
+  {
+    "name": "mtk_iommu.ko",
+    "v100_sha256": "09ed49106e80f098c5bfc55888a7281ffeb13186b84e90c2db6a867c0f33adbe",
+    "v102_sha256": "863cf89473e93400a6b0bdfac94181b1d5df2433cc5fddd5f37b826454e5de8f"
+  },
+  {
+    "name": "mtk_irs.ko",
+    "v100_sha256": "717954e3e0d87e94e186b7ce8c070be4e9a7ec7dc8dbcb79e7cc7e8a2706fe30",
+    "v102_sha256": "1c9f595fe43f4e360daea855d1215f5858fc2bf10e213315e72b5fcbb0b847f9"
+  },
+  {
+    "name": "mtk_light.ko",
+    "v100_sha256": "8dd906ebb024f6811951463c315e73caf79f76ebb8f86967fee25ddbf3234b25",
+    "v102_sha256": "f8ac5b6939fc26a744b00beba33a6a16fcbedbe2813fb886a23008ffd32693c1"
+  },
+  {
+    "name": "mtk_mic_mute_drv.ko",
+    "v100_sha256": "4e9b6bf70697fd32bd892545a26e6af3ec8ae43c8dff8e1f34dbc23d176b9380",
+    "v102_sha256": "fd024af00fa52c6fc701e4bf85dbaec1b71d1b42ea210b7a9d9d2de8221e69ba"
+  },
+  {
+    "name": "mtk_pmu_rproc.ko",
+    "v100_sha256": "129256cb3cbe0bc640d667e09eb01383ef67e18d2611e24f4d188ed03bc10d05",
+    "v102_sha256": "e44003c6f998d73e1e438e6f3b6025edeb6952d8630741c6fceba417e7f737f0"
+  },
+  {
+    "name": "mtk_realtime_example.ko",
+    "v100_sha256": "a8e2217497e65e557092cbb6ecb4c5d138ea7996eab112715bed9a2d73906d53",
+    "v102_sha256": "5d4a283ee36c561d10419d990981346352fa30c9e79b515e8a85abd75424139b"
+  },
+  {
+    "name": "mtk_realtime_producer.ko",
+    "v100_sha256": "b9d5eb3d0b5c6f3fc36715096fb40a69b877f9749b673b68473e0299ff8400a7",
+    "v102_sha256": "42934f4f7ff54b652e25e1a67b2f0afc11f6495d7952ffed6f1ef6542dea377e"
+  },
+  {
+    "name": "mtk_tee.ko",
+    "v100_sha256": "bd5fbacbbb420d59d1cb1e5ce793149e3f28323f5325c453bec240bc72a475c5",
+    "v102_sha256": "f4858545baf04e2da4f7cf6ddb984b70761b5ca8c5dce4efd47567a947789529"
+  },
+  {
+    "name": "mtk_test_cdev.ko",
+    "v100_sha256": "943bbbb2174e573c6ff4f166e22c33e00891c4524a139f875b09dc01eae8fb6b",
+    "v102_sha256": "f0489a7517f48db6c9e80132ecc29106dc417ec91c798cd5bbe457675b3ef7ba"
+  },
+  {
+    "name": "mtk_v4l2loopback.ko",
+    "v100_sha256": "581d7ea5a009a8fcc10267c09b2944d386cb3028c9a5211ef52d75b721f14370",
+    "v102_sha256": "cb1e6be557fdfbe1df9895f8876385133c43a7c66dafddab49149bb04189cfc3"
+  },
+  {
+    "name": "mtk_zdec_drv.ko",
+    "v100_sha256": "7a8ef592c693981a9b41999da729c430502da526187863ed002ee6794281461c",
+    "v102_sha256": "82a08946fee64b982c64afb73247cfeb2be06de62c85ba4f9ba571280ec5b847"
+  },
+  {
+    "name": "mtk_zram.ko",
+    "v100_sha256": "7ad43afa23d40526297fae81fdb9f8602bd80f357279de99e2770109ee4be07a",
+    "v102_sha256": "b736009ccaf6362ae69f0534545eecc354968783fafd86ddf6b06e920ac9650e"
+  },
+  {
+    "name": "mtk_zram_genpool.ko",
+    "v100_sha256": "63516a090598d548ff294dd478dec4d3e03d24d5c5dd6ed3a12a0a7222f09a39",
+    "v102_sha256": "41a4d32b23687ad2eb4a5852a777e28270baded1daad0ac2b34e4f0aace8b708"
+  },
+  {
+    "name": "mtk_zsmalloc.ko",
+    "v100_sha256": "dac87fd44e6c7a420a2bbf6c4b737d311f75fdbbc868a0a40c831e8e07157002",
+    "v102_sha256": "f0ad508bcef10ad9230a67b5953895780b93f3b0ee08a534e78b69cdfef6e938"
+  },
+  {
+    "name": "mtktv-cpufreq-ca.ko",
+    "v100_sha256": "942df2865abfc6f4d16980c3571063dd95d9c6599d80e4d7e35c3288e9ad8520",
+    "v102_sha256": "057b6b7b1f47459a6b4938244c9527b456c2bfa89e94dc6035bfa00ea3311c87"
+  },
+  {
+    "name": "mtktv-cpufreq-dbg.ko",
+    "v100_sha256": "381d072acd142022a299f5c3eb089e6707761298266e6c235ec0b42b5510855e",
+    "v102_sha256": "5563f6438d49bdcb4eba4801405682e73c704c9ad0332c2e87f433f2e8afba07"
+  },
+  {
+    "name": "mtktv-cpufreq.ko",
+    "v100_sha256": "91e19880e8caab9cc37bd0008b89a7f43e0e3d6e4843ab89820d1078e4f64808",
+    "v102_sha256": "cf286cf4503e3806730ff03a35264d5caad7468beceb04b3437ab0df403609cd"
+  },
+  {
+    "name": "mtktv-regulator-mt5876-core-power.ko",
+    "v100_sha256": "974cab185b7dff33f859564649bf50b28a08fa8799ceff0e0327609ea41264b0",
+    "v102_sha256": "5d109942056553facc97ab393e0c107ac9c4f28994dd3a20e7de74185e7a61f6"
+  },
+  {
+    "name": "mtktv-regulator-mt5876.ko",
+    "v100_sha256": "33c0a155d7c75a9ebf879fc686fcda230a01847600f7a72f2459935e554d2f4d",
+    "v102_sha256": "87a584232b396df2d7166e13ce4250286270ffbe53ecbf789b2ec6da9071e285"
+  },
+  {
+    "name": "mtktv-regulator-mt5896.ko",
+    "v100_sha256": "5494e17c433f3e64af05828060cbebe42c99316c2b5520e0ad736696f82f568d",
+    "v102_sha256": "cead1d8e2da29a308b753bbc9f692403ff7d015561aac0cc1c1d17c23fe396c8"
+  },
+  {
+    "name": "mtktv-thermal.ko",
+    "v100_sha256": "e6067c727da05e6e90576b516d02c0a32a7c8b9307065f5167dc49b2d8bb19ee",
+    "v102_sha256": "769e2d8c97591565ac2ced88ac6b660e300b1d16ed6447fe4c4f68f9345756da"
+  },
+  {
+    "name": "mtprealloc_mt7663.ko",
+    "v100_sha256": "616d9c2f8e5c1468795945e5a917d0344b508e6240ce8f7b725325fc9be66628",
+    "v102_sha256": "c58c158433e057bd4af80727007cfa0394a9d9354916964929afa1a918f0f286"
+  },
+  {
+    "name": "mtprealloc_mt7902.ko",
+    "v100_sha256": "df6993276d59b700e4d32acdc625aaf3dad6feb16968b5f4c31faf5e929d1298",
+    "v102_sha256": "9b884948a39ca269b83df3194a0ecfd5d85e1c8c4ada4da3cb2f73424a60af79"
+  },
+  {
+    "name": "mtprealloc_mt7961.ko",
+    "v100_sha256": "881127114b64b99de75364a463b423db5d0dab47c54e962460f6a696db6a607f",
+    "v102_sha256": "dd76bffba55ce47d99333a9f2dbbf592020469d0475209816172fc95c1aa7a9c"
+  },
+  {
+    "name": "mtreset.ko",
+    "v100_sha256": "db39ecb57dc6b7c5965befe7691b4037aac0eea2c83da8a9639eda9d09ea4ec1",
+    "v102_sha256": "71cb6dc4092ba52e8f38e1e7a6a3573b07484f064768992f389d946da568854c"
+  },
+  {
+    "name": "mtreset_mt7663.ko",
+    "v100_sha256": "ebff6536ef28a6db3131fcbb293eac17c8b86fd0b17744f8a3d5c0260a189d4a",
+    "v102_sha256": "4a240be883eef8357619690438d87b21f6c31ebad5eed78c0b2d7f7923eae9f2"
+  },
+  {
+    "name": "mtu3.ko",
+    "v100_sha256": "ab15c5ef74e753f0b215ca2ba15f5987f015a1c14456753758a4431a8d1b64c3",
+    "v102_sha256": "b3829e90a9f73291fe5657a51a836ba372461ad51a3701b2167003209a57cce7"
+  },
+  {
+    "name": "mtxx-serflash.ko",
+    "v100_sha256": "dbdf6392c04fbcb1ba8194a314e1f19b4925e40e751cd2d44222dcd8bbe2d3c9",
+    "v102_sha256": "bdd5c7e7a31ba0eb90a13b6d34cc69d5074bba12fd8b068bd79ad02d9fc2bc37"
+  },
+  {
+    "name": "mzc-mtk.ko",
+    "v100_sha256": "cb25b92643216478dd96e7a7f155ed7ec9542a3aebc4b828b50295d4f517cab3",
+    "v102_sha256": "3c3fd2717d951d634094998790a39bf57fc224f48ea77bd39750ad933a762a21"
+  },
+  {
+    "name": "mzc.ko",
+    "v100_sha256": "e067f35ad69899a4c9db21a29ef3c03eb2db9c32569041f630802efefd626bae",
+    "v102_sha256": "e63a294ab31cff03a191969210a9a98dcdc37e8c0d78c8fb8092c24aac8c4f2c"
+  },
+  {
+    "name": "mzc_hybrid.ko",
+    "v100_sha256": "10d5d81aaacad62be2f7e7441071a871756ab94ca46caaea3424c588e3b46e97",
+    "v102_sha256": "fc02b206958b669e235166f94a831685f214c8afcbe6e7c892105c84ec5b90dd"
+  },
+  {
+    "name": "ntfs3.ko",
+    "v100_sha256": "72b34aa3fcdc02675ed12058ce9d97bc761403a8fa736de57475d9c81f5ffaf9",
+    "v102_sha256": "af78687b4bdd5e1f76627133f4be0e393fd75da98840461923907b4abd688fd8"
+  },
+  {
+    "name": "optee.ko",
+    "v100_sha256": "76cf08dee97c6b6ca3ef8f7e88a3424a9ad8d37833060696977a1150c009fe06",
+    "v102_sha256": "a2dd14dd27cbd2500870de118868328dd6a576b2d92488d089be1362715ae753"
+  },
+  {
+    "name": "phy-mtk-tphy-tv.ko",
+    "v100_sha256": "1405a72ab3afbda50aabc3f55ab7fb667bb3f8a51644bc4f4fb9524262b9e2d6",
+    "v102_sha256": "d7563a76d2fcaecf66388248db7f14342c58a4fd33e5f0b622226e1d5a1c9867"
+  },
+  {
+    "name": "pinctrl-mt5896-narcos.ko",
+    "v100_sha256": "f0da4cbd13abe996565b085f040027243cb3afccd518b2f465cad8517d326b37",
+    "v102_sha256": "66f17dccdc7aaf2c997c85484c1e69bd14517c9c4b970da05d9d7e7c13e393a3"
+  },
+  {
+    "name": "pnl_cust.ko",
+    "v100_sha256": "de1ed212b10966f9ab0bf7e9fe17375360009fa3b785e04e89694635911568f4",
+    "v102_sha256": "f89bad689ba4219002aefe59ee891411d4b8bfb1ccca02ae5adcbb7d84abbb7c"
+  },
+  {
+    "name": "pwm-mt5896.ko",
+    "v100_sha256": "5478c36b52d7c156134cb3aa21849b7360f3ce25f95aadc927cfaa42226a5887",
+    "v102_sha256": "7e03f21607f090cb795d1e89b4d0dd9a80960e5964d6f867ab5402f5c10e1d89"
+  },
+  {
+    "name": "pwm_bl.ko",
+    "v100_sha256": "e50f145270b6bf0cb63d6df24c90f9f4b6876ab07aa17a1ed0259a39dbcabd27",
+    "v102_sha256": "0dcb669cb8fed6fd441d9c414994ae9415a20dc900df2c2f00c483d580a4bf6c"
+  },
+  {
+    "name": "pwmadc-mt5896.ko",
+    "v100_sha256": "f0c7d731650341ab3ffb9d28d29b3d32865bc23b286bf75ed344b9a2e7dbafca",
+    "v102_sha256": "04b2d1447577ae75345616473ad2b05ce12956ba2f48b04e559f35196a05874d"
+  },
+  {
+    "name": "pwmscan-mt5896.ko",
+    "v100_sha256": "4263ce5a42a5440a4b4daaeb6c5c74165e6addea5c25eb04eadb72732e4d8e59",
+    "v102_sha256": "d233b05760ea39bb9406e0d99f5ef7a4b6091142d4d28bb2dc5e36c12b86f244"
+  },
+  {
+    "name": "pwmseg-mtktv.ko",
+    "v100_sha256": "3bb6b1a9e854d2ad3011ead6f966b4f0d52ae94f15c45d9fd5ba7a6650b1e557",
+    "v102_sha256": "370caa13a3039c48ae638b2074f982df8b20fb79263427855608ce4412a38c9c"
+  },
+  {
+    "name": "rpmsg_ns.ko",
+    "v100_sha256": "b1cb87ee30bb8080d5c9a5b8c7592cc022fec9a02b757c761cda423b85218a02",
+    "v102_sha256": "4743bbe96c722e0ba4e719bd2aff7f3c94544c99a789e102ffc44b921f831ad9"
+  },
+  {
+    "name": "rpmsg_st.ko",
+    "v100_sha256": "95315570bb60d4fda2b613ef2cb7f0f4f53d15a5e3b950e426947b7730ba19e6",
+    "v102_sha256": "ce5f9540efcf29b33c66e4392c84b990238c24573c23f7b0bdd279e3ababea82"
+  },
+  {
+    "name": "rpmsg_ut.ko",
+    "v100_sha256": "2b6b1f186055cab9d644e13e347142f2e42644c743dd02b4ef21fbf356450711",
+    "v102_sha256": "c0dfd1af6678689c59e84f8139efd86261d14f457e3ec37b35be61c6e9e8e748"
+  },
+  {
+    "name": "rtc-mt5896.ko",
+    "v100_sha256": "4fa33761858e0b98674311eea0fdaeae3d0932eb24316f61e927dfdcf488e495",
+    "v102_sha256": "b189047a0b743d707b8912bb7afc13bd6967ad2d6afa24d80a1e3d03ff0f35f2"
+  },
+  {
+    "name": "snd-aloop.ko",
+    "v100_sha256": "bba4cb549cd274ddd96ecfc43a5ed3c68ec7422cf458dc8943fcbe41a95c2bb9",
+    "v102_sha256": "c7b7778222292464c5c47c94ce254e6eb45a732b205ac2992f822984b18acb4a"
+  },
+  {
+    "name": "spi-mt5896.ko",
+    "v100_sha256": "ea9a240865a36950c8424c71361922c9389ed03295d87cac6ca20d1193313e3e",
+    "v102_sha256": "b3cb1455ebd82d8ae4ff1e39360e0fa0f62778a04d3df603e7ef16c75bac62a4"
+  },
+  {
+    "name": "spi-mtkdtv-ci.ko",
+    "v100_sha256": "4dc74766fec8f848d7b4b6ac31d3ce992f1fba7fc9c6eb9a84df284f7ce940cf",
+    "v102_sha256": "5127261c9869edd2622c08062bc246fe72330d08313b7a73184f6c59f223619b"
+  },
+  {
+    "name": "spidev.ko",
+    "v100_sha256": "5a9440c1d4d29433b622c2ba32c5e9f80e90abf34b49e2e7266b3a7e1f5d011d",
+    "v102_sha256": "4a3f3a61ff5857e30e47a0aef6905f5c342915fb224ff5eb8e177d88efa2f407"
+  },
+  {
+    "name": "sw_sync.ko",
+    "v100_sha256": "64a4e926acffc37bd09ca538a9e049f673789484767c141a999e36633c21b590",
+    "v102_sha256": "c0a09383c67d88263d7fcf244ae389b865ec1f9e01306f7d12f4d341ef5734ad"
+  },
+  {
+    "name": "system_heap.ko",
+    "v100_sha256": "25f5a154d3d7902a2b8fda05eb04dc96cc8c1fe1812154f1f39b772b07c1f162",
+    "v102_sha256": "3240f4f65651ce48bf6e7f0cd9278d802b15a98ddf80fb7d15d74d1326e63e5f"
+  },
+  {
+    "name": "tee.ko",
+    "v100_sha256": "f40eb8759f22398f206c972a8565ae069bf0ceca06b8e1175837593af00f8427",
+    "v102_sha256": "1b844800d2cd69c664f3a51e853b5e24e81dbcbab286ea408a0375c8fff892a3"
+  },
+  {
+    "name": "time_stamp.ko",
+    "v100_sha256": "ab2ab88e09794bd038055db58d2ad54c8f273484b7ca59803599f80fcc442363",
+    "v102_sha256": "ddf5b7c02bf38c4a3eb23aef6f140b1765f279c507ae5b1e66a7816a176af515"
+  },
+  {
+    "name": "usbcam.ko",
+    "v100_sha256": "102dbe48d1218b7af8c9606998ccc4f166c1b5e063859cbbbb64fc56d64a7323",
+    "v102_sha256": "902f955007438e5e926d6fbea857b965da7c59437f2a122adbdd6060369c2616"
+  },
+  {
+    "name": "vim2m.ko",
+    "v100_sha256": "8da53f8e1876a7dddcf6ef8f577cbeb96551570a6ae70f10848170aec7dbf43f",
+    "v102_sha256": "039ac327fc07ed1867b439f192198e9a574302bfb2de9477d3383018f3151067"
+  },
+  {
+    "name": "virtio_rpmsg_bus.ko",
+    "v100_sha256": "f667856d5c67a5081bc9dfbca06580a57495bd13abac5a14c32603ea975b10fd",
+    "v102_sha256": "02d58efe4a43bd6181831d9207bf7e9d2d13b65f9b4bb3bb49e4165f9ef4e542"
+  },
+  {
+    "name": "wdt-mt5896.ko",
+    "v100_sha256": "8fd39b8ce16095e5b945fa44137ee35823e8ff5b410c570adc8177ffd2eff667",
+    "v102_sha256": "1eac072d3c2ec1a395bb812e0870f90ece3dc886d8e58a0dba33abfa9992ccc9"
+  },
+  {
+    "name": "wlan_mt7663.ko",
+    "v100_sha256": "32fc29537f7bfb963f33253a747023c6c4ffb0bd7b5377440b4ca6ec92378e08",
+    "v102_sha256": "167d6a72fe8194eeaba78ba2eae871f6f6fed057ade2e5ae48dc61806ea427ef"
+  },
+  {
+    "name": "wlan_mt7902.ko",
+    "v100_sha256": "4b198aea50168f75574568878f891ffcca1cc23a1cd7011811af651ead05edb9",
+    "v102_sha256": "f6662fd55111e2a05bfaeef3d38de217a0a96eb061c2bf6cd9b0303db1c9da5b"
+  },
+  {
+    "name": "wlan_mt7961.ko",
+    "v100_sha256": "a9908952bc05b7ec30287237addf87ddf9182d9e61c221ba6631a85b54403f35",
+    "v102_sha256": "79c781239bd46d95f0ba5d4527481093ec86310eabcd269c961fbcaf3cdc3228"
+  },
+  {
+    "name": "xcker.ko",
+    "v100_sha256": "40bd9ea3e697dbada4100aaded25947bf2970404d8e8f75d903281598882255c",
+    "v102_sha256": "d57d1dd7e623598918d63df0cc729c5ff921a07e85de9d2723a004dab52710df"
+  },
+  {
+    "name": "xhci-mtk-hcd-tv.ko",
+    "v100_sha256": "24d04ce521b86aacf835f1cbcc964b084dbe4121a6ea879b6f819509c0337139",
+    "v102_sha256": "6e31c19b726ff56cd3a0af18f24a855ff19ac7721457839534af72353c9db69d"
+  }
+]

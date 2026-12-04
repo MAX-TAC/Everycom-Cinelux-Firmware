@@ -1,0 +1,12 @@
+{
+  "label": "TCL_V613",
+  "files": 18528,
+  "modules": 251,
+  "libraries": 44,
+  "payloads": 131,
+  "vermagic": [
+    "5.15.180-android14-11 SMP preempt mod_unload modversions aarch64",
+    "5.15.180-android14-11-g228b67cf0208-dirty SMP preempt mod_unload modversions aarch64",
+    "5.4.233+ SMP preempt mod_unload modversions aarch64"
+  ]
+}
