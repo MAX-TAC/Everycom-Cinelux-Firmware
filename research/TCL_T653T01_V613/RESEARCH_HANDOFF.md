@@ -1,5 +1,20 @@
 # Передача исследования TCL V613 → 8054
 
+## Обновление: этап 3
+
+Сначала читать [STAGE3_HDR_CAPABILITY_GATES.md](STAGE3_HDR_CAPABILITY_GATES.md).
+Прослежена цепь HWC → MI_DISP → XC chip caps → MHal HDR caps → hashkey API.
+DV display и decoder используют IP 0x76, HDR10+ display — 0x2B. Сам API проверен:
+…_IP_2 возвращает -10 при неготовом состоянии, …_IP скрывает ошибку как 0.
+Фактические результаты на устройстве неизвестны; не назначать причиной отсутствие лицензии.
+15 тел функций пяти компонентов совпали между исходными 1.0.0/1.0.2.
+Установлен сброс DV level cache через MI_VDEC_DeInit.
+Исправлена историческая ошибка: MI18/19/22 → FourCC → IPI4/5/18 → cap2/5/0.
+В исторической таблице это группы0/1/0; прежние прямые MI→cap routes недействительны.
+Следующий приоритет: происхождение/готовность hashkey state без извлечения ключей,
+раздельный результат capabilities и decoder frameinterval query, HDR10+ producer.
+Проверять reports/stage3/GATE_CHAIN_AUDIT.json и архив STAGE3_EVIDENCE.zip.
+
 ## Обновление: этап 2
 
 Сначала читать [STAGE2_DV_INITIALIZATION_AND_DECODER.md](STAGE2_DV_INITIALIZATION_AND_DECODER.md).

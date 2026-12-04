@@ -55,9 +55,15 @@ def disassemble(path,selector):
             md=capstone.Cs(capstone.CS_ARCH_ARM,capstone.CS_MODE_ARM);md.detail=True;ip=None;start=None
             for ins in md.disasm(elf.section_data(plt['index']),plt['address']):
                 ops=ins.operands
-                if ins.mnemonic=='add' and len(ops)==3 and ops[0].reg==ARM_REG_IP and ops[2].type==ARM_OP_IMM:
-                    if ops[1].reg==ARM_REG_PC:ip=ins.address+8+ops[2].imm;start=ins.address
-                    elif ops[1].reg==ARM_REG_IP and ip is not None:ip+=ops[2].imm
+                if ins.mnemonic=='add' and len(ops) in (3,4) and ops[0].reg==ARM_REG_IP and ops[2].type==ARM_OP_IMM:
+                    immediate=ops[2].imm
+                    # Capstone may expose ARM modified-immediate rotation as a fourth operand.
+                    if len(ops)==4:
+                        if ops[3].type!=ARM_OP_IMM:continue
+                        shift=ops[3].imm&31
+                        immediate=((immediate>>shift)|(immediate<<(32-shift)))&0xffffffff
+                    if ops[1].reg==ARM_REG_PC:ip=ins.address+8+immediate;start=ins.address
+                    elif ops[1].reg==ARM_REG_IP and ip is not None:ip+=immediate
                 elif ins.mnemonic=='ldr' and len(ops)==2 and ops[0].reg==ARM_REG_PC and ops[1].type==ARM_OP_MEM and ops[1].mem.base==ARM_REG_IP and ip is not None:
                     destination=ip+ops[1].mem.disp
                     if destination in got:names[start]=got[destination]+'@plt'
@@ -70,9 +76,11 @@ def disassemble(path,selector):
         mode=capstone.CS_MODE_THUMB if elf.machine==40 and sym['value']&1 else capstone.CS_MODE_ARM
         arch=capstone.CS_ARCH_ARM64 if elf.machine==183 else capstone.CS_ARCH_ARM
         if elf.machine not in (40,183):continue
-        md=capstone.Cs(arch,mode);md.detail=True;instructions=[];literals={}
+        md=capstone.Cs(arch,mode);md.detail=True;md.skipdata=True;instructions=[];literals={}
         for ins in md.disasm(code,address):
             item=dict(address=hex(ins.address),op=ins.mnemonic,args=ins.op_str)
+            if not ins.id:
+                item['undecoded_data']=True;instructions.append(item);continue
             rel=by_at.get((sym['section'],ins.address))
             if rel:item['relocation']=rel
             if not rel and ins.mnemonic in ('bl','blx','b','b.w') and ins.op_str.startswith('#'):

@@ -1,5 +1,10 @@
 # Dolby Vision: проверка отсутствующих компонентов
 
+Обновление: [этап 3](STAGE3_HDR_CAPABILITY_GATES.md) установил общий IP 0x76 для
+display capability и допуска DV decoder через hashkey API. Проверка может отказать
+из-за неготового состояния API; результат на устройстве не измерялся.
+Регистрация XC callback не отменяет этот отдельный gate. Исправлены старые MI/IPI routes.
+
 ## Исправления прежних выводов
 
 1. `/vendor/firmware/DOLBY.bin` у TCL, 8054 1.0.0 и 1.0.2:

@@ -26,6 +26,10 @@ jobs:
         run: >-
           python3 research/TCL_T653T01_V613/scripts/verify_stage2.py
           --root research/TCL_T653T01_V613
+      - name: Validate stage three evidence
+        run: >-
+          python3 research/TCL_T653T01_V613/scripts/verify_stage3.py
+          --root research/TCL_T653T01_V613
       - name: Retain research report artifacts
         if: always()
         uses: actions/upload-artifact@v4

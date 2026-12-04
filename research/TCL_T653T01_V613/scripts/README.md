@@ -48,3 +48,10 @@ $Out = 'C:\workspace\tcl-v613-local'
 ```
 
 Hosted workflow выполняет такую проверку отчётов. Оригинальные образы runner не получает.
+
+Этап 3: `stage3_xrefs.py`, `stage3_probe.py` (оба --label 8054_1.0.0/8054_1.0.2),
+`stage3_tables.py`, `stage3_providers.py`, `stage3_audit.py`, затем `package_stage3.py`.
+Для stage3_audit нужен сохранённый исторический dv-live-vdec-cap-table.txt в исходном
+дереве проекта; архив отчётов включает его digest и производные маршруты, без нового ADB.
+`verify_stage3.py --root <public-copy>` проверяет опубликованные данные без firmware/Capstone.
+Не перезапускать write_findings.py поверх актуальных документов: это генератор этапа1.

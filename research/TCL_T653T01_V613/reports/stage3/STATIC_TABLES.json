@@ -1,0 +1,2833 @@
+{
+  "ipi_to_cap": {
+    "2": 5,
+    "3": 2,
+    "4": 2,
+    "5": 5,
+    "6": 4,
+    "7": 3,
+    "8": 6,
+    "9": 7,
+    "10": 9,
+    "11": 9,
+    "12": 9,
+    "13": 8,
+    "14": 13,
+    "15": 13,
+    "16": 12,
+    "17": 12,
+    "18": 0,
+    "19": 1,
+    "20": 10,
+    "21": 11,
+    "22": 14,
+    "23": 15
+  },
+  "hwc_mappings": {
+    "0x25b68": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ],
+    "0x25b7c": [
+      2,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "hwc_plt_relocations": [
+    {
+      "address": "0x64b40",
+      "name": "__cxa_finalize"
+    },
+    {
+      "address": "0x64b44",
+      "name": "__cxa_atexit"
+    },
+    {
+      "address": "0x64b48",
+      "name": "strcmp"
+    },
+    {
+      "address": "0x64b4c",
+      "name": "_Znwj"
+    },
+    {
+      "address": "0x64b50",
+      "name": "_ZN16HWComposerDeviceC1Ev"
+    },
+    {
+      "address": "0x64b54",
+      "name": "__gxx_personality_v0"
+    },
+    {
+      "address": "0x64b58",
+      "name": "_ZdlPv"
+    },
+    {
+      "address": "0x64b5c",
+      "name": "__ubsan_handle_cfi_check_fail"
+    },
+    {
+      "address": "0x64b60",
+      "name": "_ZN16HWComposerDevice16initCapabilitiesEv"
+    },
+    {
+      "address": "0x64b64",
+      "name": "_ZN16HWComposerDevice17initPrimaryDeviceEv"
+    },
+    {
+      "address": "0x64b68",
+      "name": "__android_log_print"
+    },
+    {
+      "address": "0x64b6c",
+      "name": "_ZNSt3__16thread6detachEv"
+    },
+    {
+      "address": "0x64b70",
+      "name": "_ZN16HWComposerDevice19getCapabilitiesImplEPjPi"
+    },
+    {
+      "address": "0x64b74",
+      "name": "_ZN16HWComposerDevice20createVirtualDisplayEjjPiPy"
+    },
+    {
+      "address": "0x64b78",
+      "name": "__cfi_slowpath_diag"
+    },
+    {
+      "address": "0x64b7c",
+      "name": "_ZNK16HWCDisplayDevice5getIdEv"
+    },
+    {
+      "address": "0x64b80",
+      "name": "_ZN16HWComposerDevice21destroyVirtualDisplayEy"
+    },
+    {
+      "address": "0x64b84",
+      "name": "_ZN16HWComposerDevice4dumpEPjPc"
+    },
+    {
+      "address": "0x64b88",
+      "name": "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4copyEPcjj"
+    },
+    {
+      "address": "0x64b8c",
+      "name": "property_get_bool"
+    },
+    {
+      "address": "0x64b90",
+      "name": "_ZN16HWComposerDevice16registerCallbackEiPvPFvvE"
+    },
+    {
+      "address": "0x64b94",
+      "name": "_ZN16HWComposerDevice8getLayerEyy"
+    },
+    {
+      "address": "0x64b98",
+      "name": "prctl"
+    },
+    {
+      "address": "0x64b9c",
+      "name": "setpriority"
+    },
+    {
+      "address": "0x64ba0",
+      "name": "gettid"
+    },
+    {
+      "address": "0x64ba4",
+      "name": "sched_setscheduler"
+    },
+    {
+      "address": "0x64ba8",
+      "name": "__errno"
+    },
+    {
+      "address": "0x64bac",
+      "name": "property_set"
+    },
+    {
+      "address": "0x64bb0",
+      "name": "_ZN23HWCDisplayDevicePrimary14getDestinationEv"
+    },
+    {
+      "address": "0x64bb4",
+      "name": "property_get"
+    },
+    {
+      "address": "0x64bb8",
+      "name": "usleep"
+    },
+    {
+      "address": "0x64bbc",
+      "name": "_ZN5Debug15UpdateDebugTypeEv"
+    },
+    {
+      "address": "0x64bc0",
+      "name": "_ZN23HWCDisplayDevicePrimary23mmVideoCheckDownScaleXCEv"
+    },
+    {
+      "address": "0x64bc4",
+      "name": "_ZN23HWCDisplayDevicePrimary21checkGopTimingChangedEv"
+    },
+    {
+      "address": "0x64bc8",
+      "name": "_ZN23HWCDisplayDevicePrimary24mmVideoSizeChangedNotifyEv"
+    },
+    {
+      "address": "0x64bcc",
+      "name": "_ZN16HWComposerDevice15getFunctionImplEi"
+    },
+    {
+      "address": "0x64bd0",
+      "name": "__cxa_begin_catch"
+    },
+    {
+      "address": "0x64bd4",
+      "name": "_ZSt9terminatev"
+    },
+    {
+      "address": "0x64bd8",
+      "name": "_ZNSt3__119__shared_weak_count14__release_weakEv"
+    },
+    {
+      "address": "0x64bdc",
+      "name": "_ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev"
+    },
+    {
+      "address": "0x64be0",
+      "name": "_ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED2Ev"
+    },
+    {
+      "address": "0x64be4",
+      "name": "_ZNSt3__115basic_streambufIcNS_11char_traitsIcEEED2Ev"
+    },
+    {
+      "address": "0x64be8",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc"
+    },
+    {
+      "address": "0x64bec",
+      "name": "__cxa_end_catch"
+    },
+    {
+      "address": "0x64bf0",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEjc"
+    },
+    {
+      "address": "0x64bf4",
+      "name": "__open_2"
+    },
+    {
+      "address": "0x64bf8",
+      "name": "__strlen_chk"
+    },
+    {
+      "address": "0x64bfc",
+      "name": "__cxa_guard_acquire"
+    },
+    {
+      "address": "0x64c00",
+      "name": "_ZN23HWCDisplayDevicePrimary19getDefaultGopNumberEv"
+    },
+    {
+      "address": "0x64c04",
+      "name": "__cxa_guard_abort"
+    },
+    {
+      "address": "0x64c08",
+      "name": "__cxa_guard_release"
+    },
+    {
+      "address": "0x64c0c",
+      "name": "ioctl"
+    },
+    {
+      "address": "0x64c10",
+      "name": "property_get_int32"
+    },
+    {
+      "address": "0x64c14",
+      "name": "systemTime"
+    },
+    {
+      "address": "0x64c18",
+      "name": "clock_nanosleep"
+    },
+    {
+      "address": "0x64c1c",
+      "name": "MS_HIDL_Video_Disp_Set_Cmd"
+    },
+    {
+      "address": "0x64c20",
+      "name": "_ZN23HWCDisplayDevicePrimary23setActivePanelFrequencyEj"
+    },
+    {
+      "address": "0x64c24",
+      "name": "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv"
+    },
+    {
+      "address": "0x64c28",
+      "name": "__cxa_allocate_exception"
+    },
+    {
+      "address": "0x64c2c",
+      "name": "__cxa_free_exception"
+    },
+    {
+      "address": "0x64c30",
+      "name": "__cxa_throw"
+    },
+    {
+      "address": "0x64c34",
+      "name": "_ZNSt11logic_errorC2EPKc"
+    },
+    {
+      "address": "0x64c38",
+      "name": "strlen"
+    },
+    {
+      "address": "0x64c3c",
+      "name": "_ZNSt3__124__put_character_sequenceIcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_j"
+    },
+    {
+      "address": "0x64c40",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_"
+    },
+    {
+      "address": "0x64c44",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev"
+    },
+    {
+      "address": "0x64c48",
+      "name": "_ZNSt3__18ios_base33__set_badbit_and_consider_rethrowEv"
+    },
+    {
+      "address": "0x64c4c",
+      "name": "_ZNKSt3__18ios_base6getlocEv"
+    },
+    {
+      "address": "0x64c50",
+      "name": "_ZNSt3__16localeD1Ev"
+    },
+    {
+      "address": "0x64c54",
+      "name": "_ZNKSt3__16locale9use_facetERNS0_2idE"
+    },
+    {
+      "address": "0x64c58",
+      "name": "_ZNSt3__18ios_base5clearEj"
+    },
+    {
+      "address": "0x64c5c",
+      "name": "_ZNSt3__119__shared_weak_countD2Ev"
+    },
+    {
+      "address": "0x64c60",
+      "name": "_ZNSt3__115__thread_structC1Ev"
+    },
+    {
+      "address": "0x64c64",
+      "name": "_ZNSt3__120__throw_system_errorEiPKc"
+    },
+    {
+      "address": "0x64c68",
+      "name": "pthread_create"
+    },
+    {
+      "address": "0x64c6c",
+      "name": "_ZNSt3__119__thread_local_dataEv"
+    },
+    {
+      "address": "0x64c70",
+      "name": "pthread_setspecific"
+    },
+    {
+      "address": "0x64c74",
+      "name": "_ZNSt3__115__thread_structD1Ev"
+    },
+    {
+      "address": "0x64c78",
+      "name": "_ZNSt3__16threadD1Ev"
+    },
+    {
+      "address": "0x64c7c",
+      "name": "_ZN23HWCDisplayDeviceVirtualC1ER16HWComposerDevicejj"
+    },
+    {
+      "address": "0x64c80",
+      "name": "_ZN23HWCDisplayDeviceVirtualD1Ev"
+    },
+    {
+      "address": "0x64c84",
+      "name": "_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_"
+    },
+    {
+      "address": "0x64c88",
+      "name": "_ZNSt3__113__tree_removeIPNS_16__tree_node_baseIPvEEEEvT_S5_"
+    },
+    {
+      "address": "0x64c8c",
+      "name": "_ZNSt3__18ios_base4initEPv"
+    },
+    {
+      "address": "0x64c90",
+      "name": "_ZNSt3__115basic_streambufIcNS_11char_traitsIcEEEC2Ev"
+    },
+    {
+      "address": "0x64c94",
+      "name": "_ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv"
+    },
+    {
+      "address": "0x64c98",
+      "name": "_ZNSt3__112__next_primeEj"
+    },
+    {
+      "address": "0x64c9c",
+      "name": "_ZN23HWCDisplayDevicePrimaryC1ER16HWComposerDevice"
+    },
+    {
+      "address": "0x64ca0",
+      "name": "_ZN23HWCDisplayDevicePrimaryD1Ev"
+    },
+    {
+      "address": "0x64ca4",
+      "name": "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv"
+    },
+    {
+      "address": "0x64ca8",
+      "name": "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEjjPKcj"
+    },
+    {
+      "address": "0x64cac",
+      "name": "_ZN8HWCLayer14setLayerBufferEPK13native_handlei"
+    },
+    {
+      "address": "0x64cb0",
+      "name": "_ZN8HWCLayer21setLayerSurfaceDamageE10hwc_region"
+    },
+    {
+      "address": "0x64cb4",
+      "name": "_ZN8HWCLayer17setLayerBlendModeEi"
+    },
+    {
+      "address": "0x64cb8",
+      "name": "_ZN8HWCLayer13setLayerColorE9hwc_color"
+    },
+    {
+      "address": "0x64cbc",
+      "name": "_ZN8HWCLayer23setLayerCompositionTypeEi"
+    },
+    {
+      "address": "0x64cc0",
+      "name": "_ZN8HWCLayer17setLayerDataspaceEi"
+    },
+    {
+      "address": "0x64cc4",
+      "name": "_ZN8HWCLayer20setLayerDisplayFrameE8hwc_rect"
+    },
+    {
+      "address": "0x64cc8",
+      "name": "_ZN8HWCLayer18setLayerPlaneAlphaEf"
+    },
+    {
+      "address": "0x64ccc",
+      "name": "_ZN8HWCLayer22setLayerSidebandStreamEPK13native_handle"
+    },
+    {
+      "address": "0x64cd0",
+      "name": "_ZN8HWCLayer18setLayerSourceCropE9hwc_frect"
+    },
+    {
+      "address": "0x64cd4",
+      "name": "_ZN8HWCLayer17setLayerTransformEi"
+    },
+    {
+      "address": "0x64cd8",
+      "name": "_ZN8HWCLayer21setLayerVisibleRegionE10hwc_region"
+    },
+    {
+      "address": "0x64cdc",
+      "name": "_ZN8HWCLayer12setLayerNameENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64ce0",
+      "name": "_ZN8HWCLayer23getLayerVendorUsageBitsEPj"
+    },
+    {
+      "address": "0x64ce4",
+      "name": "_ZN8HWCLayer18setLayerFloatColorE15hwc_float_color"
+    },
+    {
+      "address": "0x64ce8",
+      "name": "_ZN8HWCLayer24setLayerPerFrameMetadataEjPKiPKf"
+    },
+    {
+      "address": "0x64cec",
+      "name": "_ZN16HWCDisplayDeviceC2ER16HWComposerDevice19hwc2_display_type_ty"
+    },
+    {
+      "address": "0x64cf0",
+      "name": "_ZN7android9TransformC1Ev"
+    },
+    {
+      "address": "0x64cf4",
+      "name": "_ZNSt3__15mutexD1Ev"
+    },
+    {
+      "address": "0x64cf8",
+      "name": "_ZN7android9TransformD1Ev"
+    },
+    {
+      "address": "0x64cfc",
+      "name": "_ZN16HWCDisplayDeviceD2Ev"
+    },
+    {
+      "address": "0x64d00",
+      "name": "_ZN16HWCDisplayDevice9addConfigEjjiii"
+    },
+    {
+      "address": "0x64d04",
+      "name": "_ZN16HWCDisplayDevice6Config12setAttributeE16hwc2_attribute_ti"
+    },
+    {
+      "address": "0x64d08",
+      "name": "_ZNK16HWCDisplayDevice6Config8toStringEv"
+    },
+    {
+      "address": "0x64d0c",
+      "name": "_ZN16HWCDisplayDevice11initConfigsEv"
+    },
+    {
+      "address": "0x64d10",
+      "name": "_ZN16HWCDisplayDevice15setActiveConfigEj"
+    },
+    {
+      "address": "0x64d14",
+      "name": "_ZN16HWCDisplayDevice13acceptChangesEv"
+    },
+    {
+      "address": "0x64d18",
+      "name": "_ZN16HWCDisplayDevice11createLayerEPy"
+    },
+    {
+      "address": "0x64d1c",
+      "name": "_ZN16HWCDisplayDevice12destroyLayerEy"
+    },
+    {
+      "address": "0x64d20",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_"
+    },
+    {
+      "address": "0x64d24",
+      "name": "_ZN16HWCDisplayDevice18getHdrCapabilitiesEPjPiPfS2_S2_"
+    },
+    {
+      "address": "0x64d28",
+      "name": "_ZNK16HWCDisplayDevice15HDRCapabilities8toStringEv"
+    },
+    {
+      "address": "0x64d2c",
+      "name": "_ZN16HWCDisplayDevice16getReleaseFencesEPjPyPi"
+    },
+    {
+      "address": "0x64d30",
+      "name": "dup"
+    },
+    {
+      "address": "0x64d34",
+      "name": "sync_file_info"
+    },
+    {
+      "address": "0x64d38",
+      "name": "sync_file_info_free"
+    },
+    {
+      "address": "0x64d3c",
+      "name": "close"
+    },
+    {
+      "address": "0x64d40",
+      "name": "_ZNK16HWCDisplayDevice6Config12getAttributeE16hwc2_attribute_t"
+    },
+    {
+      "address": "0x64d44",
+      "name": "_ZN8HWCLayer28acceptPendingCompositionTypeEb"
+    },
+    {
+      "address": "0x64d48",
+      "name": "_ZN8HWCLayer18setLayerSkipRenderEb"
+    },
+    {
+      "address": "0x64d4c",
+      "name": "_ZN8HWCLayer20setLayerReleaseFenceEi"
+    },
+    {
+      "address": "0x64d50",
+      "name": "_ZN16HWCDisplayDevice12updateLayerZEyj"
+    },
+    {
+      "address": "0x64d54",
+      "name": "_ZN8HWCLayer9setLayerZEj"
+    },
+    {
+      "address": "0x64d58",
+      "name": "_ZNK16HWCDisplayDevice9getConfigEj"
+    },
+    {
+      "address": "0x64d5c",
+      "name": "_ZN16HWCDisplayDevice19getDisplayAttributeEjiPi"
+    },
+    {
+      "address": "0x64d60",
+      "name": "_ZNSt3__19to_stringEi"
+    },
+    {
+      "address": "0x64d64",
+      "name": "_ZNSt3__19to_stringEd"
+    },
+    {
+      "address": "0x64d68",
+      "name": "_ZNSt3__19to_stringEf"
+    },
+    {
+      "address": "0x64d6c",
+      "name": "_ZN16HWCDisplayDevice6Config14miniDumpHeaderERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64d70",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc"
+    },
+    {
+      "address": "0x64d74",
+      "name": "_ZNK16HWCDisplayDevice6Config8miniDumpERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEj"
+    },
+    {
+      "address": "0x64d78",
+      "name": "_ZN7android4base13StringAppendFEPNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPKcz"
+    },
+    {
+      "address": "0x64d7c",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEj"
+    },
+    {
+      "address": "0x64d80",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEf"
+    },
+    {
+      "address": "0x64d84",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEi"
+    },
+    {
+      "address": "0x64d88",
+      "name": "_ZNSt3__16__treeIiNS_4lessIiEENS_9allocatorIiEEE7destroyEPNS_11__tree_nodeIiPvEE"
+    },
+    {
+      "address": "0x64d8c",
+      "name": "atrace_begin_body"
+    },
+    {
+      "address": "0x64d90",
+      "name": "atrace_get_enabled_tags"
+    },
+    {
+      "address": "0x64d94",
+      "name": "atrace_end_body"
+    },
+    {
+      "address": "0x64d98",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEjPKc"
+    },
+    {
+      "address": "0x64d9c",
+      "name": "_ZN8HWCLayerC1ER16HWCDisplayDevice"
+    },
+    {
+      "address": "0x64da0",
+      "name": "_ZN8HWCLayerD1Ev"
+    },
+    {
+      "address": "0x64da4",
+      "name": "_ZNSt3__15mutex4lockEv"
+    },
+    {
+      "address": "0x64da8",
+      "name": "_ZNSt3__15mutex6unlockEv"
+    },
+    {
+      "address": "0x64dac",
+      "name": "_ZNSt3__16vectorIiNS_9allocatorIiEEE21__push_back_slow_pathIRKiEEvOT_"
+    },
+    {
+      "address": "0x64db0",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcj"
+    },
+    {
+      "address": "0x64db4",
+      "name": "_ZN23HWCDisplayDevicePrimary16getDispoutHandleEPi"
+    },
+    {
+      "address": "0x64db8",
+      "name": "MI_DISPOUT_Init"
+    },
+    {
+      "address": "0x64dbc",
+      "name": "MI_DISPOUT_GetHandle"
+    },
+    {
+      "address": "0x64dc0",
+      "name": "MI_DISPOUT_Open"
+    },
+    {
+      "address": "0x64dc4",
+      "name": "MI_DISPOUT_PanelGetAttr"
+    },
+    {
+      "address": "0x64dc8",
+      "name": "_ZN23HWCDisplayDevicePrimary19loadHardWareModulesEv"
+    },
+    {
+      "address": "0x64dcc",
+      "name": "_ZN23HWCDisplayDevicePrimaryD2Ev"
+    },
+    {
+      "address": "0x64dd0",
+      "name": "_ZN8HWCLayer14isVideoOverlayEv"
+    },
+    {
+      "address": "0x64dd4",
+      "name": "_ZN17HWComposerMMVideo28mmVideoSurfaceDestroydNotifyEv"
+    },
+    {
+      "address": "0x64dd8",
+      "name": "_ZN23HWCDisplayDevicePrimary19initHdrCapabilitiesEv"
+    },
+    {
+      "address": "0x64ddc",
+      "name": "_ZN23HWCDisplayDevicePrimary23initDisplayCapabilitiesEv"
+    },
+    {
+      "address": "0x64de0",
+      "name": "MI_DISP_GetController"
+    },
+    {
+      "address": "0x64de4",
+      "name": "MI_DISP_OpenController"
+    },
+    {
+      "address": "0x64de8",
+      "name": "MI_DISP_SetControlAttr"
+    },
+    {
+      "address": "0x64dec",
+      "name": "_ZN13HWComposerOSD18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_"
+    },
+    {
+      "address": "0x64df0",
+      "name": "_ZN23HWCDisplayDevicePrimary19layerSupportOverlayERNSt3__110shared_ptrI8HWCLayerEE"
+    },
+    {
+      "address": "0x64df4",
+      "name": "_ZN8HWCLayer18canChangetoOverlayEv"
+    },
+    {
+      "address": "0x64df8",
+      "name": "_ZN8HWCLayer15mapLayerMmpIovaEv"
+    },
+    {
+      "address": "0x64dfc",
+      "name": "_ZN8HWCLayer9isOverlayEv"
+    },
+    {
+      "address": "0x64e00",
+      "name": "_ZN23HWCDisplayDevicePrimary35setCompositionTypeForAFBCLimitationEv"
+    },
+    {
+      "address": "0x64e04",
+      "name": "_ZNK8HWCLayer12isAFBCFormatEPb"
+    },
+    {
+      "address": "0x64e08",
+      "name": "_ZN23HWCDisplayDevicePrimary19checkGopSupportAFBCEib"
+    },
+    {
+      "address": "0x64e0c",
+      "name": "_ZNK8HWCLayer4dumpEv"
+    },
+    {
+      "address": "0x64e10",
+      "name": "_ZN8HWCLayer13setOverlayCapEy"
+    },
+    {
+      "address": "0x64e14",
+      "name": "_ZN23HWCDisplayDevicePrimary37changeGopLayerCompositionTypeToClientERNSt3__110shared_ptrI8HWCLayerEE"
+    },
+    {
+      "address": "0x64e18",
+      "name": "_ZN23HWCDisplayDevicePrimary33setCompositionTypeByLayerSettingsEv"
+    },
+    {
+      "address": "0x64e1c",
+      "name": "_ZN8HWCLayer10isHwcursorEv"
+    },
+    {
+      "address": "0x64e20",
+      "name": "_ZN23HWCDisplayDevicePrimary26setCompositionTypeStageOneEv"
+    },
+    {
+      "address": "0x64e24",
+      "name": "_ZN8HWCLayer26setLayerRawCompositionTypeEi"
+    },
+    {
+      "address": "0x64e28",
+      "name": "_ZN23HWCDisplayDevicePrimary20checkIfUINeedRefreshEv"
+    },
+    {
+      "address": "0x64e2c",
+      "name": "_ZN8HWCLayer20isLayerBufferUpdatedEv"
+    },
+    {
+      "address": "0x64e30",
+      "name": "_ZN23HWCDisplayDevicePrimary20checkCanSkipValidateEv"
+    },
+    {
+      "address": "0x64e34",
+      "name": "_ZN23HWCDisplayDevicePrimary15skipRedrawLayerERNSt3__110shared_ptrI8HWCLayerEE"
+    },
+    {
+      "address": "0x64e38",
+      "name": "_ZN23HWCDisplayDevicePrimary36skipRenderSpecialLayerAlwaysForDebugEv"
+    },
+    {
+      "address": "0x64e3c",
+      "name": "_ZN23HWCDisplayDevicePrimary26skipRedrawAllVisibleLayersEv"
+    },
+    {
+      "address": "0x64e40",
+      "name": "_ZN8HWCLayer14miniDumpHeaderERNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64e44",
+      "name": "_ZNK8HWCLayer8miniDumpERNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64e48",
+      "name": "_ZN23HWCDisplayDevicePrimary19isCursorAndGopLayerERKNSt3__110shared_ptrI8HWCLayerEE"
+    },
+    {
+      "address": "0x64e4c",
+      "name": "_ZN13HWComposerOSD7presentERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEEPi"
+    },
+    {
+      "address": "0x64e50",
+      "name": "_ZN9HWCCursor7presentERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEEPi"
+    },
+    {
+      "address": "0x64e54",
+      "name": "_ZN17HWComposerMMVideo12setOsdRegionE8hwc_rect"
+    },
+    {
+      "address": "0x64e58",
+      "name": "_ZN17HWComposerMMVideo7presentERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEEPi"
+    },
+    {
+      "address": "0x64e5c",
+      "name": "__cxa_get_exception_ptr"
+    },
+    {
+      "address": "0x64e60",
+      "name": "_ZNSt3__18ios_base7failureD1Ev"
+    },
+    {
+      "address": "0x64e64",
+      "name": "_ZN17HWComposerTVVideo7presentERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEEPi"
+    },
+    {
+      "address": "0x64e68",
+      "name": "_ZN13HWComposerOSD19getDefaultGopNumberEv"
+    },
+    {
+      "address": "0x64e6c",
+      "name": "_ZN13HWComposerOSD14getDestinationEv"
+    },
+    {
+      "address": "0x64e70",
+      "name": "_ZN13HWComposerOSD21checkGopTimingChangedEv"
+    },
+    {
+      "address": "0x64e74",
+      "name": "_ZN9HWCCursor16isGopSupportAFBCEv"
+    },
+    {
+      "address": "0x64e78",
+      "name": "_ZN13HWComposerOSD16isGopSupportAFBCEi"
+    },
+    {
+      "address": "0x64e7c",
+      "name": "atoi"
+    },
+    {
+      "address": "0x64e80",
+      "name": "_ZN13HWComposerOSD9closeGwinEv"
+    },
+    {
+      "address": "0x64e84",
+      "name": "_ZN23HWCDisplayDevicePrimary23getRefreshRateFromPanelEv"
+    },
+    {
+      "address": "0x64e88",
+      "name": "mbootenv_init"
+    },
+    {
+      "address": "0x64e8c",
+      "name": "mbootenv_get"
+    },
+    {
+      "address": "0x64e90",
+      "name": "iniparser_load"
+    },
+    {
+      "address": "0x64e94",
+      "name": "iniparser_getint"
+    },
+    {
+      "address": "0x64e98",
+      "name": "iniparser_freedict"
+    },
+    {
+      "address": "0x64e9c",
+      "name": "_ZN13HWComposerOSD18getOutputFrequenceEv"
+    },
+    {
+      "address": "0x64ea0",
+      "name": "_ZN17HWComposerMMVideo24mmVideoSizeChangedNotifyEv"
+    },
+    {
+      "address": "0x64ea4",
+      "name": "_ZN17HWComposerMMVideo23mmVideoCheckDownScaleXCEv"
+    },
+    {
+      "address": "0x64ea8",
+      "name": "_ZNK7android9TransformixEj"
+    },
+    {
+      "address": "0x64eac",
+      "name": "_ZNK13HWComposerOSD4dumpEv"
+    },
+    {
+      "address": "0x64eb0",
+      "name": "_ZNK9HWCCursor4dumpEv"
+    },
+    {
+      "address": "0x64eb4",
+      "name": "_ZNK8HWCLayer23enableDumpGraphicBufferEv"
+    },
+    {
+      "address": "0x64eb8",
+      "name": "_ZNK13HWComposerOSD24enableDumpHWCFrameBufferEv"
+    },
+    {
+      "address": "0x64ebc",
+      "name": "_ZN7android9Transform5resetEv"
+    },
+    {
+      "address": "0x64ec0",
+      "name": "_ZN21HWComposerCapHalMiCapC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x64ec4",
+      "name": "pthread_mutex_lock"
+    },
+    {
+      "address": "0x64ec8",
+      "name": "pthread_mutex_unlock"
+    },
+    {
+      "address": "0x64ecc",
+      "name": "_ZNSt13runtime_errorC2ERKS_"
+    },
+    {
+      "address": "0x64ed0",
+      "name": "_ZN13HWComposerOSDD1Ev"
+    },
+    {
+      "address": "0x64ed4",
+      "name": "_ZN17HWComposerTVVideoD1Ev"
+    },
+    {
+      "address": "0x64ed8",
+      "name": "_ZN17HWComposerMMVideoD1Ev"
+    },
+    {
+      "address": "0x64edc",
+      "name": "_ZN9HWCCursorD1Ev"
+    },
+    {
+      "address": "0x64ee0",
+      "name": "_ZN13HWComposerOSDC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x64ee4",
+      "name": "_ZN17HWComposerTVVideoC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x64ee8",
+      "name": "_ZN17HWComposerMMVideoC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x64eec",
+      "name": "_ZN9HWCCursorC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x64ef0",
+      "name": "memchr"
+    },
+    {
+      "address": "0x64ef4",
+      "name": "memcmp"
+    },
+    {
+      "address": "0x64ef8",
+      "name": "_ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv"
+    },
+    {
+      "address": "0x64efc",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE7__parseIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f00",
+      "name": "_ZNSt3__16localeC1Ev"
+    },
+    {
+      "address": "0x64f04",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE16__parse_ecma_expIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f08",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE21__parse_basic_reg_expIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f0c",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE24__parse_extended_reg_expIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f10",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE12__parse_grepIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f14",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE13__parse_egrepIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f18",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE12__parse_termIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f1c",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE17__parse_assertionIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f20",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE12__parse_atomIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f24",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE23__parse_ERE_dupl_symbolIPKcEET_S7_S7_PNS_16__owns_one_stateIcEEjj"
+    },
+    {
+      "address": "0x64f28",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE16__push_lookaheadERKS3_bj"
+    },
+    {
+      "address": "0x64f2c",
+      "name": "_ZNSt3__16localeC1ERKS0_"
+    },
+    {
+      "address": "0x64f30",
+      "name": "_ZNKSt3__111basic_regexIcNS_12regex_traitsIcEEE21__match_at_start_ecmaINS_9allocatorINS_9sub_matchIPKcEEEEEEbS8_S8_RNS_13match_resultsIS8_T_EENS_15regex_constants15match_flag_typeEb"
+    },
+    {
+      "address": "0x64f34",
+      "name": "_ZNSt3__16vectorINS_9sub_matchIPKcEENS_9allocatorIS4_EEE6assignEjRKS4_"
+    },
+    {
+      "address": "0x64f38",
+      "name": "_ZNSt3__16vectorINS_7__stateIcEENS_9allocatorIS2_EEE21__push_back_slow_pathIS2_EEvOT_"
+    },
+    {
+      "address": "0x64f3c",
+      "name": "_ZNSt3__16vectorINS_9sub_matchIPKcEENS_9allocatorIS4_EEE8__appendEjRKS4_"
+    },
+    {
+      "address": "0x64f40",
+      "name": "_ZNSt3__16vectorINS_4pairIjPKcEENS_9allocatorIS4_EEE8__appendEj"
+    },
+    {
+      "address": "0x64f44",
+      "name": "_ZNSt3__111regex_errorC1ENS_15regex_constants10error_typeE"
+    },
+    {
+      "address": "0x64f48",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE26__parse_bracket_expressionIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f4c",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE25__parse_pattern_characterIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f50",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE22__parse_decimal_escapeIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f54",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE30__parse_character_class_escapeIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64f58",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE24__parse_character_escapeIPKcEET_S7_S7_PNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64f5c",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE11__push_charEc"
+    },
+    {
+      "address": "0x64f60",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE15__push_back_refEi"
+    },
+    {
+      "address": "0x64f64",
+      "name": "_ZNKSt3__16locale4nameEv"
+    },
+    {
+      "address": "0x64f68",
+      "name": "_ZNKSt3__112regex_traitsIcE9transformIPcEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SA_"
+    },
+    {
+      "address": "0x64f6c",
+      "name": "_ZNKSt3__112regex_traitsIcE20__lookup_collatenameIPcEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SA_c"
+    },
+    {
+      "address": "0x64f70",
+      "name": "_ZNSt3__120__get_collation_nameEPKc"
+    },
+    {
+      "address": "0x64f74",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_"
+    },
+    {
+      "address": "0x64f78",
+      "name": "_ZNKSt3__112regex_traitsIcE19__transform_primaryIPcEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SA_c"
+    },
+    {
+      "address": "0x64f7c",
+      "name": "_ZNSt3__16vectorIcNS_9allocatorIcEEE21__push_back_slow_pathIcEEvOT_"
+    },
+    {
+      "address": "0x64f80",
+      "name": "_ZNSt3__16vectorIcNS_9allocatorIcEEE21__push_back_slow_pathIRKcEEvOT_"
+    },
+    {
+      "address": "0x64f84",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSEc"
+    },
+    {
+      "address": "0x64f88",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE23__parse_expression_termIPKcEET_S7_S7_PNS_20__bracket_expressionIcS2_EE"
+    },
+    {
+      "address": "0x64f8c",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE25__parse_equivalence_classIPKcEET_S7_S7_PNS_20__bracket_expressionIcS2_EE"
+    },
+    {
+      "address": "0x64f90",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE24__parse_collating_symbolIPKcEET_S7_S7_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64f94",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE20__parse_class_escapeIPKcEET_S7_S7_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPNS_20__bracket_expressionIcS2_EE"
+    },
+    {
+      "address": "0x64f98",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE18__parse_awk_escapeIPKcEET_S7_S7_PNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x64f9c",
+      "name": "_ZNKSt3__112regex_traitsIcE20__lookup_collatenameIPKcEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SB_c"
+    },
+    {
+      "address": "0x64fa0",
+      "name": "_ZNKSt3__112regex_traitsIcE19__transform_primaryINS_11__wrap_iterIPcEEEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SC_c"
+    },
+    {
+      "address": "0x64fa4",
+      "name": "_ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE21__push_back_slow_pathIRKS6_EEvOT_"
+    },
+    {
+      "address": "0x64fa8",
+      "name": "_ZNSt3__114__split_bufferINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS4_IS6_EEEC2EjjS8_"
+    },
+    {
+      "address": "0x64fac",
+      "name": "_ZNSt3__114__split_bufferINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS4_IS6_EEED2Ev"
+    },
+    {
+      "address": "0x64fb0",
+      "name": "_ZNKSt3__112regex_traitsIcE18__lookup_classnameIPKcEEtT_S5_bc"
+    },
+    {
+      "address": "0x64fb4",
+      "name": "_ZNSt3__115__get_classnameEPKcb"
+    },
+    {
+      "address": "0x64fb8",
+      "name": "_ZNKSt3__112regex_traitsIcE9transformINS_11__wrap_iterIPcEEEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEET_SC_"
+    },
+    {
+      "address": "0x64fbc",
+      "name": "_ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS5_IS8_EEE21__push_back_slow_pathIS8_EEvOT_"
+    },
+    {
+      "address": "0x64fc0",
+      "name": "_ZNSt3__16vectorINS_4pairIccEENS_9allocatorIS2_EEE21__push_back_slow_pathIS2_EEvOT_"
+    },
+    {
+      "address": "0x64fc4",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE11__push_loopEjjPNS_16__owns_one_stateIcEEjjb"
+    },
+    {
+      "address": "0x64fc8",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE18__parse_nondupl_REIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fcc",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE22__parse_RE_dupl_symbolIPKcEET_S7_S7_PNS_16__owns_one_stateIcEEjj"
+    },
+    {
+      "address": "0x64fd0",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE32__parse_one_char_or_coll_elem_REIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fd4",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE19__parse_QUOTED_CHARIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fd8",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE22__parse_ERE_expressionIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fdc",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE20__parse_ORD_CHAR_EREIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fe0",
+      "name": "_ZNSt3__111basic_regexIcNS_12regex_traitsIcEEE23__parse_QUOTED_CHAR_EREIPKcEET_S7_S7_"
+    },
+    {
+      "address": "0x64fe4",
+      "name": "_ZNKSt3__111basic_regexIcNS_12regex_traitsIcEEE8__searchINS_9allocatorINS_9sub_matchIPKcEEEEEEbS8_S8_RNS_13match_resultsIS8_T_EENS_15regex_constants15match_flag_typeE"
+    },
+    {
+      "address": "0x64fe8",
+      "name": "_ZNKSt3__111basic_regexIcNS_12regex_traitsIcEEE29__match_at_start_posix_nosubsINS_9allocatorINS_9sub_matchIPKcEEEEEEbS8_S8_RNS_13match_resultsIS8_T_EENS_15regex_constants15match_flag_typeEb"
+    },
+    {
+      "address": "0x64fec",
+      "name": "_ZNKSt3__111basic_regexIcNS_12regex_traitsIcEEE27__match_at_start_posix_subsINS_9allocatorINS_9sub_matchIPKcEEEEEEbS8_S8_RNS_13match_resultsIS8_T_EENS_15regex_constants15match_flag_typeEb"
+    },
+    {
+      "address": "0x64ff0",
+      "name": "_ZNSt3__15dequeINS_7__stateIcEENS_9allocatorIS2_EEE9push_backEOS2_"
+    },
+    {
+      "address": "0x64ff4",
+      "name": "_ZNSt3__15dequeINS_7__stateIcEENS_9allocatorIS2_EEE8pop_backEv"
+    },
+    {
+      "address": "0x64ff8",
+      "name": "_ZNSt3__15dequeINS_7__stateIcEENS_9allocatorIS2_EEE10push_frontEOS2_"
+    },
+    {
+      "address": "0x64ffc",
+      "name": "_ZNSt3__15dequeINS_7__stateIcEENS_9allocatorIS2_EEE19__add_back_capacityEv"
+    },
+    {
+      "address": "0x65000",
+      "name": "_ZNSt3__114__split_bufferIPNS_7__stateIcEENS_9allocatorIS3_EEE9push_backEOS3_"
+    },
+    {
+      "address": "0x65004",
+      "name": "_ZNSt3__114__split_bufferIPNS_7__stateIcEENS_9allocatorIS3_EEE10push_frontEOS3_"
+    },
+    {
+      "address": "0x65008",
+      "name": "_ZNSt3__114__split_bufferIPNS_7__stateIcEERNS_9allocatorIS3_EEE9push_backEOS3_"
+    },
+    {
+      "address": "0x6500c",
+      "name": "_ZNSt3__114__split_bufferIPNS_7__stateIcEERNS_9allocatorIS3_EEE10push_frontERKS3_"
+    },
+    {
+      "address": "0x65010",
+      "name": "_ZNSt3__112__deque_baseINS_7__stateIcEENS_9allocatorIS2_EEE5clearEv"
+    },
+    {
+      "address": "0x65014",
+      "name": "_ZNSt3__15dequeINS_7__stateIcEENS_9allocatorIS2_EEE20__add_front_capacityEv"
+    },
+    {
+      "address": "0x65018",
+      "name": "_ZNSt3__114__split_bufferIPNS_7__stateIcEENS_9allocatorIS3_EEE10push_frontERKS3_"
+    },
+    {
+      "address": "0x6501c",
+      "name": "_ZNSt3__16vectorINS_9sub_matchIPKcEENS_9allocatorIS4_EEE6assignIPS4_EENS_9enable_ifIXaasr21__is_forward_iteratorIT_EE5valuesr16is_constructibleIS4_NS_15iterator_traitsISB_E9referenceEEE5valueEvE4typeESB_SB_"
+    },
+    {
+      "address": "0x65020",
+      "name": "_ZNSt3__16vectorINS_4pairIjPKcEENS_9allocatorIS4_EEE6assignIPS4_EENS_9enable_ifIXaasr21__is_forward_iteratorIT_EE5valuesr16is_constructibleIS4_NS_15iterator_traitsISB_E9referenceEEE5valueEvE4typeESB_SB_"
+    },
+    {
+      "address": "0x65024",
+      "name": "_ZNSt3__16vectorINS_9sub_matchINS_11__wrap_iterIPKcEEEENS_9allocatorIS6_EEE8__appendEj"
+    },
+    {
+      "address": "0x65028",
+      "name": "_ZNSt3__113__vector_baseINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEED2Ev"
+    },
+    {
+      "address": "0x6502c",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEy"
+    },
+    {
+      "address": "0x65030",
+      "name": "_ZN7android7String8C1Ev"
+    },
+    {
+      "address": "0x65034",
+      "name": "_ZN7android7String812appendFormatEPKcz"
+    },
+    {
+      "address": "0x65038",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEPKv"
+    },
+    {
+      "address": "0x6503c",
+      "name": "_ZN7android7String8D1Ev"
+    },
+    {
+      "address": "0x65040",
+      "name": "_ZN7android8hardware11hidl_stringC1EPKc"
+    },
+    {
+      "address": "0x65044",
+      "name": "_ZN7android8hardware8graphics6mapper4V4_07IMapper10getServiceERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEb"
+    },
+    {
+      "address": "0x65048",
+      "name": "_ZN7android2spINS_8hardware8graphics6mapper4V4_07IMapperEEaSEOS6_"
+    },
+    {
+      "address": "0x6504c",
+      "name": "_ZN7android2spINS_8hardware8graphics6mapper4V4_07IMapperEED2Ev"
+    },
+    {
+      "address": "0x65050",
+      "name": "_ZN8HWCLayer25setFallbackLayerTransformEi"
+    },
+    {
+      "address": "0x65054",
+      "name": "_ZN8HWCLayer24getLayerPerFrameMetadataERNSt3__16vectorINS0_4pairI29hwc2_per_frame_metadata_key_tiEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x65058",
+      "name": "_ZN8HWCLayer41adjustDisplayFrameByOverscanAndResolutionEv"
+    },
+    {
+      "address": "0x6505c",
+      "name": "_ZNK7android9Transform9transformERKNS_4RectEb"
+    },
+    {
+      "address": "0x65060",
+      "name": "_ZN8HWCLayer14isClientTargetEv"
+    },
+    {
+      "address": "0x65064",
+      "name": "_ZN7android8hardware7details13return_statusD2Ev"
+    },
+    {
+      "address": "0x65068",
+      "name": "_ZN8HWCLayer13mapLayerMmaPAEP16private_handle_tPy"
+    },
+    {
+      "address": "0x6506c",
+      "name": "_ZN8HWCLayer15mapLayerIOMMUPAEP16private_handle_tPy"
+    },
+    {
+      "address": "0x65070",
+      "name": "_ZN19GraphicBufferDumper9setPrefixENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x65074",
+      "name": "_ZN19GraphicBufferDumper22startDumpGraphicBufferEPK16private_handle_t"
+    },
+    {
+      "address": "0x65078",
+      "name": "_ZN8HWCLayer15CompostionState18acceptPendingValueEb"
+    },
+    {
+      "address": "0x6507c",
+      "name": "_ZN7android8hardware11hidl_stringD1Ev"
+    },
+    {
+      "address": "0x65080",
+      "name": "__cxa_rethrow"
+    },
+    {
+      "address": "0x65084",
+      "name": "_ZNK7android7RefBase9decStrongEPKv"
+    },
+    {
+      "address": "0x65088",
+      "name": "native_handle_close"
+    },
+    {
+      "address": "0x6508c",
+      "name": "native_handle_delete"
+    },
+    {
+      "address": "0x65090",
+      "name": "_ZN7android14sp_report_raceEv"
+    },
+    {
+      "address": "0x65094",
+      "name": "_ZdaPv"
+    },
+    {
+      "address": "0x65098",
+      "name": "_Znaj"
+    },
+    {
+      "address": "0x6509c",
+      "name": "_ZNK7android8hardware7details13return_status16onValueRetrievalEv"
+    },
+    {
+      "address": "0x650a0",
+      "name": "android_fdsan_close_with_tag"
+    },
+    {
+      "address": "0x650a4",
+      "name": "android_fdsan_create_owner_tag"
+    },
+    {
+      "address": "0x650a8",
+      "name": "android_fdsan_exchange_owner_tag"
+    },
+    {
+      "address": "0x650ac",
+      "name": "_ZN13HWComposerOSD4initEv"
+    },
+    {
+      "address": "0x650b0",
+      "name": "_ZNSt3__118condition_variableD1Ev"
+    },
+    {
+      "address": "0x650b4",
+      "name": "_ZN13HWComposerOSD19deInitHWCCompositorEv"
+    },
+    {
+      "address": "0x650b8",
+      "name": "_ZNK21HWComposerGLComposite4dumpEv"
+    },
+    {
+      "address": "0x650bc",
+      "name": "_ZN19GraphicBufferDumper22startDumpGraphicBufferEPK19mst_native_buffer_t"
+    },
+    {
+      "address": "0x650c0",
+      "name": "_ZN13HWComposerOSD18parseDefaultUiSizeERNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x650c4",
+      "name": "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4findEcj"
+    },
+    {
+      "address": "0x650c8",
+      "name": "strtol"
+    },
+    {
+      "address": "0x650cc",
+      "name": "__android_log_assert"
+    },
+    {
+      "address": "0x650d0",
+      "name": "iniparser_getstring"
+    },
+    {
+      "address": "0x650d4",
+      "name": "strcasecmp"
+    },
+    {
+      "address": "0x650d8",
+      "name": "iniparser_getdouble"
+    },
+    {
+      "address": "0x650dc",
+      "name": "iniparser_getboolean"
+    },
+    {
+      "address": "0x650e0",
+      "name": "_ZN13HWComposerOSD13getMirrorModeEP12_dictionary_PiS2_"
+    },
+    {
+      "address": "0x650e4",
+      "name": "_ZN21HWComposerGLComposite4initEv"
+    },
+    {
+      "address": "0x650e8",
+      "name": "_ZNSt3__118condition_variable4waitERNS_11unique_lockINS_5mutexEEE"
+    },
+    {
+      "address": "0x650ec",
+      "name": "_ZN21HWComposerGLComposite4drawERNSt3__16vectorINS0_10shared_ptrI17HWCompositionInfoEENS0_9allocatorIS4_EEEERKNS2_I14HWCFramebufferEE"
+    },
+    {
+      "address": "0x650f0",
+      "name": "_ZN21HWComposerGLComposite6finishEv"
+    },
+    {
+      "address": "0x650f4",
+      "name": "_ZN17HWCompositionInfo19triggerReleaseFenceEv"
+    },
+    {
+      "address": "0x650f8",
+      "name": "sync_wait"
+    },
+    {
+      "address": "0x650fc",
+      "name": "_ZNK14HWCFramebuffer8toStringEv"
+    },
+    {
+      "address": "0x65100",
+      "name": "_ZNSt3__118condition_variable10notify_allEv"
+    },
+    {
+      "address": "0x65104",
+      "name": "_ZN21HWComposerGLComposite6deInitEv"
+    },
+    {
+      "address": "0x65108",
+      "name": "tvini_init"
+    },
+    {
+      "address": "0x6510c",
+      "name": "tvini_free"
+    },
+    {
+      "address": "0x65110",
+      "name": "strstr"
+    },
+    {
+      "address": "0x65114",
+      "name": "_ZN25HWComposerDisplayHalMiOsdC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x65118",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_jjRKS4_"
+    },
+    {
+      "address": "0x6511c",
+      "name": "_ZN21HWComposerGLCompositeC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x65120",
+      "name": "_ZN21HWComposerGLCompositeD1Ev"
+    },
+    {
+      "address": "0x65124",
+      "name": "vsnprintf"
+    },
+    {
+      "address": "0x65128",
+      "name": "_ZN17HWComposerMMVideo18OVERLAY_TO_WININFOERNS_14HwcOverlayInfoER10MS_WinInfo"
+    },
+    {
+      "address": "0x6512c",
+      "name": "_ZN17HWComposerMMVideo22non_blocking_read_pipeEiPvj"
+    },
+    {
+      "address": "0x65130",
+      "name": "_Z19Wrapper_MsOS_GetShmPKcj"
+    },
+    {
+      "address": "0x65134",
+      "name": "MI_OS_GetShareMem"
+    },
+    {
+      "address": "0x65138",
+      "name": "_ZN17HWComposerMMVideo4initEv"
+    },
+    {
+      "address": "0x6513c",
+      "name": "MS_HIDL_Video_Disp_DeInit"
+    },
+    {
+      "address": "0x65140",
+      "name": "MS_HIDL_Video_Disp_Get_State"
+    },
+    {
+      "address": "0x65144",
+      "name": "MS_HIDL_Video_Disp_Resize"
+    },
+    {
+      "address": "0x65148",
+      "name": "MS_HIDL_Video_Disp_Init"
+    },
+    {
+      "address": "0x6514c",
+      "name": "MS_HIDL_Video_Disp_Get_Cmd"
+    },
+    {
+      "address": "0x65150",
+      "name": "MS_HIDL_Video_Disp_Close"
+    },
+    {
+      "address": "0x65154",
+      "name": "pthread_detach"
+    },
+    {
+      "address": "0x65158",
+      "name": "pthread_self"
+    },
+    {
+      "address": "0x6515c",
+      "name": "pthread_exit"
+    },
+    {
+      "address": "0x65160",
+      "name": "fcntl"
+    },
+    {
+      "address": "0x65164",
+      "name": "_ZN17HWComposerMMVideo17mmSidebandPrepareERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x65168",
+      "name": "_ZN5mstar8hardware11intertunnel4V1_012IInterTunnel10getServiceERKNSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEb"
+    },
+    {
+      "address": "0x6516c",
+      "name": "calloc"
+    },
+    {
+      "address": "0x65170",
+      "name": "native_handle_clone"
+    },
+    {
+      "address": "0x65174",
+      "name": "free"
+    },
+    {
+      "address": "0x65178",
+      "name": "mmap"
+    },
+    {
+      "address": "0x6517c",
+      "name": "munmap"
+    },
+    {
+      "address": "0x65180",
+      "name": "MS_HIDL_Video_Disp_Flip"
+    },
+    {
+      "address": "0x65184",
+      "name": "_Z23sw_sync_timeline_createv"
+    },
+    {
+      "address": "0x65188",
+      "name": "_Z20sw_sync_fence_createiPKcj"
+    },
+    {
+      "address": "0x6518c",
+      "name": "MS_HIDL_Video_Disp_Open"
+    },
+    {
+      "address": "0x65190",
+      "name": "_Z20sw_sync_timeline_incij"
+    },
+    {
+      "address": "0x65194",
+      "name": "MS_HIDL_Video_Disp_Wait"
+    },
+    {
+      "address": "0x65198",
+      "name": "MS_HIDL_Video_Set_ReleaseSyncTimeline"
+    },
+    {
+      "address": "0x6519c",
+      "name": "__read_chk"
+    },
+    {
+      "address": "0x651a0",
+      "name": "__strncpy_chk2"
+    },
+    {
+      "address": "0x651a4",
+      "name": "write"
+    },
+    {
+      "address": "0x651a8",
+      "name": "_ZN7android19GraphicBufferMapperC1Ev"
+    },
+    {
+      "address": "0x651ac",
+      "name": "_ZN7android8hardware11hidl_handleC1ERKS1_"
+    },
+    {
+      "address": "0x651b0",
+      "name": "_ZN7android8hardware11hidl_handleD1Ev"
+    },
+    {
+      "address": "0x651b4",
+      "name": "_ZNK7android8hardware11hidl_handle15getNativeHandleEv"
+    },
+    {
+      "address": "0x651b8",
+      "name": "_ZNK7android8hardware6Status11descriptionEv"
+    },
+    {
+      "address": "0x651bc",
+      "name": "strncpy"
+    },
+    {
+      "address": "0x651c0",
+      "name": "_ZN5Debug10dumpBufferENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPvyyy"
+    },
+    {
+      "address": "0x651c4",
+      "name": "_ZNSt3__19to_stringEy"
+    },
+    {
+      "address": "0x651c8",
+      "name": "access"
+    },
+    {
+      "address": "0x651cc",
+      "name": "open"
+    },
+    {
+      "address": "0x651d0",
+      "name": "__write_chk"
+    },
+    {
+      "address": "0x651d4",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEjPKcj"
+    },
+    {
+      "address": "0x651d8",
+      "name": "_ZN19GraphicBufferDumper14convertToRGB24EiPKcPhi"
+    },
+    {
+      "address": "0x651dc",
+      "name": "_ZN19GraphicBufferDumper11convertToA8EiPKcPhi"
+    },
+    {
+      "address": "0x651e0",
+      "name": "_ZN19GraphicBufferDumper17genAFBCFileHeaderEPhiii"
+    },
+    {
+      "address": "0x651e4",
+      "name": "_ZN19GraphicBufferDumper11GetInstanceEv"
+    },
+    {
+      "address": "0x651e8",
+      "name": "unlink"
+    },
+    {
+      "address": "0x651ec",
+      "name": "malloc"
+    },
+    {
+      "address": "0x651f0",
+      "name": "_ZN19GraphicBufferDumperC2Ev"
+    },
+    {
+      "address": "0x651f4",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE2atEj"
+    },
+    {
+      "address": "0x651f8",
+      "name": "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEjjjc"
+    },
+    {
+      "address": "0x651fc",
+      "name": "printf"
+    },
+    {
+      "address": "0x65200",
+      "name": "__vsnprintf_chk"
+    },
+    {
+      "address": "0x65204",
+      "name": "_ZN21HWComposerGLComposite21compileAndCheckShaderEjPPKc"
+    },
+    {
+      "address": "0x65208",
+      "name": "glCreateShader"
+    },
+    {
+      "address": "0x6520c",
+      "name": "glShaderSource"
+    },
+    {
+      "address": "0x65210",
+      "name": "glCompileShader"
+    },
+    {
+      "address": "0x65214",
+      "name": "glGetShaderiv"
+    },
+    {
+      "address": "0x65218",
+      "name": "glGetShaderInfoLog"
+    },
+    {
+      "address": "0x6521c",
+      "name": "_ZN21HWComposerGLComposite20generateVertexShaderEi"
+    },
+    {
+      "address": "0x65220",
+      "name": "_ZN21HWComposerGLComposite22generateFragmentShaderEi"
+    },
+    {
+      "address": "0x65224",
+      "name": "_ZN21HWComposerGLComposite15generateProgramEj"
+    },
+    {
+      "address": "0x65228",
+      "name": "glCreateProgram"
+    },
+    {
+      "address": "0x6522c",
+      "name": "glGetError"
+    },
+    {
+      "address": "0x65230",
+      "name": "glAttachShader"
+    },
+    {
+      "address": "0x65234",
+      "name": "glBindAttribLocation"
+    },
+    {
+      "address": "0x65238",
+      "name": "glLinkProgram"
+    },
+    {
+      "address": "0x6523c",
+      "name": "glDetachShader"
+    },
+    {
+      "address": "0x65240",
+      "name": "glGetProgramiv"
+    },
+    {
+      "address": "0x65244",
+      "name": "glGetProgramInfoLog"
+    },
+    {
+      "address": "0x65248",
+      "name": "_ZN21HWComposerGLComposite23prepareRenderingTextureEPvRKNSt3__110shared_ptrI17HWCompositionInfoEERKNS2_I14HWCFramebufferEEP16RenderingTexture"
+    },
+    {
+      "address": "0x6524c",
+      "name": "eglCreateImageKHR"
+    },
+    {
+      "address": "0x65250",
+      "name": "_ZNK7android13GraphicBuffer15getNativeBufferEv"
+    },
+    {
+      "address": "0x65254",
+      "name": "eglGetError"
+    },
+    {
+      "address": "0x65258",
+      "name": "glGenTextures"
+    },
+    {
+      "address": "0x6525c",
+      "name": "glBindTexture"
+    },
+    {
+      "address": "0x65260",
+      "name": "glEGLImageTargetTexture2DOES"
+    },
+    {
+      "address": "0x65264",
+      "name": "glTexParameteri"
+    },
+    {
+      "address": "0x65268",
+      "name": "eglGetDisplay"
+    },
+    {
+      "address": "0x6526c",
+      "name": "eglInitialize"
+    },
+    {
+      "address": "0x65270",
+      "name": "eglChooseConfig"
+    },
+    {
+      "address": "0x65274",
+      "name": "eglCreateContext"
+    },
+    {
+      "address": "0x65278",
+      "name": "eglCreatePbufferSurface"
+    },
+    {
+      "address": "0x6527c",
+      "name": "eglMakeCurrent"
+    },
+    {
+      "address": "0x65280",
+      "name": "glGenBuffers"
+    },
+    {
+      "address": "0x65284",
+      "name": "glBindBuffer"
+    },
+    {
+      "address": "0x65288",
+      "name": "glBufferData"
+    },
+    {
+      "address": "0x6528c",
+      "name": "eglDestroySurface"
+    },
+    {
+      "address": "0x65290",
+      "name": "eglDestroyContext"
+    },
+    {
+      "address": "0x65294",
+      "name": "_ZN21HWComposerGLComposite26prepareAndCacheFramebufferERKNSt3__110shared_ptrI14HWCFramebufferEE"
+    },
+    {
+      "address": "0x65298",
+      "name": "_ZNK16RenderingTexture8toStringEv"
+    },
+    {
+      "address": "0x6529c",
+      "name": "glViewport"
+    },
+    {
+      "address": "0x652a0",
+      "name": "glVertexAttribPointer"
+    },
+    {
+      "address": "0x652a4",
+      "name": "glEnableVertexAttribArray"
+    },
+    {
+      "address": "0x652a8",
+      "name": "glClearColor"
+    },
+    {
+      "address": "0x652ac",
+      "name": "glClear"
+    },
+    {
+      "address": "0x652b0",
+      "name": "glEnable"
+    },
+    {
+      "address": "0x652b4",
+      "name": "glBlendFunc"
+    },
+    {
+      "address": "0x652b8",
+      "name": "_ZN21HWComposerGLComposite22prepareAndCacheProgramEj"
+    },
+    {
+      "address": "0x652bc",
+      "name": "glUseProgram"
+    },
+    {
+      "address": "0x652c0",
+      "name": "glGetUniformLocation"
+    },
+    {
+      "address": "0x652c4",
+      "name": "glUniform1f"
+    },
+    {
+      "address": "0x652c8",
+      "name": "glUniform4f"
+    },
+    {
+      "address": "0x652cc",
+      "name": "glUniform1i"
+    },
+    {
+      "address": "0x652d0",
+      "name": "glUniformMatrix2fv"
+    },
+    {
+      "address": "0x652d4",
+      "name": "glActiveTexture"
+    },
+    {
+      "address": "0x652d8",
+      "name": "glScissor"
+    },
+    {
+      "address": "0x652dc",
+      "name": "glDrawArrays"
+    },
+    {
+      "address": "0x652e0",
+      "name": "glDisable"
+    },
+    {
+      "address": "0x652e4",
+      "name": "glDisableVertexAttribArray"
+    },
+    {
+      "address": "0x652e8",
+      "name": "glBindFramebuffer"
+    },
+    {
+      "address": "0x652ec",
+      "name": "eglCreateSyncKHR"
+    },
+    {
+      "address": "0x652f0",
+      "name": "glFlush"
+    },
+    {
+      "address": "0x652f4",
+      "name": "eglDupNativeFenceFDANDROID"
+    },
+    {
+      "address": "0x652f8",
+      "name": "eglDestroySyncKHR"
+    },
+    {
+      "address": "0x652fc",
+      "name": "eglClientWaitSyncKHR"
+    },
+    {
+      "address": "0x65300",
+      "name": "_ZN21HWComposerGLComposite17CachedFramebuffer4lockEv"
+    },
+    {
+      "address": "0x65304",
+      "name": "_ZNK17HWCompositionInfo8toStringEv"
+    },
+    {
+      "address": "0x65308",
+      "name": "_ZN21HWComposerGLComposite17CachedFramebufferC2ERKNSt3__110shared_ptrI14HWCFramebufferEEON7android19AutoEGLDisplayImageEONS1_10unique_ptrIjNS7_20AutoGLTextureDeleterEEEONSA_IjNS7_24AutoGLFramebufferDeleterEEE"
+    },
+    {
+      "address": "0x6530c",
+      "name": "_ZN21HWComposerGLComposite21findCachedFramebufferERKNSt3__110shared_ptrI14HWCFramebufferEE"
+    },
+    {
+      "address": "0x65310",
+      "name": "glGenFramebuffers"
+    },
+    {
+      "address": "0x65314",
+      "name": "glFramebufferTexture2D"
+    },
+    {
+      "address": "0x65318",
+      "name": "glCheckFramebufferStatus"
+    },
+    {
+      "address": "0x6531c",
+      "name": "_ZN7android13GraphicBufferC1EPK13native_handleNS0_16HandleWrapMethodEjjijyj"
+    },
+    {
+      "address": "0x65320",
+      "name": "_ZN17HWCompositionInfo18createReleaseFenceEv"
+    },
+    {
+      "address": "0x65324",
+      "name": "_ZNSt3__113basic_filebufIcNS_11char_traitsIcEEED2Ev"
+    },
+    {
+      "address": "0x65328",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED2Ev"
+    },
+    {
+      "address": "0x6532c",
+      "name": "fclose"
+    },
+    {
+      "address": "0x65330",
+      "name": "fseeko"
+    },
+    {
+      "address": "0x65334",
+      "name": "ftello"
+    },
+    {
+      "address": "0x65338",
+      "name": "_ZNSt8bad_castC1Ev"
+    },
+    {
+      "address": "0x6533c",
+      "name": "fflush"
+    },
+    {
+      "address": "0x65340",
+      "name": "fwrite"
+    },
+    {
+      "address": "0x65344",
+      "name": "fread"
+    },
+    {
+      "address": "0x65348",
+      "name": "eglDestroyImageKHR"
+    },
+    {
+      "address": "0x6534c",
+      "name": "eglQueryStringImplementationANDROID"
+    },
+    {
+      "address": "0x65350",
+      "name": "strncmp"
+    },
+    {
+      "address": "0x65354",
+      "name": "glDeleteShader"
+    },
+    {
+      "address": "0x65358",
+      "name": "_ZNSt3__113basic_filebufIcNS_11char_traitsIcEEEC2Ev"
+    },
+    {
+      "address": "0x6535c",
+      "name": "_ZNKSt3__16locale9has_facetERNS0_2idE"
+    },
+    {
+      "address": "0x65360",
+      "name": "fopen"
+    },
+    {
+      "address": "0x65364",
+      "name": "fseek"
+    },
+    {
+      "address": "0x65368",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc"
+    },
+    {
+      "address": "0x6536c",
+      "name": "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv"
+    },
+    {
+      "address": "0x65370",
+      "name": "glDeleteProgram"
+    },
+    {
+      "address": "0x65374",
+      "name": "glDeleteTextures"
+    },
+    {
+      "address": "0x65378",
+      "name": "glDeleteBuffers"
+    },
+    {
+      "address": "0x6537c",
+      "name": "glDeleteFramebuffers"
+    },
+    {
+      "address": "0x65380",
+      "name": "_ZNSt3__119__shared_weak_count4lockEv"
+    },
+    {
+      "address": "0x65384",
+      "name": "_ZN7android23sp_report_stack_pointerEv"
+    },
+    {
+      "address": "0x65388",
+      "name": "_ZNK7android7RefBase9incStrongEPKv"
+    },
+    {
+      "address": "0x6538c",
+      "name": "_ZN7android9Transform3setEjff"
+    },
+    {
+      "address": "0x65390",
+      "name": "_ZNK7android9TransformmlERKS0_"
+    },
+    {
+      "address": "0x65394",
+      "name": "_ZN7android6RegionC1Ev"
+    },
+    {
+      "address": "0x65398",
+      "name": "_ZNK7android9Transform4typeEv"
+    },
+    {
+      "address": "0x6539c",
+      "name": "_ZNK7android6Region5beginEv"
+    },
+    {
+      "address": "0x653a0",
+      "name": "_ZNK7android6Region3endEv"
+    },
+    {
+      "address": "0x653a4",
+      "name": "_ZN7android6Region6orSelfERKNS_4RectE"
+    },
+    {
+      "address": "0x653a8",
+      "name": "_ZN7android6Region3setERKNS_4RectE"
+    },
+    {
+      "address": "0x653ac",
+      "name": "_ZNK7android6Region9translateEii"
+    },
+    {
+      "address": "0x653b0",
+      "name": "_ZN7android6RegionaSERKS0_"
+    },
+    {
+      "address": "0x653b4",
+      "name": "_ZN7android6RegionD1Ev"
+    },
+    {
+      "address": "0x653b8",
+      "name": "_ZN7android7String86appendEPKc"
+    },
+    {
+      "address": "0x653bc",
+      "name": "__strlcpy_chk"
+    },
+    {
+      "address": "0x653c0",
+      "name": "_ZN19HWComposerMiWrapperC2Ev"
+    },
+    {
+      "address": "0x653c4",
+      "name": "_ZN25HWComposerDisplayHalMiOsd4initEv"
+    },
+    {
+      "address": "0x653c8",
+      "name": "_ZN19HWComposerMiWrapperD2Ev"
+    },
+    {
+      "address": "0x653cc",
+      "name": "_ZN25HWComposerDisplayHalMiOsdD2Ev"
+    },
+    {
+      "address": "0x653d0",
+      "name": "_ZN25HWComposerDisplayHalMiOsd17getHwcGopInZOrderERNSt3__16vectorIiNS0_9allocatorIiEEEE"
+    },
+    {
+      "address": "0x653d4",
+      "name": "iniparser_getunsignedint"
+    },
+    {
+      "address": "0x653d8",
+      "name": "_ZN25HWComposerDisplayHalMiOsd19layerDefaultSettingERNSt3__110shared_ptrI12HWCMIWinInfoEE"
+    },
+    {
+      "address": "0x653dc",
+      "name": "_ZN19HWComposerMiWrapper16createMiOsdLayerERK18MI_OSD_LayerInfo_sRi"
+    },
+    {
+      "address": "0x653e0",
+      "name": "_ZN19HWComposerMiWrapper15SetHStretchModeEiP26MI_OSD_HStretchModeParam_s"
+    },
+    {
+      "address": "0x653e4",
+      "name": "_ZN19HWComposerMiWrapper15SetVStretchModeEiP21MI_OSD_VStretchMode_e"
+    },
+    {
+      "address": "0x653e8",
+      "name": "_ZN19HWComposerMiWrapper19QueryGopSupportAFBCEiPh"
+    },
+    {
+      "address": "0x653ec",
+      "name": "_ZN19HWComposerMiWrapper11setHVMirrorEih"
+    },
+    {
+      "address": "0x653f0",
+      "name": "_ZN19HWComposerMiWrapper10setHMirrorEih"
+    },
+    {
+      "address": "0x653f4",
+      "name": "_ZN19HWComposerMiWrapper10setVMirrorEih"
+    },
+    {
+      "address": "0x653f8",
+      "name": "_ZN19HWComposerMiWrapper17SetMiOsdVsyncModeEih"
+    },
+    {
+      "address": "0x653fc",
+      "name": "_ZN19HWComposerMiWrapper16enableTransClrEXEih"
+    },
+    {
+      "address": "0x65400",
+      "name": "_ZN19HWComposerMiWrapper16enableMultiAlphaEih"
+    },
+    {
+      "address": "0x65404",
+      "name": "_ZN25HWComposerDisplayHalMiOsd14getDestinationEv"
+    },
+    {
+      "address": "0x65408",
+      "name": "_ZN19HWComposerMiWrapper12getMiOsdDestEi"
+    },
+    {
+      "address": "0x6540c",
+      "name": "_ZN19HWComposerMiWrapper23enableMiOsdLayerDisplayERih"
+    },
+    {
+      "address": "0x65410",
+      "name": "_ZN19HWComposerMiWrapper16getMiColorFormatEi"
+    },
+    {
+      "address": "0x65414",
+      "name": "_ZN25HWComposerDisplayHalMiOsd24changeHalPixelFormat2bppEi"
+    },
+    {
+      "address": "0x65418",
+      "name": "_ZN19HWComposerMiWrapper14getMiOsdTimingEPiS0_S0_"
+    },
+    {
+      "address": "0x6541c",
+      "name": "MI_OS_AllocateIommuMemory"
+    },
+    {
+      "address": "0x65420",
+      "name": "MI_OS_IommuOperation"
+    },
+    {
+      "address": "0x65424",
+      "name": "MI_OS_Pa2NonCachedVa"
+    },
+    {
+      "address": "0x65428",
+      "name": "MI_OS_FreeIommuMemory"
+    },
+    {
+      "address": "0x6542c",
+      "name": "MI_DISP_GetCaps"
+    },
+    {
+      "address": "0x65430",
+      "name": "_ZN25HWComposerDisplayHalMiOsd7displayERNSt3__16vectorINS0_10shared_ptrI12HWCMIWinInfoEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x65434",
+      "name": "_ZN25HWComposerDisplayHalMiOsd15calcAndPrintFpsEv"
+    },
+    {
+      "address": "0x65438",
+      "name": "gettimeofday"
+    },
+    {
+      "address": "0x6543c",
+      "name": "_ZN25HWComposerDisplayHalMiOsd16waitAcquireFenceERNSt3__16vectorINS0_10shared_ptrI12HWCMIWinInfoEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x65440",
+      "name": "_ZN25HWComposerDisplayHalMiOsd19triggerReleaseFenceERNSt3__16vectorINS0_10shared_ptrI12HWCMIWinInfoEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x65444",
+      "name": "_ZN25HWComposerDisplayHalMiOsd12hwcMiDisplayERNSt3__16vectorINS0_10shared_ptrI12HWCMIWinInfoEENS0_9allocatorIS4_EEEES8_"
+    },
+    {
+      "address": "0x65448",
+      "name": "_ZN25HWComposerDisplayHalMiOsd23checkAndControlUIEnableERNSt3__110shared_ptrI12HWCMIWinInfoEE"
+    },
+    {
+      "address": "0x6544c",
+      "name": "_ZN25HWComposerDisplayHalMiOsd23clearCacheSurfaceHandleERNSt3__110shared_ptrI12HWCMIWinInfoEE"
+    },
+    {
+      "address": "0x65450",
+      "name": "_ZN19HWComposerMiWrapper19destroyMiOsdSurfaceERi"
+    },
+    {
+      "address": "0x65454",
+      "name": "_ZN25HWComposerDisplayHalMiOsd35predisplayAndCheckIfLayerNeedReshowERNSt3__16vectorINS0_10shared_ptrI12HWCMIWinInfoEENS0_9allocatorIS4_EEEES8_"
+    },
+    {
+      "address": "0x65458",
+      "name": "_ZN19HWComposerMiWrapper14setMiOsdConfigERih"
+    },
+    {
+      "address": "0x6545c",
+      "name": "_ZN19HWComposerMiWrapper17createMiOsdWindowERK19MI_OSD_WindowInfo_sRi"
+    },
+    {
+      "address": "0x65460",
+      "name": "_ZN19HWComposerMiWrapper11setBlendingEihh"
+    },
+    {
+      "address": "0x65464",
+      "name": "_ZN19HWComposerMiWrapper25updateMiLayerCustomerSizeERK18MI_OSD_LayerInfo_sRi"
+    },
+    {
+      "address": "0x65468",
+      "name": "_ZN25HWComposerDisplayHalMiOsd14afbcProcessingERNSt3__110shared_ptrI12HWCMIWinInfoEES4_"
+    },
+    {
+      "address": "0x6546c",
+      "name": "_ZN19HWComposerMiWrapper12SetMiOsdAFBCEih"
+    },
+    {
+      "address": "0x65470",
+      "name": "_ZN19HWComposerMiWrapper12setGOP3DModeEii"
+    },
+    {
+      "address": "0x65474",
+      "name": "_ZN19HWComposerMiWrapper18createMiOsdSurfaceERK20MI_OSD_SurfaceInfo_sRi"
+    },
+    {
+      "address": "0x65478",
+      "name": "_ZN19HWComposerMiWrapper17doMiOsdWindowFlipERiS0_"
+    },
+    {
+      "address": "0x6547c",
+      "name": "_ZN19HWComposerMiWrapper16SetMiOsdAFBCCropEiP19MI_OSD_CropParams_s"
+    },
+    {
+      "address": "0x65480",
+      "name": "_ZN19HWComposerMiWrapper19UpdateLayerCropSizeEiP25MI_OSD_NormalCropParams_s"
+    },
+    {
+      "address": "0x65484",
+      "name": "_ZN25HWComposerDisplayHalMiOsd8setAlphaERNSt3__110shared_ptrI12HWCMIWinInfoEE"
+    },
+    {
+      "address": "0x65488",
+      "name": "_ZN19HWComposerMiWrapper19enableGopAutoDetectEi"
+    },
+    {
+      "address": "0x6548c",
+      "name": "_ZN19HWComposerMiWrapper18GetMiConfigUpdatedEi"
+    },
+    {
+      "address": "0x65490",
+      "name": "_ZN25HWComposerDisplayHalMiOsd18hwcCloseMiBootLogoEv"
+    },
+    {
+      "address": "0x65494",
+      "name": "_ZN19HWComposerMiWrapper13closeBootLogoEv"
+    },
+    {
+      "address": "0x65498",
+      "name": "_ZN19HWComposerMiWrapper22enablePremultiplyAlphaEih"
+    },
+    {
+      "address": "0x6549c",
+      "name": "_ZNSt3__16__sortIRNS_6__lessIiiEEPiEEvT0_S5_T_"
+    },
+    {
+      "address": "0x654a0",
+      "name": "_ZN24HWComposerCursorHalMiOsdD2Ev"
+    },
+    {
+      "address": "0x654a4",
+      "name": "_ZN24HWComposerCursorHalMiOsd12cursorMiInitEv"
+    },
+    {
+      "address": "0x654a8",
+      "name": "_ZN24HWComposerCursorHalMiOsd4initEv"
+    },
+    {
+      "address": "0x654ac",
+      "name": "_ZN24HWComposerCursorHalMiOsd23checkCursorFbNeedRedrawERNSt3__16vectorINS0_10shared_ptrI8HWCLayerEENS0_9allocatorIS4_EEEE"
+    },
+    {
+      "address": "0x654b0",
+      "name": "_ZN24HWComposerCursorHalMiOsd7displayEv"
+    },
+    {
+      "address": "0x654b4",
+      "name": "_ZN24HWComposerCursorHalMiOsd17commitTransactionEv"
+    },
+    {
+      "address": "0x654b8",
+      "name": "_ZN24HWComposerCursorHalMiOsd14updateHwCursorERNSt3__110shared_ptrI15HWCMICursorInfoEE"
+    },
+    {
+      "address": "0x654bc",
+      "name": "_ZN19HWComposerMiWrapper18updateMiWindowRectEiPK13MI_OSD_Rect_s"
+    },
+    {
+      "address": "0x654c0",
+      "name": "_ZN24HWComposerCursorHalMiOsd7showfpsEv"
+    },
+    {
+      "address": "0x654c4",
+      "name": "_ZN24HWComposerCursorHalMiOsdC1ER23HWCDisplayDevicePrimary"
+    },
+    {
+      "address": "0x654c8",
+      "name": "MI_SYS_Init"
+    },
+    {
+      "address": "0x654cc",
+      "name": "MI_DISP_Init"
+    },
+    {
+      "address": "0x654d0",
+      "name": "MI_OSD_Init"
+    },
+    {
+      "address": "0x654d4",
+      "name": "MI_DISP_SetDebugLevel"
+    },
+    {
+      "address": "0x654d8",
+      "name": "MI_OSD_SetDebugLevel"
+    },
+    {
+      "address": "0x654dc",
+      "name": "MI_OSD_DeInit"
+    },
+    {
+      "address": "0x654e0",
+      "name": "MI_DISP_DeInit"
+    },
+    {
+      "address": "0x654e4",
+      "name": "MI_SYS_DeInit"
+    },
+    {
+      "address": "0x654e8",
+      "name": "MI_OSD_LayerGetAttr"
+    },
+    {
+      "address": "0x654ec",
+      "name": "MI_DISP_GetOutputTiming"
+    },
+    {
+      "address": "0x654f0",
+      "name": "_ZN19HWComposerMiWrapper25getCustomizedOutputTimingEiPtS0_S0_"
+    },
+    {
+      "address": "0x654f4",
+      "name": "MI_OSD_LayerDestroy"
+    },
+    {
+      "address": "0x654f8",
+      "name": "MI_OSD_GetLayerHandle"
+    },
+    {
+      "address": "0x654fc",
+      "name": "MI_OSD_LayerCreate"
+    },
+    {
+      "address": "0x65500",
+      "name": "MI_OSD_WindowCreate"
+    },
+    {
+      "address": "0x65504",
+      "name": "MI_OSD_WindowSetRect"
+    },
+    {
+      "address": "0x65508",
+      "name": "MI_OSD_LayerSetCustomSize"
+    },
+    {
+      "address": "0x6550c",
+      "name": "MI_OSD_BeginDraw"
+    },
+    {
+      "address": "0x65510",
+      "name": "MI_OSD_SurfaceCreate"
+    },
+    {
+      "address": "0x65514",
+      "name": "MI_OSD_EndDraw"
+    },
+    {
+      "address": "0x65518",
+      "name": "MI_OSD_WindowDestroy"
+    },
+    {
+      "address": "0x6551c",
+      "name": "MI_OSD_SurfaceDestroy"
+    },
+    {
+      "address": "0x65520",
+      "name": "MI_OSD_LayerShow"
+    },
+    {
+      "address": "0x65524",
+      "name": "MI_OSD_LayerHide"
+    },
+    {
+      "address": "0x65528",
+      "name": "MI_OSD_LayerBeginConfig"
+    },
+    {
+      "address": "0x6552c",
+      "name": "MI_OSD_LayerApplyConfig"
+    },
+    {
+      "address": "0x65530",
+      "name": "MI_OSD_WindowFlipByExternSurface"
+    },
+    {
+      "address": "0x65534",
+      "name": "MI_OSD_LayerSetAttr"
+    },
+    {
+      "address": "0x65538",
+      "name": "MI_OSD_LayerQueryCapability"
+    },
+    {
+      "address": "0x6553c",
+      "name": "MI_OSD_LayerConfigUpdated"
+    },
+    {
+      "address": "0x65540",
+      "name": "MI_OSD_LayerEnableAlphaPremultiply"
+    },
+    {
+      "address": "0x65544",
+      "name": "MI_OSD_LayerDisableAlphaPremultiply"
+    },
+    {
+      "address": "0x65548",
+      "name": "MI_OSD_LayerEnableGlobalAlpha"
+    },
+    {
+      "address": "0x6554c",
+      "name": "MI_OSD_LayerDisableGlobalAlpha"
+    },
+    {
+      "address": "0x65550",
+      "name": "MI_OSD_WindowSetAlpha"
+    },
+    {
+      "address": "0x65554",
+      "name": "MI_OSD_LayerEnableTransparentColor"
+    },
+    {
+      "address": "0x65558",
+      "name": "MI_OSD_LayerDisableTransparentColor"
+    },
+    {
+      "address": "0x6555c",
+      "name": "MI_OSD_DisableBootLogo"
+    },
+    {
+      "address": "0x65560",
+      "name": "MI_DISP_DisableBootLogo"
+    },
+    {
+      "address": "0x65564",
+      "name": "MI_OSD_SurfaceClear"
+    },
+    {
+      "address": "0x65568",
+      "name": "MI_OSD_WaitRenderDone"
+    },
+    {
+      "address": "0x6556c",
+      "name": "MI_OSD_GetDefaultBlitOpt"
+    },
+    {
+      "address": "0x65570",
+      "name": "MI_OSD_Bitblit"
+    },
+    {
+      "address": "0x65574",
+      "name": "MI_DISP_GetControlAttr"
+    },
+    {
+      "address": "0x65578",
+      "name": "MI_CAP_Init"
+    },
+    {
+      "address": "0x6557c",
+      "name": "_ZN21HWComposerCapHalMiCapD2Ev"
+    },
+    {
+      "address": "0x65580",
+      "name": "_ZN21HWComposerCapHalMiCap15getTravelingResEPiS0_"
+    },
+    {
+      "address": "0x65584",
+      "name": "_ZN21HWComposerCapHalMiCap12hwcMiCapOpenERi"
+    },
+    {
+      "address": "0x65588",
+      "name": "_ZN21HWComposerCapHalMiCap19hwcMiCapConnectDispEiiiPi"
+    },
+    {
+      "address": "0x6558c",
+      "name": "_ZN21HWComposerCapHalMiCap19hwcMiCapBeginCapOneEi8hwc_rectS0_i"
+    },
+    {
+      "address": "0x65590",
+      "name": "_ZN7android13GraphicBufferC1EjjijNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE"
+    },
+    {
+      "address": "0x65594",
+      "name": "_ZN7android13GraphicBuffer4lockEjPPvPiS3_"
+    },
+    {
+      "address": "0x65598",
+      "name": "_ZN7android13GraphicBuffer6unlockEv"
+    },
+    {
+      "address": "0x6559c",
+      "name": "_ZN21HWComposerCapHalMiCap22hwcMiCapProcessBufDoneEij"
+    },
+    {
+      "address": "0x655a0",
+      "name": "_ZN21HWComposerCapHalMiCap22hwcMiCapDisconnectDispEiRiPi"
+    },
+    {
+      "address": "0x655a4",
+      "name": "_ZN21HWComposerCapHalMiCap13hwcMiCapCloseERi"
+    },
+    {
+      "address": "0x655a8",
+      "name": "MI_SYS_UnMappingMmapLayout"
+    },
+    {
+      "address": "0x655ac",
+      "name": "MI_CAP_Open"
+    },
+    {
+      "address": "0x655b0",
+      "name": "MI_DISP_GetHandle"
+    },
+    {
+      "address": "0x655b4",
+      "name": "MI_CAP_ConnectInput"
+    },
+    {
+      "address": "0x655b8",
+      "name": "MI_CAP_CaptureOne"
+    },
+    {
+      "address": "0x655bc",
+      "name": "MI_SYS_MappingMmapLayout"
+    },
+    {
+      "address": "0x655c0",
+      "name": "MI_OS_Pa2CachedVa"
+    },
+    {
+      "address": "0x655c4",
+      "name": "MI_CAP_CaptureStart"
+    },
+    {
+      "address": "0x655c8",
+      "name": "MI_CAP_UnRegisterCallback"
+    },
+    {
+      "address": "0x655cc",
+      "name": "MI_CAP_GetStatus"
+    },
+    {
+      "address": "0x655d0",
+      "name": "MI_CAP_CaptureStop"
+    },
+    {
+      "address": "0x655d4",
+      "name": "MI_CAP_DisconnectInput"
+    },
+    {
+      "address": "0x655d8",
+      "name": "MI_CAP_Close"
+    },
+    {
+      "address": "0x655dc",
+      "name": "MI_CAP_DumpInfo"
+    },
+    {
+      "address": "0x655e0",
+      "name": "MI_CAP_ProcessBufDone"
+    },
+    {
+      "address": "0x655e4",
+      "name": "pthread_mutex_init"
+    },
+    {
+      "address": "0x655e8",
+      "name": "pthread_mutex_destroy"
+    },
+    {
+      "address": "0x655ec",
+      "name": "_ZN17HWComposerTVVideo9setWindowEiiiii"
+    },
+    {
+      "address": "0x655f0",
+      "name": "a_mtktvapi_highlevel_set_displayregion"
+    },
+    {
+      "address": "0x655f4",
+      "name": "__aeabi_memcpy"
+    },
+    {
+      "address": "0x655f8",
+      "name": "__aeabi_memcpy8"
+    },
+    {
+      "address": "0x655fc",
+      "name": "__aeabi_memmove"
+    },
+    {
+      "address": "0x65600",
+      "name": "__aeabi_memset"
+    },
+    {
+      "address": "0x65604",
+      "name": "__aeabi_memclr"
+    },
+    {
+      "address": "0x65608",
+      "name": "__aeabi_memclr4"
+    },
+    {
+      "address": "0x6560c",
+      "name": "__aeabi_memclr8"
+    },
+    {
+      "address": "0x65610",
+      "name": "__cxa_end_cleanup"
+    },
+    {
+      "address": "0x65614",
+      "name": "__stack_chk_fail"
+    },
+    {
+      "address": "0x65618",
+      "name": "abort"
+    }
+  ],
+  "hdr_type_jump_targets": {
+    "1": "0x2d8938",
+    "2": "0x2d8944",
+    "3": "0x2d89ac",
+    "4": "0x2d8938",
+    "5": "0x2d89c0",
+    "6": "0x2d89d4"
+  },
+  "utpa2k_sha256": "fe0c9385f296c9743a43cd164d00bf75ba771cb9d83fc432ce3357f14e3265db"
+}

@@ -1,0 +1,410 @@
+{
+  "status": "STATIC_GATE_CHAIN_VERIFIED",
+  "runtime_gate_results": "NOT_MEASURED",
+  "source_fingerprints": [
+    {
+      "label": "8054_1.0.0",
+      "file": "lib/modules/utpa2k.ko",
+      "sha256": "fe0c9385f296c9743a43cd164d00bf75ba771cb9d83fc432ce3357f14e3265db",
+      "functions": [
+        {
+          "name": "MApi_XC_GetChipCaps",
+          "address": "0x1d5568",
+          "bytes": 168,
+          "sha256": "0415c98f6987a1dfcf4fc4ec83f5de34fcb23f01391ffb8a7dbe793d5cc7abd1"
+        },
+        {
+          "name": "MDrv_XC_GetChipCaps",
+          "address": "0x205cbc",
+          "bytes": 2008,
+          "sha256": "e6a7dac48c420432cd0ed28b21770fbfcb5a197e8039ce8098603a95ad6b5061"
+        },
+        {
+          "name": "MDrv_XC_HDR_GetCaps",
+          "address": "0x195948",
+          "bytes": 200,
+          "sha256": "6e6cc66492b5fcb86219348f168bd5d8616517b958058bdb3589c09077bcb9c1"
+        },
+        {
+          "name": "MHal_XC_HDR_GetCaps",
+          "address": "0x2d88cc",
+          "bytes": 368,
+          "sha256": "ce59ad4cc403c9ec2d3621c49e44d120d7a31cebd79f8f5cb750864525e58d18"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "lib/modules/mtk-vcu-vdec.ko",
+      "sha256": "13f393e572f68e51750a294e4b060edf5850f86472bfd15a272c8e7e7e8d33d7",
+      "functions": [
+        {
+          "name": "v4l2_fourcc_to_ipi_id",
+          "address": "0x398",
+          "bytes": 732,
+          "sha256": "64918f073f68e973bf0e09f872f60d724b60e2cef34ab0067cc1100599c98eb8"
+        },
+        {
+          "name": "get_cap_group",
+          "address": "0x2e908",
+          "bytes": 476,
+          "sha256": "c969ab643ff189caee19721ba99166c6ca92986de0c111dab7d923d57c1dc843"
+        },
+        {
+          "name": "vdec_rm_is_supported_codec",
+          "address": "0x2e890",
+          "bytes": 120,
+          "sha256": "794e694e57cc46bf704eab0d3ff3dc7df6b68264187662eb8c725e6c717fa905"
+        },
+        {
+          "name": "_VDEC_IPICheckKey",
+          "address": "0x16cf4",
+          "bytes": 96,
+          "sha256": "7826f8df55ce81b21a75104ca8c9473f4a10ae20080eb78727042995723f780d"
+        },
+        {
+          "name": "vdec_wrap_init",
+          "address": "0x10150",
+          "bytes": 2572,
+          "sha256": "ddced20f6d2fe647eef627a06369aebcbf4e59d8c16c07189a41fab37c9346f0"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "lib/modules/mik.ko",
+      "sha256": "2d647518829c5f0706d995793c22d1a88043323ef64f3a775ef7256e32a9fd00",
+      "functions": [
+        {
+          "name": "MI_DISP_GetCaps",
+          "address": "0x18c5bc",
+          "bytes": 2244,
+          "sha256": "5384ad92125ca27218c075d6bbb0b32139dd8c70b09c095a80e09e50356e39e9"
+        },
+        {
+          "name": "MI_VDEC_DeInit",
+          "address": "0x21e9f4",
+          "bytes": 452,
+          "sha256": "381146f3bf2019b49a44bdf8d585a6f0ce638766e1ec425b69e9864980d0b0ab"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "lib/hw/hwcomposer.mt5873.so",
+      "sha256": "25ee861eb282be7732318ea94fe06db2c5f15b8eb6d6ffd1b8438b86f9b55cc8",
+      "functions": [
+        {
+          "name": "_ZN25HWComposerDisplayHalMiOsd18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "address": "0x56dec",
+          "bytes": 284,
+          "sha256": "1df0999a97a2946eeeb4122eec9b356ad49fd8eea7f9cd075fdd6167e3da909f"
+        },
+        {
+          "name": "_ZN13HWComposerOSD18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "address": "0x4771c",
+          "bytes": 140,
+          "sha256": "a4a9f05dea7b4a7f1aaaa63508b1eeba064c4916922e85c1d2da45bc34359a44"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.0",
+      "file": "lib/modules/mtk-efuse.ko",
+      "sha256": "2ce626e151f6c3205f47333532c1ad203ab4842b52bfacd7e4fb1d0e6df7a189",
+      "functions": [
+        {
+          "name": "mtk_hashkey_check_IP_2",
+          "address": "0x1604",
+          "bytes": 284,
+          "sha256": "500056f5fd69737480ba4364b9949de3a03399ad489d7f4cd17ea7ba21c54e72"
+        },
+        {
+          "name": "mtk_hashkey_check_IP",
+          "address": "0x1720",
+          "bytes": 92,
+          "sha256": "a3e42e2ca2460df153e6be3f951038cdf07480f8cec94dda57919efbc738224f"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "lib/modules/utpa2k.ko",
+      "sha256": "fe0c9385f296c9743a43cd164d00bf75ba771cb9d83fc432ce3357f14e3265db",
+      "functions": [
+        {
+          "name": "MApi_XC_GetChipCaps",
+          "address": "0x1d5568",
+          "bytes": 168,
+          "sha256": "0415c98f6987a1dfcf4fc4ec83f5de34fcb23f01391ffb8a7dbe793d5cc7abd1"
+        },
+        {
+          "name": "MDrv_XC_GetChipCaps",
+          "address": "0x205cbc",
+          "bytes": 2008,
+          "sha256": "e6a7dac48c420432cd0ed28b21770fbfcb5a197e8039ce8098603a95ad6b5061"
+        },
+        {
+          "name": "MDrv_XC_HDR_GetCaps",
+          "address": "0x195948",
+          "bytes": 200,
+          "sha256": "6e6cc66492b5fcb86219348f168bd5d8616517b958058bdb3589c09077bcb9c1"
+        },
+        {
+          "name": "MHal_XC_HDR_GetCaps",
+          "address": "0x2d88cc",
+          "bytes": 368,
+          "sha256": "ce59ad4cc403c9ec2d3621c49e44d120d7a31cebd79f8f5cb750864525e58d18"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "lib/modules/mtk-vcu-vdec.ko",
+      "sha256": "13f393e572f68e51750a294e4b060edf5850f86472bfd15a272c8e7e7e8d33d7",
+      "functions": [
+        {
+          "name": "v4l2_fourcc_to_ipi_id",
+          "address": "0x398",
+          "bytes": 732,
+          "sha256": "64918f073f68e973bf0e09f872f60d724b60e2cef34ab0067cc1100599c98eb8"
+        },
+        {
+          "name": "get_cap_group",
+          "address": "0x2e908",
+          "bytes": 476,
+          "sha256": "c969ab643ff189caee19721ba99166c6ca92986de0c111dab7d923d57c1dc843"
+        },
+        {
+          "name": "vdec_rm_is_supported_codec",
+          "address": "0x2e890",
+          "bytes": 120,
+          "sha256": "794e694e57cc46bf704eab0d3ff3dc7df6b68264187662eb8c725e6c717fa905"
+        },
+        {
+          "name": "_VDEC_IPICheckKey",
+          "address": "0x16cf4",
+          "bytes": 96,
+          "sha256": "7826f8df55ce81b21a75104ca8c9473f4a10ae20080eb78727042995723f780d"
+        },
+        {
+          "name": "vdec_wrap_init",
+          "address": "0x10150",
+          "bytes": 2572,
+          "sha256": "ddced20f6d2fe647eef627a06369aebcbf4e59d8c16c07189a41fab37c9346f0"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "lib/modules/mik.ko",
+      "sha256": "b409427f7934846fe054c02b26ad6711ec2456338beeeea86bc061a358f316e3",
+      "functions": [
+        {
+          "name": "MI_DISP_GetCaps",
+          "address": "0x18c5bc",
+          "bytes": 2244,
+          "sha256": "5384ad92125ca27218c075d6bbb0b32139dd8c70b09c095a80e09e50356e39e9"
+        },
+        {
+          "name": "MI_VDEC_DeInit",
+          "address": "0x21e9f4",
+          "bytes": 452,
+          "sha256": "381146f3bf2019b49a44bdf8d585a6f0ce638766e1ec425b69e9864980d0b0ab"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "lib/hw/hwcomposer.mt5873.so",
+      "sha256": "cdddffb34ba558ee8cf6a828856e69b079bb407ebedb919409ef2031236f9cb4",
+      "functions": [
+        {
+          "name": "_ZN25HWComposerDisplayHalMiOsd18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "address": "0x56dec",
+          "bytes": 284,
+          "sha256": "1df0999a97a2946eeeb4122eec9b356ad49fd8eea7f9cd075fdd6167e3da909f"
+        },
+        {
+          "name": "_ZN13HWComposerOSD18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "address": "0x4771c",
+          "bytes": 140,
+          "sha256": "a4a9f05dea7b4a7f1aaaa63508b1eeba064c4916922e85c1d2da45bc34359a44"
+        }
+      ]
+    },
+    {
+      "label": "8054_1.0.2",
+      "file": "lib/modules/mtk-efuse.ko",
+      "sha256": "2ce626e151f6c3205f47333532c1ad203ab4842b52bfacd7e4fb1d0e6df7a189",
+      "functions": [
+        {
+          "name": "mtk_hashkey_check_IP_2",
+          "address": "0x1604",
+          "bytes": 284,
+          "sha256": "500056f5fd69737480ba4364b9949de3a03399ad489d7f4cd17ea7ba21c54e72"
+        },
+        {
+          "name": "mtk_hashkey_check_IP",
+          "address": "0x1720",
+          "bytes": 92,
+          "sha256": "a3e42e2ca2460df153e6be3f951038cdf07480f8cec94dda57919efbc738224f"
+        }
+      ]
+    }
+  ],
+  "version_comparisons": [
+    {
+      "file": "lib/modules/utpa2k.ko",
+      "file_identical": true,
+      "functions": [
+        {
+          "name": "MApi_XC_GetChipCaps",
+          "body_identical": true
+        },
+        {
+          "name": "MDrv_XC_GetChipCaps",
+          "body_identical": true
+        },
+        {
+          "name": "MDrv_XC_HDR_GetCaps",
+          "body_identical": true
+        },
+        {
+          "name": "MHal_XC_HDR_GetCaps",
+          "body_identical": true
+        }
+      ]
+    },
+    {
+      "file": "lib/modules/mtk-vcu-vdec.ko",
+      "file_identical": true,
+      "functions": [
+        {
+          "name": "v4l2_fourcc_to_ipi_id",
+          "body_identical": true
+        },
+        {
+          "name": "get_cap_group",
+          "body_identical": true
+        },
+        {
+          "name": "vdec_rm_is_supported_codec",
+          "body_identical": true
+        },
+        {
+          "name": "_VDEC_IPICheckKey",
+          "body_identical": true
+        },
+        {
+          "name": "vdec_wrap_init",
+          "body_identical": true
+        }
+      ]
+    },
+    {
+      "file": "lib/modules/mik.ko",
+      "file_identical": false,
+      "functions": [
+        {
+          "name": "MI_DISP_GetCaps",
+          "body_identical": true
+        },
+        {
+          "name": "MI_VDEC_DeInit",
+          "body_identical": true
+        }
+      ]
+    },
+    {
+      "file": "lib/hw/hwcomposer.mt5873.so",
+      "file_identical": false,
+      "functions": [
+        {
+          "name": "_ZN25HWComposerDisplayHalMiOsd18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "body_identical": true
+        },
+        {
+          "name": "_ZN13HWComposerOSD18getHdrCapabilitiesERNSt3__16vectorIiNS0_9allocatorIiEEEERfS6_S6_",
+          "body_identical": true
+        }
+      ]
+    },
+    {
+      "file": "lib/modules/mtk-efuse.ko",
+      "file_identical": true,
+      "functions": [
+        {
+          "name": "mtk_hashkey_check_IP_2",
+          "body_identical": true
+        },
+        {
+          "name": "mtk_hashkey_check_IP",
+          "body_identical": true
+        }
+      ]
+    }
+  ],
+  "hashkey_gates": [
+    {
+      "path": "display capabilities",
+      "format": "DV",
+      "api": "mtk_hashkey_check_IP_2",
+      "ip_id": "0x76",
+      "required_return": 0,
+      "required_output_byte": 1
+    },
+    {
+      "path": "display capabilities",
+      "format": "HDR10+",
+      "api": "mtk_hashkey_check_IP_2",
+      "ip_id": "0x2b",
+      "required_return": 0,
+      "required_output_byte": 1
+    },
+    {
+      "path": "decoder initialization",
+      "format": "DVHE/DVAV",
+      "api": "mtk_hashkey_check_IP",
+      "ip_id": "0x76",
+      "required_low_byte": "nonzero"
+    }
+  ],
+  "historical_capability_routes": [
+    {
+      "format": "DVHE",
+      "mi_codec_id": 18,
+      "ipi_id": 4,
+      "cap_codec_id": 2,
+      "historical_group": 0
+    },
+    {
+      "format": "DVAV",
+      "mi_codec_id": 19,
+      "ipi_id": 5,
+      "cap_codec_id": 5,
+      "historical_group": 1
+    },
+    {
+      "format": "AV10",
+      "mi_codec_id": 22,
+      "ipi_id": 18,
+      "cap_codec_id": 0,
+      "historical_group": 0
+    }
+  ],
+  "historical_source": {
+    "path": "TVSettings-8054-document-review\\feature-support-8054\\dv-hidden-20261201\\dv-live-vdec-cap-table.txt",
+    "sha256": "d30b77902523c5f8ad382c682cef9c51f8bf8595a8fdac01532948740f8226f1",
+    "measurement_date": "2026-12-01",
+    "current_device_state": "NOT_MEASURED"
+  },
+  "corrected_error": "MI IDs 18/19/22 must be translated through FourCC to IPI 4/5/18 before get_cap_group; old vdec-cap-table-evidence.json routes are superseded",
+  "device_operations": 0,
+  "firmware_writes": 0,
+  "limitations": [
+    "Static prerequisite does not establish actual key status or sufficient playback support",
+    "No secret keys extracted, modified, or published",
+    "HWC support flags do not prove HDR10+ callback registration"
+  ]
+}
